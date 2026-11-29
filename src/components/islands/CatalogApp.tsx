@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import katex from 'katex'
 import { useStore } from '@nanostores/react'
 import { t, type TranslationKey } from '@/i18n/index'
 import type { Lang } from '@/i18n/config'
@@ -22,6 +23,17 @@ const toggleNum = (arr: number[], value: number): number[] =>
   arr.includes(value) ? arr.filter((v) => v !== value) : [...arr, value]
 
 // --- Carte de formule (rendu client) ---------------------------------------
+const escapeHtml = (s: string): string =>
+  s.replace(/</g, '&' + 'lt;').replace(/>/g, '&' + 'gt;')
+
+function renderLatex(latex: string): string {
+  try {
+    return katex.renderToString(latex, { displayMode: false, throwOnError: false })
+  } catch {
+    return `<code class="font-mono text-xs text-muted">${escapeHtml(String(latex))}</code>`
+  }
+}
+
 function FormulaCardClient({ formula, lang }: { formula: SearchFormula; lang: Lang }) {
   const domainKey = `domain.${formula.domain}` as import('@/i18n/index').TranslationKey
   return (
@@ -31,7 +43,7 @@ function FormulaCardClient({ formula, lang }: { formula: SearchFormula; lang: La
         className="text-text hover:text-primary transition-colors duration-[var(--dur-fast)] ease-[var(--ease-out)]"
       >
         <h3 className="font-serif text-base font-semibold leading-tight">{formula.title}</h3>
-        <div className="text-[var(--text-xs)] text-muted">{formula.latex}</div>
+        <div className="text-[var(--text-xs)] text-muted" dangerouslySetInnerHTML={{ __html: renderLatex(formula.latex) }} />
       </a>
       <div className="flex flex-wrap gap-2 items-center">
         <span className="text-xs border border-border rounded-full px-2 py-0.5 text-muted">
