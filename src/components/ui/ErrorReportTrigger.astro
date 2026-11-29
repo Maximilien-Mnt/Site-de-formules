@@ -27,6 +27,7 @@ const { lang = 'fr', sourceId } = Astro.props;
   class="fixed inset-0 z-[var(--z-overlay)] flex items-center justify-center bg-bg/80 backdrop-blur-sm p-4"
   aria-labelledby="error-report-dialog-title"
   aria-modal="true"
+  style="display: none"
 >
   <div class="max-w-md w-full bg-surface border border-border rounded-lg p-6 shadow-md">
     <h2
@@ -52,7 +53,24 @@ const { lang = 'fr', sourceId } = Astro.props;
     const trigger = document.getElementById('error-report-trigger');
     const dialog = document.getElementById('error-report-dialog');
     const closeBtn = document.getElementById('error-report-close');
-    if (!trigger || !dialog || !closeBtn) return;
+    if (!trigger || !closeBtn) return;
+
+    // Pas de wrapper <dialog> (build ancien ou mis en cache) :
+    // on masque le panneau directement et on rattache les gestionnaires.
+    if (!dialog) {
+      const panel = document.querySelector('div.max-w-md.w-full');
+      if (panel) panel.style.display = 'none';
+      trigger.addEventListener('click', () => {
+        if (panel) panel.style.display = 'block';
+        trigger.setAttribute('aria-expanded', 'true');
+      });
+      closeBtn.addEventListener('click', () => {
+        if (panel) panel.style.display = 'none';
+        trigger.setAttribute('aria-expanded', 'false');
+        trigger.focus();
+      });
+      return;
+    }
 
     function openDialog() {
       trigger.setAttribute('aria-expanded', 'true');
@@ -80,6 +98,12 @@ const { lang = 'fr', sourceId } = Astro.props;
 </script>
 
 <style>
+  dialog#error-report-dialog {
+    display: none;
+  }
+  dialog#error-report-dialog[open] {
+    display: block;
+  }
   dialog::backdrop {
     background: rgb(0 0 0 / 0.45);
     backdrop-filter: blur(4px);
