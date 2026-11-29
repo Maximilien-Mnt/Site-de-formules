@@ -37,6 +37,7 @@ const { lang = 'fr', sourceId } = Astro.props;
     </h2>
     <ErrorReportForm client:visible lang={lang} sourceId={sourceId ?? undefined} />
     <button
+      id="error-report-close"
       type="button"
       class="mt-4 text-sm text-muted hover:text-primary transition-colors"
       aria-label={t(lang, 'common.close')}
@@ -50,8 +51,8 @@ const { lang = 'fr', sourceId } = Astro.props;
   (function () {
     const trigger = document.getElementById('error-report-trigger');
     const dialog = document.getElementById('error-report-dialog');
-    const closeBtn = dialog?.querySelector('button[aria-label]');
-    if (!trigger || !dialog) return;
+    const closeBtn = document.getElementById('error-report-close');
+    if (!trigger || !dialog || !closeBtn) return;
 
     function openDialog() {
       trigger.setAttribute('aria-expanded', 'true');
@@ -61,6 +62,7 @@ const { lang = 'fr', sourceId } = Astro.props;
     function closeDialog() {
       trigger.setAttribute('aria-expanded', 'false');
       dialog.close();
+      trigger.focus();
     }
 
     trigger.addEventListener('click', openDialog);
