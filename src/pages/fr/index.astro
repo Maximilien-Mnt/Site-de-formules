@@ -1,7 +1,11 @@
 ---
 import { DEFAULT_LANG } from '@/i18n/config'
+import { t } from '@/i18n/index'
+import BaseLayout from '@/layouts/BaseLayout.astro'
 import Home from '@/views/Home.astro'
 
 export const prerender = true
 ---
-<Home lang={DEFAULT_LANG} />
+<BaseLayout lang={DEFAULT_LANG} title={t(DEFAULT_LANG, 'site.name')} description={t(DEFAULT_LANG, 'site.description')}>
+  <Home lang={DEFAULT_LANG} />
+</BaseLayout>

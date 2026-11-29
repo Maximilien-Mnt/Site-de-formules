@@ -38,6 +38,22 @@ describe('t()', () => {
     expect(t('fr', 'clef.inexistante' as any)).toBe('clef.inexistante');
   });
 
+  it('résout une clé imbriquée (dot-path dans un objet)', () => {
+    expect(t('fr', 'error-report.title')).toBe('Signaler une erreur');
+    expect(t('fr', 'error-report.description')).toContain('coquille');
+    expect(t('fr', 'math.error')).toBe('Impossible d\'afficher cette formule.');
+    expect(t('fr', 'empty.title')).toBe('Aucun résultat');
+  });
+
+  it('résout un pluriel imbriqué { one, other }', () => {
+    expect(
+      t('fr', 'error-report.message.success-detail' as unknown as TranslationKey, { count: 1 }),
+    ).toBe('1 signalement enregistré sur cet appareil.');
+    expect(
+      t('fr', 'error-report.message.success-detail' as unknown as TranslationKey, { count: 5 }),
+    ).toBe('5 signalements enregistrés sur cet appareil.');
+  });
+
   it('supporte toutes les langues déclarées', () => {
     for (const lang of SUPPORTED_LANGS) {
       expect(t(lang, 'nav.formulas')).toBe('Formules');

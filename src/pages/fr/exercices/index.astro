@@ -1,7 +1,11 @@
 ---
 import { DEFAULT_LANG } from '@/i18n/config'
+import { t } from '@/i18n/index'
+import BaseLayout from '@/layouts/BaseLayout.astro'
 import ExerciseCatalog from '@/views/ExerciseCatalog.astro'
 
 export const prerender = true
 ---
-<ExerciseCatalog lang={DEFAULT_LANG} />
+<BaseLayout lang={DEFAULT_LANG} title={t(DEFAULT_LANG, 'exercise.catalogTitle')} description={t(DEFAULT_LANG, 'site.description')}>
+  <ExerciseCatalog lang={DEFAULT_LANG} />
+</BaseLayout>
