@@ -33,8 +33,13 @@ export default function SearchPalette({ lang }: Props) {
   }, [query, searchHistory])
 
   useEffect(() => {
-    if (!open) return
     const handleKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+        e.preventDefault()
+        setOpen((o) => !o)
+        return
+      }
+      if (!open) return
       if (e.key === 'Escape') {
         setOpen(false)
         setQuery('')

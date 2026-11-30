@@ -441,16 +441,7 @@ export default function ExerciseCatalogApp({ lang }: { lang: Lang }) {
         <MobileFilterDrawer lang={lang} state={state} open={mobileOpen} onClose={() => setMobileOpen(false)} />
       </aside>
       <div className="lg:col-span-9 flex flex-col">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6 border-b border-border pb-4">
-          <div className="flex-1">
-            <label className="sr-only">{t(lang, 'exercise.search.placeholder')}</label>
-            <input
-              value={state.q}
-              onChange={(e: React.ChangeEvent<HTMLInputElement>) => set({ ...state, q: e.target.value })}
-              placeholder={t(lang, 'exercise.search.placeholder')}
-              className="w-full px-4 py-2 rounded-md border border-border-strong bg-surface text-text focus:outline-none focus:ring-2 focus:ring-primary"
-            />
-          </div>
+        <div className="flex flex-row sm:flex-row sm:items-end justify-between gap-3 mb-6 border-b border-border pb-4">
           <select
             value={state.sort}
             onChange={(e: React.ChangeEvent<HTMLSelectElement>) => set({ ...state, sort: e.target.value as Sort })}
