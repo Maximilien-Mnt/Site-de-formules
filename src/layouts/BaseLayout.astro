@@ -182,7 +182,7 @@ const aboutPath = localizedPath(lang, 'about');
     <a href="#main-content" class="skip-link">{t(lang, 'nav.skip')}</a>
 
     <header class="sticky top-0 z-[var(--z-header)] border-b border-border bg-bg/95 backdrop-blur-md backdrop-blur-[8px]">
-      <div class="mx-auto max-w-[var(--w-content)] px-4 h-[var(--header-h)] flex items-center justify-between">
+      <div class="mx-auto max-w-[var(--w-content)] px-4 sm:px-6 lg:px-8 h-[var(--header-h)] flex items-center justify-between">
         <a href="/" class="flex items-center gap-3" aria-label={siteName}>
           <img src="/logo-mark.svg" alt="" width="24" height="24" class="h-6 w-6" />
           <span class="font-serif text-xl font-semibold tracking-tight text-text">{siteName}</span>
@@ -267,12 +267,12 @@ const aboutPath = localizedPath(lang, 'about');
       </div>
     </header>
 
-    <main id="main-content">
+    <main id="main-content" class="px-4 sm:px-6 lg:px-8">
       <slot />
     </main>
 
     <footer class="border-t border-border bg-surface mt-auto pt-10 pb-6">
-      <div class="mx-auto max-w-[var(--w-content)] px-4">
+      <div class="mx-auto max-w-[var(--w-content)] px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
           <div class="flex items-center gap-3">
             <img src="/logo-mark.svg" alt="" width="20" height="20" class="h-5 w-5" />

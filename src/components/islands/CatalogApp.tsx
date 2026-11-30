@@ -63,7 +63,7 @@ function ResultsGridClient({ formulas, lang, count }: { formulas: SearchFormula[
   const total = count ?? formulas.length
   if (total === 0) {
     return (
-      <div className="flex flex-col items-center justify-center gap-4 p-10 text-center rounded-lg border border-border bg-surface-2">
+      <div className="flex flex-col items-center justify-center gap-4 p-8 text-center rounded-lg border border-border bg-surface-2">
         <h3 className="font-serif text-xl font-semibold text-text">{t(lang, 'catalog.empty.title')}</h3>
         <p className="text-muted max-w-xs">{t(lang, 'catalog.empty.hint')}</p>
       </div>

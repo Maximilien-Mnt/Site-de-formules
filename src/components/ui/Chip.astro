@@ -11,7 +11,7 @@ const { label, selected = false, href, type = 'button' } = Astro.props;
 const isLink = !!href;
 
 const base =
-  'inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-sans font-medium text-text transition-colors duration-[var(--dur-fast)] ease-[var(--ease-out)]';
+  'inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-sans font-medium text-text animate-chip transition-colors duration-[var(--dur-fast)] ease-[var(--ease-out)]';
 const selectedCls = `${base} border-primary bg-primary-soft text-primary`;
 const unselectedCls = `${base} border-border bg-surface hover:bg-surface-2`;
 ---

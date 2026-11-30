@@ -96,7 +96,7 @@ const MdxContent = entry ? (await render(entry)).Content : undefined;
 <BaseLayout lang={lang} title={title} description={summary} canonical={canonical}>
   <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
-  <div class="mx-auto w-full max-w-[var(--w-content)] px-4 py-8 lg:py-12">
+  <div class="mx-auto w-full max-w-[var(--w-content)] py-8 lg:py-12">
     {view.isFallback && (
       <div
         class="mb-6 flex items-start gap-3 rounded-md border border-border-strong bg-surface-2 p-4 print:hidden"

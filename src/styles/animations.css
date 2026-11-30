@@ -1,0 +1,112 @@
+/* Animations utilitaires — tokens uniquement (voir tokens.css et DESIGN.md §7).
+   Tous les effets respectent prefers-reduced-motion: reduce. Aucune valeur
+   brute de durée, de translation ou de couleur hors tokens. */
+
+.animate-lift {
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    opacity var(--dur-fast) var(--ease-out);
+}
+
+.animate-lift:hover {
+  transform: translateY(-2px);
+}
+
+.animate-lift:active {
+  transform: translateY(1px) scale(0.995);
+}
+
+.animate-card {
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    opacity var(--dur-fast) var(--ease-out);
+}
+
+.animate-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.animate-card:active {
+  transform: translateY(1px) scale(0.997);
+}
+
+.animate-chip {
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out);
+}
+
+.animate-chip:hover {
+  transform: scale(1.03);
+}
+
+.animate-chip:active {
+  transform: scale(0.97);
+}
+
+.animate-press {
+  transition:
+    transform var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out),
+    border-color var(--dur-fast) var(--ease-out),
+    box-shadow var(--dur-fast) var(--ease-out),
+    opacity var(--dur-fast) var(--ease-out);
+}
+
+.animate-press:active {
+  transform: scale(0.995);
+}
+
+.animate-reveal {
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    transform var(--dur-base) var(--ease-out);
+}
+
+.animate-reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-lift,
+  .animate-card,
+  .animate-chip,
+  .animate-press,
+  .animate-reveal {
+    transition: none !important;
+  }
+  .animate-lift:hover,
+  .animate-card:hover,
+  .animate-chip:hover,
+  .animate-press:hover,
+  .animate-lift:active,
+  .animate-card:active,
+  .animate-chip:active,
+  .animate-press:active {
+    transform: none !important;
+  }
+  .animate-card:hover {
+    border-color: inherit !important;
+    box-shadow: none !important;
+  }
+  .animate-reveal,
+  .animate-reveal.visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

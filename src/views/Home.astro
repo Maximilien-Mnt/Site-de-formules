@@ -111,7 +111,7 @@ const destinations = [
             <label class="search-label" for="home-search-input">{t(lang, 'home.search.label')}</label>
             <div class="search-box">
               <input id="home-search-input" name="q" type="search" autocomplete="off" placeholder={t(lang, 'home.search.placeholder')} />
-              <button type="submit" class="search-btn" aria-label={t(lang, 'nav.search')}>
+              <button type="submit" class="search-btn animate-lift" aria-label={t(lang, 'nav.search')}>
                 <Icon name="lucide:search" />
               </button>
             </div>
@@ -147,10 +147,10 @@ const destinations = [
             </div>
           ))}
           <div class="hero-live-controls">
-            <button class="icon-btn" type="button" data-home-prev aria-label={t(lang, 'common.previous')}>
+            <button class="icon-btn animate-lift" type="button" data-home-prev aria-label={t(lang, 'common.previous')}>
               <Icon name="lucide:chevron-left" />
             </button>
-            <button class="icon-btn" type="button" data-home-next aria-label={t(lang, 'common.next')}>
+            <button class="icon-btn animate-lift" type="button" data-home-next aria-label={t(lang, 'common.next')}>
               <Icon name="lucide:chevron-right" />
             </button>
           </div>
@@ -163,7 +163,7 @@ const destinations = [
     <h2 class="section-title">{t(lang, 'home.byLevel')}</h2>
     <div class="strip">
       {formulasByLevel.map((item) => (
-        <a class="strip-card" href={localizedPath(lang, 'formulas') + `?level=${item.level}`}>
+        <a class={`strip-card animate-card`} href={localizedPath(lang, 'formulas') + `?level=${item.level}`}>
           <span class="strip-card-num">{item.level}</span>
           <span class="strip-card-label">{item.label}</span>
           <span class="strip-card-count">{t(lang, 'common.formulas' as import('@/i18n/index').TranslationKey, { count: item.count })}</span>
@@ -176,7 +176,7 @@ const destinations = [
     <h2 class="section-title">{t(lang, 'home.byDomain')}</h2>
     <div class="grid">
       {domainTiles.map((tile) => (
-        <a class="tile" href={localizedPath(lang, 'formulas') + `?domain=${tile.domain}`}>
+        <a class={`tile animate-card`} href={localizedPath(lang, 'formulas') + `?domain=${tile.domain}`}>
           <span class="tile-icon"><Icon name={`lucide:${tile.icon}`} /></span>
           <span class="tile-name">{tile.label}</span>
           <span class="tile-count">{t(lang, 'common.formulas' as import('@/i18n/index').TranslationKey, { count: tile.count })}</span>
@@ -200,7 +200,7 @@ const destinations = [
     <h2 class="section-title">{t(lang, 'home.howToReview')}</h2>
     <div class="grid">
       {destinations.map((d) => (
-        <a class={`card${d.disabled ? ' card--disabled' : ''}`} href={d.href} aria-disabled={d.disabled || undefined}>
+        <a class={`card animate-card${d.disabled ? ' card--disabled' : ''}`} href={d.href} aria-disabled={d.disabled || undefined}>
           <span class="card-label">{d.label}</span>
           <span class="card-badge">{t(lang, 'common.soon')}</span>
           <span class="card-hint">{d.hint}</span>
@@ -212,7 +212,7 @@ const destinations = [
 
 <style>
   /* HERO */
-  .hero { padding: var(--space-6) var(--space-4) var(--space-7); background: var(--bg); }
+  .hero { padding: var(--space-6) 0 var(--space-7); background: var(--bg); }
   .home-inner { max-width: var(--w-content); margin: 0 auto; }
   .hero-columns { display: grid; grid-template-columns: 1fr; gap: var(--space-6); }
   @media (min-width: 1024px) { .hero-columns { grid-template-columns: 1fr 1fr; } }
@@ -264,6 +264,18 @@ const destinations = [
   @media (prefers-reduced-motion: reduce) {
     .term { opacity: 1 !important; transform: none !important; transition: none !important; }
   }
+    .animate-lift:hover,
+    .animate-lift:active,
+    .animate-card:hover,
+    .animate-card:active,
+    .animate-chip:hover,
+    .animate-chip:active {
+      transform: none !important;
+    }
+    .animate-card:hover {
+      border-color: inherit !important;
+      box-shadow: none !important;
+    }
 
   /* Sections */
   .section { padding: var(--space-6) 0; border-top: 1px solid var(--border); }

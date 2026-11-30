@@ -43,7 +43,7 @@ export default function ReviewHubApp({ lang, sessionUrl, quizUrl, catalogUrl }: 
         const total = deckSize(deck)
         const due = dueForDeck(deck, progress.flashcards, now).length
         return (
-          <li key={deck.id} className="flex flex-col gap-3 rounded-lg border border-border bg-surface p-5">
+          <li key={deck.id} className="flex flex-col gap-3 rounded-lg border border-border bg-surface p-6">
             <div className="flex items-start justify-between gap-2">
               <h3 className="font-serif text-lg font-semibold text-text">{deck.name}</h3>
               <button
@@ -71,7 +71,7 @@ export default function ReviewHubApp({ lang, sessionUrl, quizUrl, catalogUrl }: 
       })}
 
       {/* Entrée « Quiz » (toujours disponible, même sans paquet de fiches). */}
-      <li key="quiz" className="flex flex-col gap-3 rounded-lg border border-border bg-surface p-5">
+      <li key="quiz" className="flex flex-col gap-3 rounded-lg border border-border bg-surface p-6">
         <div className="flex items-start justify-between gap-2">
           <h3 className="font-serif text-lg font-semibold text-text">{t(lang, 'review.quiz')}</h3>
         </div>
