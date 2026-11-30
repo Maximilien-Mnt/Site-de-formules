@@ -13,6 +13,7 @@ import {
 } from '@/lib/filters'
 import { createSearchIndex, searchFormulas } from '@/lib/search'
 import { progressStore } from '@/lib/progress'
+import LoadingScreen from './LoadingScreen.tsx'
 
 const INDEX_URL = (lang: Lang) => `/search/${lang}/index.json`
 
@@ -470,7 +471,7 @@ export default function CatalogApp({ lang }: { lang: Lang }) {
   const set = (next: FilterState) => filterStore.set(next)
 
   if (loading) {
-    return <p className="text-muted text-center py-4">{t(lang, 'common.loading')}</p>
+    return <LoadingScreen lang={lang} />
   }
 
   return (

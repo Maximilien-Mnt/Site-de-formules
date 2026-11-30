@@ -1,0 +1,37 @@
+---
+import { Icon } from 'astro-icon/components';
+import { t } from '@/i18n/index';
+import type { Lang } from '@/i18n/config';
+
+interface Props {
+  lang?: Lang;
+  /** Libellé affiché (par défaut : common.loading). */
+  label?: string;
+}
+
+const { lang = 'fr', label } = Astro.props;
+const loadingLabel = label ?? t(lang, 'common.loading');
+---
+
+<div
+  class="flex flex-col items-center justify-center min-h-[50vh] text-center"
+  role="status"
+  aria-live="polite"
+>
+  <div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary-soft mb-4">
+    <Icon
+      name="lucide:loader-2"
+      class="w-5 h-5 text-primary animate-spin"
+      aria-hidden="true"
+    />
+  </div>
+  <p class="font-sans text-sm text-muted">{loadingLabel}</p>
+</div>
+
+<style>
+  @media (prefers-reduced-motion: reduce) {
+    .animate-spin {
+      animation: none !important;
+    }
+  }
+</style>

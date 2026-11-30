@@ -1,5 +1,9 @@
 ---
-export const prerender = true;
+import { DEFAULT_LANG } from '@/i18n/config'
+import { t } from '@/i18n/index'
+import { Icon } from 'astro-icon/components'
+
+export const prerender = true
 ---
 
 <!DOCTYPE html>
@@ -9,10 +13,85 @@ export const prerender = true;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta http-equiv="refresh" content="0; url=/fr/" />
     <meta name="robots" content="noindex" />
-    <title>Redirection vers /fr/</title>
+    <title>{t(DEFAULT_LANG, 'common.redirecting')} — {t(DEFAULT_LANG, 'site.name')}</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style is:global>
+      @import '../styles/tokens.css';
+      html { color-scheme: light; height: 100%; }
+      body {
+        margin: 0;
+        height: 100%;
+        font-family: var(--font-ui);
+        color: var(--text);
+        background-color: var(--bg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .panel { padding: var(--space-6); }
+      .icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        margin: 0 auto var(--space-4);
+        border-radius: var(--r-md);
+        background: var(--primary-soft);
+      }
+      .icon svg { width: 20px; height: 20px; color: var(--primary); }
+      h1 {
+        font-family: var(--font-serif);
+        font-size: var(--text-3xl);
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        color: var(--text);
+        margin: 0 0 var(--space-2);
+      }
+      p {
+        color: var(--text-muted);
+        font-size: var(--text-sm);
+        line-height: 1.5;
+        margin: 0 0 var(--space-4);
+        max-width: 42ch;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      a {
+        color: var(--primary);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      a:hover { color: var(--primary-hover); }
+    </style>
+    <script is:inline>
+      (function () {
+        try {
+          const KEY = 'formulo:theme:v1';
+          const stored = localStorage.getItem(KEY);
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : prefersDark
+                ? 'dark'
+                : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
-    <p>Redirection vers <a href="/fr/">la page d'accueil</a>…</p>
-    <script>window.location.replace('/fr/');</script>
+    <div class="panel">
+      <div class="icon" aria-hidden="true">
+        <Icon name="lucide:arrow-right" />
+      </div>
+      <h1>{t(DEFAULT_LANG, 'common.redirecting')}</h1>
+      <p>{t(DEFAULT_LANG, 'common.redirectingTo', { target: t(DEFAULT_LANG, 'site.name') })}</p>
+      <p>{t(DEFAULT_LANG, 'common.redirectingNotWorking')}</p>
+      <p><a href="/fr/">{t(DEFAULT_LANG, 'common.home')}</a>.</p>
+      <script>window.location.replace('/fr/');</script>
+    </div>
   </body>
 </html>
