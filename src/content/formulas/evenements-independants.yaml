@@ -1,0 +1,16 @@
+subject: math
+domain: probability
+topics: [events, conditional-probability]
+level: 4
+difficulty: 2
+latex: 'P(A \cap B) = P(A)\,P(B) \iff P_{B}(A) = P(A)'
+variants:
+  - id: incompatible
+    latex: 'A \text{ et } B \text{ incompatibles} \iff P(A \cap B) = 0'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'B' }
+prerequisites: [probabilite-conditionnelle]
+related: [probabilite-reunion, loi-binomiale]
+confusedWith: []
+status: draft

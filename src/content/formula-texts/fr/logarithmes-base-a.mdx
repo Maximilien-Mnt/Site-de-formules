@@ -1,0 +1,55 @@
+---
+title: Logarithmes en base a et changement de base
+summary: Le logarithme de base a est la réciproque de x ↦ a^x. Il suit les mêmes règles que ln et se ramène à ln par la formule de changement de base.
+aliases: [logarithme décimal, log base 2, changement de base, log en base a, logarithme binaire]
+keywords: [logarithme, base, changement de base, log 10, log 2]
+variableNames:
+  a: La base (strictement positive et différente de 1)
+  b: Un réel strictement positif
+  c: Une autre base (strictement positive et différente de 1)
+  x: Un réel strictement positif
+  y: Un réel
+variantLabels:
+  change-of-base: Changement de base
+  product: Produit
+  quotient: Quotient
+  power: Puissance
+---
+
+<Section kind="intuition">
+
+$\log_{2} 32 = 5$ répond à « à quelle puissance faut-il élever $2$ pour obtenir $32$ ? ». Le logarithme en base $a$ est la fonction **réciproque** de $x \mapsto a^{x}$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+a^{\log_{a} x} = x \qquad \log_{a}(a^{x}) = x \qquad \log_{a} b = \frac{\log_{c} b}{\log_{c} a}
+$$
+
+Les règles de $\ln$ restent valables : $\log_{a}(xy) = \log_{a} x + \log_{a} y$, $\log_{a}\dfrac{x}{y} = \log_{a} x - \log_{a} y$, $\log_{a}(x^{y}) = y\log_{a} x$.
+
+**Exemples.** $\log_{2} 32 = 5$ ; $\log_{2} 3 = \dfrac{\ln 3}{\ln 2} \approx 1{,}585$ ; $\log_{10} 1\,000 = 3$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Pour **calculer** : cherche la puissance de la base.
+2. Pour **changer de base** (calculatrice) : $\log_{a} b = \dfrac{\ln b}{\ln a}$.
+3. Pour **simplifier** : utilise produit, quotient, puissance.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Écrire $\log_{a}(x + y) = \log_{a} x + \log_{a} y$ : c'est faux.
+- Inverser le quotient dans le changement de base.
+- Oublier que l'argument doit être strictement positif.
+
+</Callout>
+
+</Section>

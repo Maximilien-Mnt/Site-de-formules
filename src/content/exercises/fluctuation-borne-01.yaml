@@ -1,0 +1,11 @@
+subject: math
+domain: statistics
+level: 5
+difficulty: 2
+formulas: [intervalle-fluctuation]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 0.35
+  tolerance: 0.0005
+status: draft

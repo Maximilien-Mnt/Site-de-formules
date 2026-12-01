@@ -1,0 +1,11 @@
+subject: math
+domain: trigonometry
+level: 5
+difficulty: 3
+formulas: [formules-angle-moitie]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 0.3333
+  tolerance: 0.001
+status: draft

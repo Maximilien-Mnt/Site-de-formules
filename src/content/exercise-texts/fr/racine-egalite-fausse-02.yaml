@@ -1,0 +1,14 @@
+title: Quelle égalité est fausse ?
+statement: |
+  Pour $a \geq 0$ et $b \geq 0$, quelle égalité est **fausse** en général ?
+choices:
+  a: '$\sqrt{a \times b} = \sqrt{a} \times \sqrt{b}$'
+  b: '$\sqrt{a + b} = \sqrt{a} + \sqrt{b}$'
+  c: '$(\sqrt{a})^{2} = a$'
+  d: '$\sqrt{a^{2}} = a$'
+hints:
+  - 'Teste avec $a = 9$ et $b = 16$.'
+solution: |
+  Avec $a = 9$ et $b = 16$ : $\sqrt{9 + 16} = 5$ mais $\sqrt{9} + \sqrt{16} = 7$. L'égalité **b** est fausse.
+
+  Les autres sont vraies pour $a \geq 0$ et $b \geq 0$ ($\sqrt{a^{2}} = a$ car $a$ est positif ou nul).

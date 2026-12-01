@@ -1,0 +1,11 @@
+subject: math
+domain: trigonometry
+level: 4
+difficulty: 3
+formulas: [formules-addition-tangente]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 3.7321
+  tolerance: 0.001
+status: draft

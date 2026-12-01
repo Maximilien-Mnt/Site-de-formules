@@ -1,61 +1,53 @@
 ---
 title: Aire d'un parallélogramme
-summary: L'aire d'un parallélogramme se calcule en multipliant la base par la hauteur
-aliases: [parallélogramme, aire, base, hauteur]
-keywords: [aire, parallélogramme, base, hauteur, rectangle]
+summary: L'aire d'un parallélogramme est égale au produit d'un côté (la base) par la hauteur correspondante, pas par le côté voisin.
+aliases: [surface d'un parallélogramme, base fois hauteur, aire du losange, parallélogramme]
+keywords: [base, hauteur, côtés parallèles, découpage]
 variableNames:
-  A: Aire (surface du parallélogramme)
-  b: Longueur de la base
-  h: Hauteur (distance perpendiculaire entre la base et le côté opposé)
-variantLabels: {}
+  A: L'aire du parallélogramme
+  b: La longueur d'un côté choisi comme base
+  h: La hauteur relative à cette base (perpendiculaire)
 ---
 
 <Section kind="intuition">
 
-Un parallélogramme peut se transformer en rectangle de même aire en déplaçant un triangle d'un côté vers l'autre. Sa base et sa hauteur restent les mêmes, donc son aire est base fois hauteur, comme un rectangle.
+Découpe un triangle rectangle à une extrémité d'un parallélogramme et déplace-le à l'autre extrémité : tu obtiens un **rectangle** de même base et de même hauteur. Les deux figures ont donc la même aire.
 
 </Section>
 
 <Section kind="explanation">
 
-Pour un parallélogramme de base $b$ et de hauteur $h$ :
-
 $$
-A = b \\times h
+A = b \times h
 $$
 
-La hauteur est la distance perpendiculaire entre la base et le côté opposé, pas la longueur du côté incliné.
+La **hauteur** est la distance entre la base et le côté opposé : elle est perpendiculaire à la base.
 
-**Exemple.** Un parallélogramme a une base de 6 cm et une hauteur de 4 cm. Son aire vaut $6 \\times 4 = 24$ cm².
+**Exemple.** Une base de 8 cm et une hauteur de 5 cm donnent $A = 8 \times 5 = 40$ cm².
 
-</Section>
-
-<Section kind="proof">
-
-On coupe un triangle rectangle à une extrémité du parallélogramme et on le déplace à l'autre extrémité. On obtient un rectangle de base $b$ et de hauteur $h$, dont l'aire est $b \\times h$. Comme on a seulement déplacé une pièce, l'aire n'a pas changé. ∎
+Le côté « penché » du parallélogramme est plus long que la hauteur : il ne sert **pas** dans le calcul de l'aire.
 
 </Section>
 
 <Section kind="history">
 
-La formule de l'aire du parallélogramme est connue depuis l'Antiquité, traditionnellement attribuée aux géomètres grecs qui l'ont utilisée dans les Éléments d'Euclide vers 300 av. J.-C.
+Euclide démontre dans les *Éléments* (livre I, propositions 35 et 36) que des parallélogrammes de même base, situés entre les mêmes parallèles, ont la même aire.
 
 </Section>
 
 <Section kind="methods">
 
-1. Repère la base du parallélogramme (n'importe quel côté peut servir de base).
-2. Mesure la hauteur : la distance perpendiculaire entre cette base et le côté opposé.
-3. Multiplie base par hauteur.
-4. Vérifie que les unités sont cohérentes (tout en cm, ou tout en m).
+1. Choisis un côté comme base.
+2. Repère la hauteur correspondante : elle forme un angle droit avec la base.
+3. Multiplie la base par la hauteur.
 
 </Section>
 
 <Section kind="applications">
 
-- **Architecture** : calculer la surface d'un toit en forme de parallélogramme.
-- **Tissu** : estimer la quantité de tissu nécessaire pour un store ou une voilure.
-- **Cartes** : mesurer des superficies sur une carte en projection cylindrique.
+- **Terrains** en forme de parallélogramme.
+- **Dessin technique** : surfaces inclinées, panneaux, toits.
+- **Découpage** : un triangle est la moitié d'un parallélogramme de même base et de même hauteur.
 
 </Section>
 
@@ -63,9 +55,9 @@ La formule de l'aire du parallélogramme est connue depuis l'Antiquité, traditi
 
 <Callout type="warning" title="Les pièges classiques">
 
-- Confondre la hauteur avec la longueur du côté incliné.
-- Multiplier les deux côtés inclinés au lieu de base par hauteur.
-- Oublier l'unité carrée (cm², m²) dans le résultat.
+- Multiplier la base par le **côté oblique** au lieu de la hauteur.
+- Confondre avec le périmètre.
+- Oublier que le rectangle est un cas particulier (la hauteur est alors le côté voisin).
 
 </Callout>
 

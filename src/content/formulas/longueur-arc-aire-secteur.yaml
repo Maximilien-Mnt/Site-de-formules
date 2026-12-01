@@ -1,0 +1,22 @@
+subject: math
+domain: geometry
+topics: [circle, radians, area]
+level: 4
+difficulty: 2
+latex: 'L = r\,\theta \qquad A = \dfrac{1}{2}\,r^{2}\,\theta'
+variants:
+  - id: degrees-length
+    latex: 'L = \dfrac{\alpha}{360} \times 2\pi r'
+  - id: degrees-area
+    latex: 'A = \dfrac{\alpha}{360} \times \pi r^{2}'
+variables:
+  - { symbol: 'L' }
+  - { symbol: 'A' }
+  - { symbol: 'r' }
+  - { symbol: '\theta' }
+  - { symbol: '\alpha' }
+  - { symbol: '\pi' }
+prerequisites: [perimetre-cercle, aire-disque, conversion-radians-degres]
+related: [angles-remarquables]
+confusedWith: []
+status: draft

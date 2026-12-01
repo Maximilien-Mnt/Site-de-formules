@@ -1,0 +1,11 @@
+subject: math
+domain: geometry
+level: 4
+difficulty: 2
+formulas: [equations-droite-plan]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 14
+  tolerance: 0
+status: draft

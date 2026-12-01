@@ -1,0 +1,47 @@
+---
+title: Combinaisons avec répétition
+summary: Le nombre de façons de choisir p éléments parmi n types, avec répétition possible et sans tenir compte de l'ordre, vaut C(n + p − 1 ; p).
+aliases: [combinaisons avec répétition, choix avec remise sans ordre, boules et urnes, glaces]
+keywords: [répétition, sans ordre, dénombrement, combinaison, multiensemble]
+variableNames:
+  n: Le nombre de types d'éléments disponibles
+  p: Le nombre d'éléments choisis
+---
+
+<Section kind="intuition">
+
+Tu choisis 3 boules de glace parmi 5 parfums, en pouvant reprendre le même parfum, l'ordre n'important pas. On compte les choix en plaçant $p$ boules et $n - 1$ séparateurs entre les parfums : on choisit les positions des $p$ boules parmi $n + p - 1$ emplacements.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+D_{n}^{p} = \binom{n + p - 1}{p} = \frac{(n + p - 1)!}{p!\,(n - 1)!}
+$$
+
+**Exemples.** 3 boules parmi 5 parfums : $\dbinom{7}{3} = 35$. 4 fruits parmi 3 types : $\dbinom{6}{4} = 15$.
+
+À comparer : sans répétition $\dbinom{n}{p}$ ; avec répétition mais ordre $n^{p}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Décide : l'ordre ne compte pas, la répétition est permise.
+2. Identifie $n$ (types) et $p$ (éléments choisis).
+3. Calcule $\dbinom{n + p - 1}{p}$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Utiliser $\dbinom{n}{p}$ (sans répétition).
+- Inverser $n$ et $p$.
+- Confondre avec $n^{p}$ (l'ordre compte).
+
+</Callout>
+
+</Section>

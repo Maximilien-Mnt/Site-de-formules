@@ -1,0 +1,7 @@
+order: 21
+pdfSection: 24
+domain: discrete
+icon: hash
+levels: [4, 5]
+formulas: [arrangements-permutations, coefficient-binomial, combinaisons-avec-repetition, inclusion-exclusion]
+status: draft

@@ -1,0 +1,9 @@
+title: Le nombre manquant
+statement: |
+  Trouve le nombre qui manque : $\;?\; + 27 = 85$.
+hints:
+  - 'Quelle opération « défait » une addition ?'
+solution: |
+  $? = 85 - 27 = 58$.
+
+  Vérification : $58 + 27 = 85$.

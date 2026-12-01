@@ -1,0 +1,15 @@
+title: Quelle mesure utiliser ?
+statement: |
+  Un parallélogramme a une base de $8$ cm, un côté oblique de $6$ cm et une hauteur de $5$ cm.
+  Quelle est son aire ?
+choices:
+  a: '$40$ cm²'
+  b: '$48$ cm²'
+  c: '$20$ cm²'
+  d: '$28$ cm²'
+hints:
+  - 'Le côté oblique n''est pas perpendiculaire à la base.'
+solution: |
+  $A = 8 \times 5 = 40$ cm².
+
+  La réponse b utilise le côté oblique ($8 \times 6$), ce qui est faux. La réponse c oublie le calcul d'aire d'un parallélogramme (c'est la moitié, valable pour un triangle).

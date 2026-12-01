@@ -1,0 +1,55 @@
+---
+title: Équations d'une droite du plan
+summary: Une droite se décrit par une équation vectorielle (point et vecteur directeur), des équations paramétriques, une équation réduite y = ax + b, ou par deux de ses points.
+aliases: [équation vectorielle, équations paramétriques, droite passant par deux points, vecteur directeur, équation réduite]
+keywords: [droite, vecteur directeur, paramètre, deux points, équation]
+variableNames:
+  A: Un point de la droite
+  X: Un point quelconque de la droite
+  '\vec{u}': Un vecteur directeur de la droite
+  k: Le paramètre réel
+  'x_{A}': L'abscisse de A
+  'y_{A}': L'ordonnée de A
+variantLabels:
+  parametric: Équations paramétriques
+  reduced: Équation réduite
+  two-points: Droite passant par deux points
+---
+
+<Section kind="intuition">
+
+Pour décrire une droite, on peut donner **un point** et **une direction** : en partant de $A$ et en avançant $k$ fois le vecteur $\vec{u}$, on parcourt toute la droite.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\overrightarrow{AX} = k\,\vec{u} \iff \begin{cases} x = x_{A} + k\,x_{u} \\ y = y_{A} + k\,y_{u} \end{cases} \qquad (k \in \mathbb{R})
+$$
+
+**Par deux points** $A$ et $B$ : $y - y_{A} = \dfrac{y_{B} - y_{A}}{x_{B} - x_{A}}\,(x - x_{A})$.
+
+**Exemple.** $A(1\,;\,2)$ et $B(3\,;\,8)$ : pente $3$, donc $y - 2 = 3(x - 1)$, soit $y = 3x - 1$. En $x = 5$ : $y = 14$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Choisis la forme selon les données : point et vecteur directeur, ou deux points.
+2. Calcule la pente $\dfrac{y_{B} - y_{A}}{x_{B} - x_{A}}$ si besoin.
+3. Passe d'une forme à l'autre en éliminant $k$ (équations paramétriques) ou en isolant $y$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Prendre $(x_{A}\,;\,y_{A})$ comme vecteur directeur.
+- Inverser abscisses et ordonnées dans la pente.
+- Diviser par zéro si $x_{B} = x_{A}$ (droite verticale : $x = x_{A}$).
+
+</Callout>
+
+</Section>

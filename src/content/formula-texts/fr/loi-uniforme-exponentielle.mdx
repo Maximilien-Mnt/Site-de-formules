@@ -1,0 +1,75 @@
+---
+title: Lois uniforme et exponentielle
+summary: La loi uniforme répartit les chances également sur un intervalle. La loi exponentielle de paramètre λ modélise une durée de vie sans vieillissement.
+aliases: [loi à densité, loi exponentielle, loi uniforme, durée de vie, absence de mémoire, désintégration radioactive]
+keywords: [densité, durée de vie, exponentielle, uniforme, sans mémoire, attente]
+variableNames:
+  X: Une variable aléatoire continue
+  t: Une durée ou un instant (positif)
+  '\lambda': Le paramètre de la loi exponentielle (taux, positif)
+  s: Une durée déjà écoulée
+  a: La borne inférieure de l'intervalle uniforme
+  b: La borne supérieure de l'intervalle uniforme
+  c: Début de l'intervalle étudié
+  d: Fin de l'intervalle étudié
+variantLabels:
+  expectation: Espérance de la loi exponentielle
+  memoryless: Absence de mémoire
+  uniform: Loi uniforme
+---
+
+<Section kind="intuition">
+
+Quand une variable peut prendre **toutes les valeurs d'un intervalle**, on ne donne plus la probabilité de chaque valeur (elle est nulle) mais celle d'un intervalle. La loi **uniforme** attribue la même chance à tous les endroits. La loi **exponentielle** décrit une attente ou une durée de vie pour un objet qui « ne vieillit pas » : il a la même chance de tomber en panne dans l'heure qui vient, qu'il soit neuf ou vieux.
+
+</Section>
+
+<Section kind="explanation">
+
+**Loi exponentielle** de paramètre $\lambda > 0$ :
+
+$$
+P(X \leq t) = 1 - e^{-\lambda t} \qquad P(X \geq t) = e^{-\lambda t} \qquad E(X) = \frac{1}{\lambda}
+$$
+
+**Exemple.** Avec $\lambda = 0{,}5$ : $P(X \leq 2) = 1 - e^{-1} \approx 0{,}632$ et $E(X) = 2$.
+
+**Absence de mémoire.** $P(X \geq s + t \mid X \geq s) = P(X \geq t)$ : sachant que l'objet a déjà fonctionné $s$, sa probabilité de durer encore $t$ est la même que pour un objet neuf.
+
+**Loi uniforme** sur $[a\,;\,b]$ : $P(c \leq X \leq d) = \dfrac{d - c}{b - a}$. Pour $X$ uniforme sur $[0\,;\,10]$, $P(2 \leq X \leq 5) = \dfrac{3}{10} = 0{,}3$.
+
+</Section>
+
+<Section kind="history">
+
+La loi exponentielle décrit la durée de vie des noyaux radioactifs, dont la loi de décroissance est établie par Ernest Rutherford et Frederick Soddy vers 1902. Elle est aussi la loi des temps d'attente dans les files d'attente et les réseaux.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère la loi : **uniforme** (« au hasard dans un intervalle ») ou **exponentielle** (« durée de vie sans vieillissement »).
+2. Pour l'exponentielle, utilise $P(X \leq t) = 1 - e^{-\lambda t}$, ou $P(X \geq t) = e^{-\lambda t}$ pour « dure au moins $t$ ».
+3. Pour l'uniforme, calcule le rapport des longueurs d'intervalles.
+
+</Section>
+
+<Section kind="applications">
+
+- **Physique** : demi-vie d'un élément radioactif.
+- **Fiabilité** : durée de vie d'une ampoule ou d'un composant électronique.
+- **Réseaux et files d'attente** : durée entre deux arrivées.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Confondre $\lambda$ et l'espérance : $E(X) = \dfrac{1}{\lambda}$.
+- Oublier que $P(X = t) = 0$ pour une loi à densité (seuls les intervalles ont une probabilité non nulle).
+- Se tromper entre $P(X \leq t)$ et $P(X \geq t)$.
+
+</Callout>
+
+</Section>

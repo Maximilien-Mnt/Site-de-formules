@@ -1,0 +1,14 @@
+title: Somme des carrés de 1 à 5
+statement: |
+  Que vaut $1^{2} + 2^{2} + 3^{2} + 4^{2} + 5^{2}$ ?
+choices:
+  a: '$55$'
+  b: '$225$'
+  c: '$30$'
+  d: '$15$'
+hints:
+  - 'Attention à ne pas confondre avec $(1 + 2 + 3 + 4 + 5)^{2}$.'
+solution: |
+  $1 + 4 + 9 + 16 + 25 = 55$, et $\dfrac{5 \times 6 \times 11}{6} = 55$.
+
+  La réponse b est $(1 + 2 + 3 + 4 + 5)^{2} = 15^{2} = 225$ : c'est le carré de la somme, pas la somme des carrés.

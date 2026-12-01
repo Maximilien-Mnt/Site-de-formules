@@ -1,0 +1,70 @@
+---
+title: Arrangements et permutations
+summary: Pour ranger k éléments pris parmi n quand l'ordre compte, on compte n!/(n−k)! listes. Pour ranger tous les éléments, on compte n! permutations.
+aliases: [arrangements, permutations, factorielle, anagrammes, listes ordonnées, podium]
+keywords: [ordre, listes, factorielle, anagrammes, dénombrement, code]
+variableNames:
+  n: Le nombre d'éléments disponibles
+  k: Le nombre d'éléments choisis
+variantLabels:
+  permutations: Permutations de n éléments
+  with-repetition: Listes avec répétition possible
+---
+
+<Section kind="intuition">
+
+Pour un podium à 3 places parmi 10 coureurs, tu as 10 choix pour la première place, puis 9 pour la deuxième, puis 8 pour la troisième : $10 \times 9 \times 8 = 720$. **L'ordre compte** (arriver premier n'est pas arriver troisième).
+
+</Section>
+
+<Section kind="explanation">
+
+**Arrangements** de $k$ éléments parmi $n$ (sans répétition, l'ordre compte) :
+
+$$
+A_{n}^{k} = n \times (n - 1) \times \dots \times (n - k + 1) = \frac{n!}{(n - k)!}
+$$
+
+**Permutations** (on range les $n$ éléments) : $P_{n} = n! = n \times (n-1) \times \dots \times 1$.
+
+**Avec répétition** possible (code, mot de passe) : $n^{k}$ listes.
+
+**Exemples.** $A_{10}^{3} = 720$ ; $5! = 120$ façons de ranger $5$ livres ; un code à $4$ chiffres : $10^{4} = 10\,000$ possibilités.
+
+**Lien avec les combinaisons** : $\dbinom{n}{k} = \dfrac{A_{n}^{k}}{k!}$ (on divise par les $k!$ ordres possibles).
+
+</Section>
+
+<Section kind="history">
+
+La notation $n!$ est introduite par Christian Kramp en 1808. Le dénombrement des arrangements et des permutations est bien plus ancien : des mathématiciens indiens, arabes et européens l'ont étudié pour compter des mots ou des jeux.
+
+</Section>
+
+<Section kind="methods">
+
+1. Demande-toi si **l'ordre compte**. Oui : arrangements ou permutations ; non : combinaisons.
+2. Demande-toi si les **répétitions** sont possibles. Oui : $n^{k}$ ; non : $A_{n}^{k}$.
+3. Calcule en écrivant les $k$ facteurs décroissants plutôt que les factorielles en entier.
+
+</Section>
+
+<Section kind="applications">
+
+- **Mots de passe et codes** : nombre de combinaisons possibles.
+- **Classements, podiums, plannings** : ordres possibles.
+- **Anagrammes** : $5! = 120$ anagrammes d'un mot de $5$ lettres distinctes.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Utiliser un arrangement quand l'**ordre ne compte pas** (c'est une combinaison).
+- Oublier que les arrangements supposent qu'on ne peut **pas** répéter un élément.
+- Pour des anagrammes avec des lettres répétées, diviser par les permutations des lettres identiques.
+
+</Callout>
+
+</Section>

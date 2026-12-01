@@ -1,0 +1,7 @@
+title: La norme de (5 ; 12)
+statement: |
+  Calcule la norme du vecteur $\vec{u}(5\,;\,12)$.
+hints:
+  - 'Utilise $\sqrt{x^{2} + y^{2}}$.'
+solution: |
+  $\lVert\vec{u}\rVert = \sqrt{25 + 144} = \sqrt{169} = 13$.

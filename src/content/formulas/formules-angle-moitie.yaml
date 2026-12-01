@@ -1,0 +1,18 @@
+subject: math
+domain: trigonometry
+topics: [trigonometry, tangent]
+level: 5
+difficulty: 3
+latex: 't = \tan\dfrac{x}{2} \Rightarrow \cos x = \dfrac{1 - t^{2}}{1 + t^{2}} \quad \sin x = \dfrac{2t}{1 + t^{2}} \quad \tan x = \dfrac{2t}{1 - t^{2}}'
+variants:
+  - id: tan-half-squared
+    latex: '\tan^{2}\dfrac{x}{2} = \dfrac{1 - \cos x}{1 + \cos x}'
+  - id: cot-half-squared
+    latex: '\cot^{2}\dfrac{x}{2} = \dfrac{1 + \cos x}{1 - \cos x}'
+variables:
+  - { symbol: 'x' }
+  - { symbol: 't' }
+prerequisites: [formules-duplication, relations-tangente-cotangente]
+related: [formules-addition-tangente, primitives-complementaires]
+confusedWith: []
+status: draft

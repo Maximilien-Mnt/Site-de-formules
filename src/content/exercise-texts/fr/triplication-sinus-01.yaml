@@ -1,0 +1,7 @@
+title: Calculer sin 90° avec sin 30°
+statement: |
+  Sachant que $\sin 30^\circ = \dfrac{1}{2}$, calcule $\sin 90^\circ$ avec la formule de l'angle triple.
+hints:
+  - 'Prends $x = 30^\circ$ et $3x = 90^\circ$.'
+solution: |
+  $\sin 90^\circ = 3 \times \dfrac{1}{2} - 4 \times \left(\dfrac{1}{2}\right)^{3} = \dfrac{3}{2} - \dfrac{1}{2} = 1$.

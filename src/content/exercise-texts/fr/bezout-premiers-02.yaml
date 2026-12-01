@@ -1,0 +1,14 @@
+title: Prouver que deux nombres sont premiers entre eux
+statement: |
+  Quelle égalité prouve que $5$ et $7$ sont premiers entre eux ?
+choices:
+  a: '$5 \times 3 - 7 \times 2 = 1$'
+  b: '$5 \times 7 = 35$'
+  c: '$5 + 7 = 12$'
+  d: '$7 \times 2 - 5 = 9$'
+hints:
+  - 'Cherche une égalité de la forme $5u + 7v = 1$ avec $u$ et $v$ entiers.'
+solution: |
+  $5 \times 3 + 7 \times (-2) = 15 - 14 = 1$ est une relation de Bézout : elle prouve que $\gcd(5, 7) = 1$.
+
+  Les autres égalités ne sont pas de la forme $au + bv = 1$.

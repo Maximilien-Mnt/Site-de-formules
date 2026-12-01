@@ -1,0 +1,55 @@
+---
+title: Limites qui définissent le nombre e
+summary: Le nombre e est la limite de (1 + 1/x)^x quand x tend vers l'infini, ou de (1 + x)^(1/x) quand x tend vers 0. On en déduit (1 + t/n)^n → e^t.
+aliases: [définition de e, intérêts composés continus, limite de e, nombre d'Euler]
+keywords: [nombre e, limite, intérêts composés, exponentielle, croissance continue]
+variableNames:
+  x: La variable
+  e: Le nombre e, environ 2,71828
+  t: Un réel (le taux)
+  n: Un entier qui tend vers l'infini
+variantLabels:
+  compound-interest: Intérêts composés continus
+---
+
+<Section kind="intuition">
+
+Place 1 € à 100 % par an. Avec un versement annuel, tu as $2$ €. Avec des intérêts composés chaque mois, $\left(1 + \dfrac{1}{12}\right)^{12} \approx 2{,}613$ €. Plus on compose souvent, plus on s'approche d'une limite : $e \approx 2{,}71828$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\lim_{x \to +\infty}\left(1 + \frac{1}{x}\right)^{x} = e \qquad \lim_{x \to 0}(1 + x)^{1/x} = e \qquad \lim_{n \to +\infty}\left(1 + \frac{t}{n}\right)^{n} = e^{t}
+$$
+
+**Exemple.** $\left(1 + \dfrac{1}{1000}\right)^{1000} \approx 2{,}7169$ ; $\left(1 + \dfrac{2}{n}\right)^{n} \to e^{2}$.
+
+</Section>
+
+<Section kind="history">
+
+Jacques Bernoulli rencontre cette limite en 1683 en étudiant les intérêts composés. Euler introduit la lettre $e$ vers 1727–1731.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère la forme $(1 + \text{quantité qui tend vers } 0)^{\text{quantité qui tend vers } \infty}$.
+2. Fais apparaître $\left(1 + \dfrac{1}{u}\right)^{u}$ ou $\left(1 + \dfrac{t}{n}\right)^{n}$ par un changement de variable.
+3. Conclus avec $e$ ou $e^{t}$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Croire que $1^{\infty} = 1$ : c'est une forme **indéterminée**.
+- Oublier l'exposant $t$ : $\left(1 + \dfrac{t}{n}\right)^{n} \to e^{t}$ et non $e$.
+- Confondre avec $\left(1 + \dfrac{1}{n}\right)^{2n} \to e^{2}$.
+
+</Callout>
+
+</Section>

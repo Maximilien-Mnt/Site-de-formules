@@ -1,0 +1,7 @@
+order: 9
+pdfSection: 8
+domain: trigonometry
+icon: triangle
+levels: [3, 3]
+formulas: [pythagore, trigonometrie-triangle-rectangle]
+status: draft

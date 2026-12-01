@@ -1,0 +1,7 @@
+title: Résoudre un système avec Cramer
+statement: |
+  Résous $\begin{cases} 2x + y = 5 \\ x + 3y = 10 \end{cases}$ avec la règle de Cramer. Quelle est la valeur de $y$ ?
+hints:
+  - 'Calcule $\det A = 2 \times 3 - 1 \times 1$.'
+solution: |
+  $\det A = 5$. $y = \dfrac{2 \times 10 - 5 \times 1}{5} = \dfrac{15}{5} = 3$ (et $x = \dfrac{5 \times 3 - 1 \times 10}{5} = 1$).

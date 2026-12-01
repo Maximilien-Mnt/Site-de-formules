@@ -1,0 +1,54 @@
+---
+title: Règle de l'Hôpital
+summary: Pour une limite de f/g de forme 0/0 ou ∞/∞, on peut dériver le numérateur et le dénominateur séparément, si la limite du nouveau quotient existe.
+aliases: [règle de l'Hôpital, règle de L'Hospital, forme indéterminée, limite d'un quotient]
+keywords: [forme indéterminée, limite, dérivée, quotient, 0 sur 0]
+variableNames:
+  f: Le numérateur
+  g: Le dénominateur
+  a: Le point (ou ±∞) vers lequel x tend
+---
+
+<Section kind="intuition">
+
+Près de $a$, une fonction dérivable ressemble à sa tangente. Si $f(a) = g(a) = 0$, le rapport $\dfrac{f}{g}$ se compare aux **pentes** $f'(a)$ et $g'(a)$ : c'est le rapport des dérivées.
+
+</Section>
+
+<Section kind="explanation">
+
+Si $\dfrac{f(x)}{g(x)}$ a la forme $\dfrac{0}{0}$ ou $\dfrac{\infty}{\infty}$ en $a$, et si $\dfrac{f'(x)}{g'(x)}$ a une limite :
+
+$$
+\lim_{x \to a}\frac{f(x)}{g(x)} = \lim_{x \to a}\frac{f'(x)}{g'(x)}
+$$
+
+**Exemple.** $\displaystyle\lim_{x \to 0}\frac{1 - \cos x}{x^{2}} = \lim_{x \to 0}\frac{\sin x}{2x} = \lim_{x \to 0}\frac{\cos x}{2} = \frac{1}{2}$ (on l'applique deux fois).
+
+</Section>
+
+<Section kind="history">
+
+La règle est publiée en 1696 par le marquis de l'Hôpital dans son *Analyse des infiniment petits* ; elle est généralement attribuée aux leçons de Jean Bernoulli, dont l'Hôpital était l'élève.
+
+</Section>
+
+<Section kind="methods">
+
+1. Vérifie que la forme est bien **indéterminée** ($\dfrac{0}{0}$ ou $\dfrac{\infty}{\infty}$).
+2. Dérive le numérateur et le dénominateur **séparément** (pas la dérivée du quotient).
+3. Recalcule la limite, et recommence si la forme reste indéterminée.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Appliquer la règle sans forme indéterminée.
+- Utiliser la dérivée du **quotient** $\left(\dfrac{f}{g}\right)'$ au lieu de $\dfrac{f'}{g'}$.
+- Conclure quand $\dfrac{f'}{g'}$ n'a pas de limite : la règle ne dit alors rien.
+
+</Callout>
+
+</Section>

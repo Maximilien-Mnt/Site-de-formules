@@ -1,0 +1,7 @@
+title: Simplifier √75
+statement: |
+  On écrit $\sqrt{75}$ sous la forme $k\sqrt{3}$ avec $k$ entier. Quelle est la valeur de $k$ ?
+hints:
+  - 'Écris $75 = 25 \times 3$.'
+solution: |
+  $\sqrt{75} = \sqrt{25 \times 3} = \sqrt{25} \times \sqrt{3} = 5\sqrt{3}$. Donc $k = 5$.

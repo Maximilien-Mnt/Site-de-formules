@@ -1,0 +1,21 @@
+subject: math
+domain: geometry
+topics: [planes, distances, coordinates]
+level: 5
+difficulty: 3
+latex: '\operatorname{dist}(M, \mathcal{P}) = \dfrac{\lvert a\,x_{M} + b\,y_{M} + c\,z_{M} + d \rvert}{\sqrt{a^{2} + b^{2} + c^{2}}}'
+variants:
+  - id: normal-vector
+    latex: '\operatorname{dist}(M, \mathcal{P}) = \dfrac{\lvert \overrightarrow{AM} \cdot \vec{n} \rvert}{\lVert\vec{n}\rVert}'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'd' }
+  - { symbol: 'x_{M}' }
+  - { symbol: 'y_{M}' }
+  - { symbol: 'z_{M}' }
+prerequisites: [equations-plan-espace, distance-point-droite]
+related: [distance-point-droite-espace, produit-scalaire-norme-espace]
+confusedWith: []
+status: draft

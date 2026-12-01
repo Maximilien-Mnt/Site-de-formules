@@ -1,0 +1,7 @@
+title: Un podium
+statement: |
+  Huit coureurs participent à une course. Combien de podiums différents (1er, 2e, 3e) est-il possible d'obtenir ?
+hints:
+  - 'L''ordre compte : c''est $A_{8}^{3}$.'
+solution: |
+  $A_{8}^{3} = 8 \times 7 \times 6 = 336$.

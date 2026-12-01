@@ -1,0 +1,7 @@
+title: Regrouper pour calculer vite
+statement: |
+  Calcule $36 + 47 + 14$ en regroupant astucieusement.
+hints:
+  - 'Quels deux nombres font un compte rond quand on les additionne ?'
+solution: |
+  $36 + 47 + 14 = (36 + 14) + 47 = 50 + 47 = 97$.

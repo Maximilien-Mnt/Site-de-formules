@@ -1,0 +1,77 @@
+---
+title: Forme trigonométrique et formule de Moivre
+summary: Un nombre complexe s'écrit r(cos θ + i sin θ) avec son module r et son argument θ. Élever à la puissance n multiplie l'argument par n.
+aliases: [forme trigonométrique, argument, formule de De Moivre, puissance d'un complexe, coordonnées polaires]
+keywords: [module, argument, puissance, rotation, complexe, trigonométrie]
+variableNames:
+  r: Le module de z
+  '\theta': L'argument de z (en radians)
+  n: Un entier
+  z: Un nombre complexe non nul
+variantLabels:
+  polar: Forme trigonométrique
+  product: Produit de deux complexes
+---
+
+<Section kind="intuition">
+
+Multiplier par un nombre complexe, c'est **tourner et agrandir** : les modules se multiplient, les angles s'additionnent. Élever à la puissance $n$, c'est donc multiplier $n$ fois l'angle et élever $n$ fois le module.
+
+</Section>
+
+<Section kind="explanation">
+
+Tout nombre complexe non nul s'écrit $z = r(\cos\theta + i\sin\theta)$, avec $r = \lvert z \rvert$ et $\theta = \arg z$. Alors :
+
+$$
+z^{n} = r^{n}\bigl(\cos(n\theta) + i\sin(n\theta)\bigr)
+$$
+
+(**formule de Moivre** pour $r = 1$ : $(\cos\theta + i\sin\theta)^{n} = \cos(n\theta) + i\sin(n\theta)$.)
+
+**Exemple.** $1 + i = \sqrt{2}\left(\cos\dfrac{\pi}{4} + i\sin\dfrac{\pi}{4}\right)$ donc $(1 + i)^{8} = (\sqrt{2})^{8}\bigl(\cos 2\pi + i\sin 2\pi\bigr) = 16$.
+
+**Produit.** $z\,z' = r\,r'\bigl(\cos(\theta + \theta') + i\sin(\theta + \theta')\bigr)$ : on multiplie les modules et on additionne les arguments.
+
+</Section>
+
+<Section kind="proof">
+
+Pour le produit, on développe et on utilise les formules d'addition : $(\cos\theta + i\sin\theta)(\cos\theta' + i\sin\theta') = (\cos\theta\cos\theta' - \sin\theta\sin\theta') + i(\sin\theta\cos\theta' + \cos\theta\sin\theta') = \cos(\theta + \theta') + i\sin(\theta + \theta')$. La formule de Moivre en découle par récurrence sur $n$. ∎
+
+</Section>
+
+<Section kind="history">
+
+Abraham de Moivre, un mathématicien français installé à Londres, publie une relation équivalente en 1722. Leonhard Euler en donne ensuite la version moderne avec l'exponentielle complexe (1748).
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule le **module** $r = \sqrt{a^{2} + b^{2}}$.
+2. Trouve l'**argument** $\theta$ avec $\cos\theta = \dfrac{a}{r}$ et $\sin\theta = \dfrac{b}{r}$.
+3. Applique $z^{n} = r^{n}(\cos n\theta + i\sin n\theta)$.
+4. Revient à la forme algébrique si besoin.
+
+</Section>
+
+<Section kind="applications">
+
+- **Puissances d'un nombre complexe** sans développer.
+- **Trigonométrie** : exprimer $\cos 3\theta$ ou $\sin 3\theta$ en fonction de $\cos\theta$ et $\sin\theta$.
+- **Rotations** : composer des rotations du plan.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier d'élever le **module** à la puissance $n$ (et pas seulement l'angle).
+- Se tromper de quadrant pour l'argument : utilise le cosinus **et** le sinus.
+- Mélanger degrés et radians.
+
+</Callout>
+
+</Section>

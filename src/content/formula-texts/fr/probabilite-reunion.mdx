@@ -1,0 +1,60 @@
+---
+title: Probabilité d'une réunion
+summary: La probabilité que A ou B se réalise est P(A) + P(B) − P(A ∩ B). On retire l'intersection, comptée deux fois.
+aliases: [probabilité de A ou B, réunion d'événements, événements incompatibles, intersection]
+keywords: [réunion, intersection, ou, événements incompatibles]
+variableNames:
+  A: Un premier événement
+  B: Un second événement
+variantLabels:
+  disjoint: Événements incompatibles
+---
+
+<Section kind="intuition">
+
+Si tu additionnes $P(A)$ et $P(B)$, les issues qui réalisent **à la fois** $A$ et $B$ sont comptées **deux fois**. Il faut donc les retirer une fois.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+P(A \cup B) = P(A) + P(B) - P(A \cap B)
+$$
+
+**Exemple.** On lance un dé. $A$ : « le résultat est pair » ($\{2, 4, 6\}$), $B$ : « le résultat est au moins 5 » ($\{5, 6\}$). $A \cap B = \{6\}$ et :
+
+$P(A \cup B) = \dfrac{3}{6} + \dfrac{2}{6} - \dfrac{1}{6} = \dfrac{4}{6} = \dfrac{2}{3}$.
+
+**Événements incompatibles** ($A \cap B = \varnothing$) : $P(A \cup B) = P(A) + P(B)$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule $P(A)$ et $P(B)$.
+2. Détermine **l'intersection** $A \cap B$ (les issues communes) et sa probabilité.
+3. Applique la formule.
+4. Pour « au moins un », pense aussi à $1 - P(\text{aucun})$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Jeux de cartes** : « cœur ou roi » dans un jeu de 32 cartes : $\dfrac{8}{32} + \dfrac{4}{32} - \dfrac{1}{32} = \dfrac{11}{32}$.
+- **Qualité** : probabilité qu'une pièce ait un défaut de type 1 ou de type 2.
+- **Sondages** : personnes qui aiment l'un ou l'autre de deux produits.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Additionner $P(A)$ et $P(B)$ sans retirer l'intersection (on peut même dépasser $1$).
+- Croire que deux événements sont incompatibles sans l'avoir vérifié.
+- Confondre « A ou B » (réunion) et « A et B » (intersection).
+
+</Callout>
+
+</Section>

@@ -1,0 +1,15 @@
+title: Quelle égalité illustre l'associativité ?
+statement: |
+  Quelle égalité illustre l'**associativité** de l'addition ?
+choices:
+  a: '$(2 + 3) + 4 = 2 + (3 + 4)$'
+  b: '$2 + 3 = 3 + 2$'
+  c: '$2 \times (3 + 4) = 2 \times 3 + 2 \times 4$'
+  d: '$(2 - 3) - 4 = 2 - (3 - 4)$'
+hints:
+  - 'L''associativité parle de la place des parenthèses.'
+solution: |
+  - a : on change seulement les parenthèses : c'est l'associativité.
+  - b : on change l'ordre des nombres : c'est la commutativité.
+  - c : c'est la distributivité de la multiplication sur l'addition.
+  - d : c'est faux, car la soustraction n'est pas associative.

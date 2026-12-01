@@ -1,0 +1,8 @@
+title: Une borne de l'intervalle de fluctuation
+statement: |
+  Dans une population, $30\,\%$ des personnes ont une certaine caractéristique ($p = 0{,}3$). On prélève un échantillon de $n = 400$ personnes.
+  Quelle est la borne supérieure de l'intervalle de fluctuation à $95\,\%$ (formule $p \pm \dfrac{1}{\sqrt{n}}$) ?
+hints:
+  - 'Calcule $\dfrac{1}{\sqrt{400}}$.'
+solution: |
+  $\dfrac{1}{\sqrt{400}} = \dfrac{1}{20} = 0{,}05$ donc $I = [0{,}25\,;\,0{,}35]$. La borne supérieure est $0{,}35$.

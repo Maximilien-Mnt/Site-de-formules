@@ -1,0 +1,51 @@
+---
+title: Distance entre deux droites non coplanaires
+summary: La distance entre deux droites de l'espace non parallèles est la valeur absolue du produit mixte de A1A2, u1 et u2, divisée par la norme du produit vectoriel des vecteurs directeurs.
+aliases: [droites gauches, distance entre deux droites, plus courte distance, perpendiculaire commune]
+keywords: [droites non coplanaires, distance, produit mixte, perpendiculaire commune]
+variableNames:
+  'd_{1}': La première droite
+  'd_{2}': La seconde droite
+  'A_{1}': Un point de d1
+  'A_{2}': Un point de d2
+  '\vec{u}_{1}': Un vecteur directeur de d1
+  '\vec{u}_{2}': Un vecteur directeur de d2
+---
+
+<Section kind="intuition">
+
+Entre deux droites « gauches » (ni sécantes ni parallèles), il existe une unique **perpendiculaire commune**, dont la longueur est la distance cherchée. Le vecteur $\vec{u}_{1} \wedge \vec{u}_{2}$ est perpendiculaire aux deux droites : on projette $\overrightarrow{A_{1}A_{2}}$ dessus.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\operatorname{dist}(d_{1}, d_{2}) = \frac{\bigl\lvert \overrightarrow{A_{1}A_{2}} \cdot (\vec{u}_{1} \wedge \vec{u}_{2}) \bigr\rvert}{\lVert \vec{u}_{1} \wedge \vec{u}_{2} \rVert}
+$$
+
+**Exemple.** $d_{1}$ passe par $(0, 0, 0)$ avec $\vec{u}_{1}(1, 0, 0)$ ; $d_{2}$ passe par $(0, 0, 5)$ avec $\vec{u}_{2}(0, 1, 0)$. Alors $\vec{u}_{1} \wedge \vec{u}_{2} = (0, 0, 1)$, $\overrightarrow{A_{1}A_{2}} = (0, 0, 5)$ et la distance vaut $5$.
+
+Si les droites sont **parallèles**, $\vec{u}_{1} \wedge \vec{u}_{2} = \vec{0}$ : la formule ne s'applique pas (utilise la distance point-droite).
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule $\vec{u}_{1} \wedge \vec{u}_{2}$ (vérifie qu'il n'est pas nul).
+2. Calcule $\overrightarrow{A_{1}A_{2}}$ et son produit scalaire avec $\vec{u}_{1} \wedge \vec{u}_{2}$.
+3. Valeur absolue, puis division par $\lVert \vec{u}_{1} \wedge \vec{u}_{2} \rVert$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Appliquer la formule à deux droites **parallèles**.
+- Oublier la valeur absolue.
+- Oublier de diviser par la norme du produit vectoriel.
+
+</Callout>
+
+</Section>

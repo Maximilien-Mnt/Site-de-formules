@@ -1,0 +1,12 @@
+subject: math
+domain: arithmetic
+level: 3
+difficulty: 1
+formulas: [vitesse-moyenne]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 75
+  tolerance: 0
+  unit: km/h
+status: draft

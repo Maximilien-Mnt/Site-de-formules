@@ -1,0 +1,10 @@
+subject: math
+domain: algebra
+level: 3
+difficulty: 2
+formulas: [equation-premier-degre]
+kind: qcm
+estimatedMinutes: 3
+choices: [a, b, c, d]
+correct: [a]
+status: draft

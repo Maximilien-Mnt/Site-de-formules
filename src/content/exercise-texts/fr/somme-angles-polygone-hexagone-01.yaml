@@ -1,0 +1,7 @@
+title: Les angles d'un hexagone
+statement: |
+  Quelle est la somme des angles d'un hexagone convexe, en degrés ?
+hints:
+  - 'Un hexagone a 6 côtés.'
+solution: |
+  $S = (6 - 2) \times 180^\circ = 4 \times 180^\circ = 720^\circ$.

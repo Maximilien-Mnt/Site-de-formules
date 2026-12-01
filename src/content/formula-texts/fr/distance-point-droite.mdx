@@ -1,0 +1,67 @@
+---
+title: Distance d'un point à une droite
+summary: La distance du point M(x0 ; y0) à la droite d'équation ax + by + c = 0 est |ax0 + by0 + c| divisée par la racine de a² + b².
+aliases: [distance à une droite, distance d'un point à une droite, plus courte distance, projection orthogonale]
+keywords: [distance, droite, point, perpendiculaire, valeur absolue]
+variableNames:
+  d: La distance du point à la droite
+  a: Le coefficient de x dans l'équation de la droite
+  b: Le coefficient de y dans l'équation de la droite
+  c: Le terme constant de l'équation de la droite
+  'x_{0}': L'abscisse du point
+  'y_{0}': L'ordonnée du point
+---
+
+<Section kind="intuition">
+
+La distance d'un point à une droite est la longueur du plus court chemin : celui qui est **perpendiculaire** à la droite. L'expression $ax_{0} + by_{0} + c$ vaut $0$ quand le point est sur la droite, et grandit en valeur absolue quand on s'en éloigne ; on la « normalise » en divisant par $\sqrt{a^{2} + b^{2}}$.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour une droite $\mathcal{D}$ d'équation $ax + by + c = 0$ et un point $M(x_{0}\,;\,y_{0})$, dans un repère orthonormé :
+
+$$
+d(M, \mathcal{D}) = \frac{\lvert a\,x_{0} + b\,y_{0} + c \rvert}{\sqrt{a^{2} + b^{2}}}
+$$
+
+**Exemple.** Droite $3x + 4y - 15 = 0$ et point $M(1\,;\,2)$ : $d = \dfrac{\lvert 3 + 8 - 15 \rvert}{\sqrt{9 + 16}} = \dfrac{4}{5} = 0{,}8$.
+
+**Distance de l'origine** à $x + y - 2 = 0$ : $d = \dfrac{\lvert -2 \rvert}{\sqrt{2}} = \sqrt{2} \approx 1{,}414$.
+
+</Section>
+
+<Section kind="proof">
+
+Soit $H$ le projeté orthogonal de $M$ sur $\mathcal{D}$ et $A$ un point de $\mathcal{D}$. Le vecteur $\vec{n}(a\,;\,b)$ est normal à $\mathcal{D}$, donc $\overrightarrow{AM} \cdot \vec{n} = \pm\,HM \times \lVert\vec{n}\rVert$. Or $\overrightarrow{AM} \cdot \vec{n} = a(x_{0} - x_{A}) + b(y_{0} - y_{A}) = ax_{0} + by_{0} + c$ car $A \in \mathcal{D}$. D'où $HM = \dfrac{\lvert ax_{0} + by_{0} + c \rvert}{\sqrt{a^{2} + b^{2}}}$. ∎
+
+</Section>
+
+<Section kind="methods">
+
+1. Écris l'équation de la droite sous la forme $ax + by + c = 0$.
+2. Remplace $x$ et $y$ par les coordonnées du point dans $ax + by + c$, et prends la **valeur absolue**.
+3. Divise par $\sqrt{a^{2} + b^{2}}$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Géométrie** : rayon d'un cercle tangent à une droite, hauteur d'un triangle.
+- **Optimisation** : marge d'un séparateur linéaire (SVM) en apprentissage automatique.
+- **Robotique** : distance à un mur ou à un obstacle rectiligne.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier la **valeur absolue** (une distance est positive).
+- Oublier de mettre l'équation sous la forme $ax + by + c = 0$ (le terme constant doit être du même côté).
+- Appliquer la formule dans un repère qui n'est pas orthonormé.
+
+</Callout>
+
+</Section>

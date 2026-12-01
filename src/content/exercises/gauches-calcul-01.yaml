@@ -1,0 +1,11 @@
+subject: math
+domain: geometry
+level: 6
+difficulty: 3
+formulas: [distance-deux-droites-gauches]
+kind: numeric
+estimatedMinutes: 4
+answer:
+  value: 5
+  tolerance: 0
+status: draft

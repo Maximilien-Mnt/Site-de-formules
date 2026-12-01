@@ -1,0 +1,51 @@
+---
+title: Déterminant d'une matrice 3×3 (règle de Sarrus)
+summary: Le déterminant d'une matrice 3×3 est la somme des trois produits des diagonales descendantes moins celle des trois diagonales montantes.
+aliases: [règle de Sarrus, déterminant 3x3, développement par cofacteurs, déterminant d'ordre 3]
+keywords: [Sarrus, déterminant, matrice, diagonales, cofacteur]
+variableNames:
+  A: Une matrice carrée d'ordre 3
+  'a_{ij}': Le coefficient de la ligne i et de la colonne j
+  'C_{ij}': Le cofacteur du coefficient a_ij
+variantLabels:
+  cofactor: Développement par la première ligne
+---
+
+<Section kind="intuition">
+
+Pour $2 \times 2$, on fait « diagonale descendante moins diagonale montante ». Pour $3 \times 3$, on recopie les deux premières colonnes à droite : il y a alors **trois** diagonales descendantes (qu'on additionne) et **trois** montantes (qu'on soustrait).
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\det A = (a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32}) - (a_{31}a_{22}a_{13} + a_{32}a_{23}a_{11} + a_{33}a_{21}a_{12})
+$$
+
+**Exemple.** $A = \begin{pmatrix} 1 & 2 & 3 \\ 0 & 1 & 4 \\ 5 & 6 & 0 \end{pmatrix}$ : $\det A = (0 + 40 + 0) - (15 + 24 + 0) = 1$.
+
+Le déterminant est nul si deux lignes (ou colonnes) sont proportionnelles.
+
+</Section>
+
+<Section kind="methods">
+
+1. Recopie les deux premières colonnes à droite de la matrice.
+2. Additionne les produits des trois diagonales descendantes.
+3. Soustrais les produits des trois diagonales montantes.
+4. Contrôle avec le développement par la première ligne.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Appliquer la règle de Sarrus aux matrices $4 \times 4$ : elle ne marche **qu'en dimension 3**.
+- Oublier un des six produits ou se tromper de signe.
+- Se tromper dans la double soustraction de nombres négatifs.
+
+</Callout>
+
+</Section>

@@ -1,0 +1,16 @@
+subject: math
+domain: algebra
+topics: [quadratic-equations, roots]
+level: 4
+difficulty: 2
+latex: '\Delta^{\prime} = (b^{\prime})^{2} - a c \qquad x_{1,2} = \dfrac{-b^{\prime} \pm \sqrt{\Delta^{\prime}}}{a} \quad (b = 2b^{\prime})'
+variants: []
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'c' }
+  - { symbol: 'b^{\prime}' }
+  - { symbol: '\Delta^{\prime}' }
+prerequisites: [discriminant-trinome]
+related: [factorisation-trinome, viete-somme-produit]
+confusedWith: []
+status: draft

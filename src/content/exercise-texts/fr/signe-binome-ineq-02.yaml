@@ -1,0 +1,12 @@
+title: Résoudre 2x − 6 ≥ 0
+statement: |
+  Quelles sont les solutions de $2x - 6 \geq 0$ ?
+choices:
+  a: '$x \geq 3$'
+  b: '$x \leq 3$'
+  c: '$x \geq -3$'
+  d: '$x \leq -3$'
+hints:
+  - 'La racine est $3$ et $a = 2 > 0$.'
+solution: |
+  La racine est $3$ et $a > 0$ : $2x - 6$ est positif à droite de la racine, donc $x \geq 3$.

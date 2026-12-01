@@ -1,0 +1,11 @@
+subject: math
+domain: calculus
+level: 5
+difficulty: 3
+formulas: [derivee-composee]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 54
+  tolerance: 0
+status: draft

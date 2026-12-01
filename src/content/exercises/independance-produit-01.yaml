@@ -1,0 +1,11 @@
+subject: math
+domain: probability
+level: 4
+difficulty: 1
+formulas: [evenements-independants]
+kind: numeric
+estimatedMinutes: 1
+answer:
+  value: 0.15
+  tolerance: 0
+status: draft

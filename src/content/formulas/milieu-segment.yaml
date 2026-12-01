@@ -1,0 +1,20 @@
+subject: math
+domain: geometry
+topics: [coordinates, midpoint]
+level: 4
+difficulty: 1
+latex: 'x_{M} = \dfrac{x_{A} + x_{B}}{2} \qquad y_{M} = \dfrac{y_{A} + y_{B}}{2}'
+variants:
+  - id: vector
+    latex: '\overrightarrow{AM} = \dfrac{1}{2}\,\overrightarrow{AB}'
+variables:
+  - { symbol: 'x_{M}' }
+  - { symbol: 'y_{M}' }
+  - { symbol: 'x_{A}' }
+  - { symbol: 'y_{A}' }
+  - { symbol: 'x_{B}' }
+  - { symbol: 'y_{B}' }
+prerequisites: [moyenne-arithmetique]
+related: [distance-plan, equation-cercle]
+confusedWith: []
+status: draft

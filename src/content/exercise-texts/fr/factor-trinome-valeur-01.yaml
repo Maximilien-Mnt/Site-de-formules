@@ -1,0 +1,9 @@
+title: Factoriser puis évaluer
+statement: |
+  Le trinôme $2x^{2} - 8x + 6$ a pour racines $1$ et $3$. Écris-le sous forme factorisée, puis calcule sa valeur en $x = 5$.
+hints:
+  - 'N''oublie pas le facteur $a = 2$.'
+solution: |
+  $2x^{2} - 8x + 6 = 2(x - 1)(x - 3)$. En $x = 5$ : $2 \times 4 \times 2 = 16$.
+
+  Vérification : $2 \times 25 - 40 + 6 = 16$.

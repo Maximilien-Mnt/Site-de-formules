@@ -1,61 +1,62 @@
 ---
 title: Vitesse moyenne
-summary: La vitesse moyenne d'un déplacement se calcule en divisant la distance parcourue par le temps écoulé
-aliases: [vitesse, vitesse moyenne, distance, temps]
-keywords: [vitesse, distance, temps, déplacement, kilomètre par heure]
+summary: La vitesse moyenne est la distance parcourue divisée par la durée du trajet. On en déduit la distance ou la durée avec la même relation.
+aliases: [vitesse, distance temps vitesse, km/h, mouvement uniforme, durée d'un trajet]
+keywords: [vitesse, distance, durée, km/h, m/s, trajet]
 variableNames:
-  v: Vitesse moyenne (par exemple en km/h)
-  d: Distance parcourue (par exemple en km)
-  t: Temps écoulé (par exemple en h)
-variantLabels: {}
+  v: La vitesse moyenne (km/h, m/s…)
+  d: La distance parcourue
+  t: La durée du trajet
+variantLabels:
+  distance: Calculer la distance
+  time: Calculer la durée
 ---
 
 <Section kind="intuition">
 
-La vitesse moyenne, c'est la distance qu'on parcourt par unité de temps. Si tu fais 60 km en une heure, ta vitesse moyenne est de 60 km par heure. C'est comme si tu avais avancé de 60 km toutes les heures.
+Si tu roules 150 km en 2 heures, tu avances en moyenne de $75$ km **à chaque heure**. La vitesse indique la distance parcourue pour **une** unité de temps.
 
 </Section>
 
 <Section kind="explanation">
 
-Pour un déplacement de distance $d$ effectué en temps $t$ :
-
 $$
-v = \\dfrac{d}{t}
+v = \frac{d}{t} \qquad d = v \times t \qquad t = \frac{d}{v}
 $$
 
-**Exemple.** Une voiture parcourt 120 km en 1 h 30, soit 1,5 h. Sa vitesse moyenne vaut $120 \\div 1,5 = 80$ km/h.
+**Exemple.** $150$ km en $2$ h : $v = \dfrac{150}{2} = 75$ km/h.
 
-Dans ce cas, le résultat est un nombre entier, mais on peut aussi trouver un nombre décimal : on écrit alors 80,0 km/h ou simplement 80 km/h.
+**Distance.** À $60$ km/h pendant $3$ h : $d = 60 \times 3 = 180$ km.
 
-</Section>
+**Durée.** $90$ km à $45$ km/h : $t = \dfrac{90}{45} = 2$ h.
 
-<Section kind="proof">
+<Callout type="tip" title="Les unités">
 
-La vitesse est définie comme le taux de variation de la distance par rapport au temps. Pour un mouvement à vitesse constante, la distance parcourue est proportionnelle au temps, donc $v = d/t$. ∎
+Garde des unités cohérentes : km avec h (pour des km/h), m avec s (pour des m/s). Pour passer de m/s à km/h, multiplie par $3{,}6$.
+
+</Callout>
 
 </Section>
 
 <Section kind="history">
 
-Le concept de vitesse comme rapport distance sur temps a été formalisé par Galilée au début du dix-septième siècle, dans ses travaux sur le mouvement des corps.
+Au XIVe siècle, les « calculateurs de Merton » (Oxford) énoncent la règle de la vitesse moyenne pour un mouvement uniformément accéléré. Galilée (XVIIe siècle) l'utilise pour étudier la chute des corps.
 
 </Section>
 
 <Section kind="methods">
 
-1. Repère la distance parcourue ($d$) et le temps écoulé ($t$).
-2. Vérifie que les unités sont cohérentes (km et h, ou m et s).
-3. Divise la distance par le temps.
-4. Le résultat donne la vitesse moyenne dans l'unité correspondante (km/h ou m/s).
+1. Écris les données avec leurs **unités**.
+2. Convertis les durées en heures décimales si besoin ($30$ min $= 0{,}5$ h ; $20$ min $= \tfrac{1}{3}$ h).
+3. Applique la relation qui contient l'inconnue.
 
 </Section>
 
 <Section kind="applications">
 
-- **Voyage** : estimer le temps de trajet en fonction de la distance et de la vitesse moyenne.
-- **Sport** : calculer sa allure moyenne en course à pied.
-- **Sécurité routière** : comprendre pourquoi la distance de freinage augmente avec la vitesse.
+- **Transports** : durée d'un voyage, vitesse moyenne d'un train.
+- **Sport** : allure d'un coureur.
+- **Physique** : étude du mouvement.
 
 </Section>
 
@@ -63,9 +64,10 @@ Le concept de vitesse comme rapport distance sur temps a été formalisé par Ga
 
 <Callout type="warning" title="Les pièges classiques">
 
-- Oublier de convertir 1 h 30 en 1,5 h avant de diviser.
-- Confondre vitesse moyenne et vitesse instantanée (la vitesse au moment précis).
-- Additionner des vitesses moyennes au lieu de faire distance totale divisée par temps total.
+- Mélanger les unités (minutes avec des km/h).
+- Penser que $30$ min valent $0{,}30$ h : c'est $0{,}5$ h.
+- Confondre vitesse **moyenne** (sur tout le trajet) et vitesse instantanée (à un instant précis).
+- Faire la moyenne de deux vitesses au lieu de calculer distance totale divisée par durée totale.
 
 </Callout>
 

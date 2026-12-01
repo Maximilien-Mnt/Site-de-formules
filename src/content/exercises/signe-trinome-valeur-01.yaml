@@ -1,0 +1,11 @@
+subject: math
+domain: algebra
+level: 4
+difficulty: 2
+formulas: [signe-binome-trinome]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: -0.25
+  tolerance: 0
+status: draft

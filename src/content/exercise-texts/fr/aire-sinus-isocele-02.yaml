@@ -1,0 +1,14 @@
+title: Un triangle isocèle
+statement: |
+  Un triangle isocèle a deux côtés de $5$ cm qui forment un angle de $60^\circ$. Quelle est son aire ?
+choices:
+  a: 'Environ $10{,}8$ cm²'
+  b: '$12{,}5$ cm²'
+  c: '$25$ cm²'
+  d: 'Environ $6{,}3$ cm²'
+hints:
+  - 'Utilise $\sin 60^\circ = \dfrac{\sqrt{3}}{2} \approx 0{,}866$.'
+solution: |
+  $A = \dfrac{1}{2} \times 5 \times 5 \times \sin 60^\circ = 12{,}5 \times 0{,}866 \approx 10{,}8$ cm².
+
+  La réponse b oublie le sinus (elle correspondrait à un angle droit).

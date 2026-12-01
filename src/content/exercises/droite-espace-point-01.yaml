@@ -1,0 +1,11 @@
+subject: math
+domain: geometry
+level: 5
+difficulty: 2
+formulas: [equations-droite-espace]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 11
+  tolerance: 0
+status: draft

@@ -1,0 +1,7 @@
+title: Le sinus de 60°
+statement: |
+  Donne une valeur approchée au millième de $\sin\dfrac{\pi}{3}$.
+hints:
+  - 'Rappelle-toi que $\sin 60^\circ = \dfrac{\sqrt{3}}{2}$.'
+solution: |
+  $\sin\dfrac{\pi}{3} = \dfrac{\sqrt{3}}{2} \approx \dfrac{1{,}732}{2} = 0{,}866$.

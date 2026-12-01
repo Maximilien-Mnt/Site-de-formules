@@ -1,0 +1,19 @@
+subject: math
+domain: geometry
+topics: [triangles, coordinates, vectors]
+level: 4
+difficulty: 2
+latex: 'G\left(\dfrac{x_{A} + x_{B} + x_{C}}{3}\ ;\ \dfrac{y_{A} + y_{B} + y_{C}}{3}\right)'
+variants:
+  - id: vector
+    latex: '\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0}'
+  - id: median
+    latex: 'AG = \dfrac{2}{3}\,AM \quad (M \text{ milieu de } [BC])'
+variables:
+  - { symbol: 'G' }
+  - { symbol: 'x_{A}' }
+  - { symbol: 'y_{A}' }
+prerequisites: [milieu-segment]
+related: [moyenne-arithmetique, aire-triangle-coordonnees]
+confusedWith: []
+status: draft

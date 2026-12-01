@@ -1,0 +1,11 @@
+subject: math
+domain: number-theory
+level: 5
+difficulty: 3
+formulas: [congruences]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 2
+  tolerance: 0
+status: draft

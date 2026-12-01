@@ -1,0 +1,7 @@
+title: Une composante d'un produit vectoriel
+statement: |
+  Soit $\vec{u}(2\,;\,1\,;\,3)$ et $\vec{v}(1\,;\,4\,;\,2)$. Quelle est la troisième coordonnée de $\vec{u} \wedge \vec{v}$ ?
+hints:
+  - 'C''est $x_{u}y_{v} - y_{u}x_{v}$.'
+solution: |
+  $x_{u}y_{v} - y_{u}x_{v} = 2 \times 4 - 1 \times 1 = 7$.

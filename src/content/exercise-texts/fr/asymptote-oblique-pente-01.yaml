@@ -1,0 +1,7 @@
+title: Pente d'une asymptote oblique
+statement: |
+  La courbe de $f(x) = \dfrac{2x^{2} + x + 1}{x}$ admet une asymptote oblique $y = ax + b$. Quelle est la valeur de $a$ ?
+hints:
+  - 'Simplifie $\dfrac{f(x)}{x} = \dfrac{2x^{2} + x + 1}{x^{2}}$ et passe à la limite.'
+solution: |
+  $\dfrac{f(x)}{x} = 2 + \dfrac{1}{x} + \dfrac{1}{x^{2}} \to 2$, donc $a = 2$.

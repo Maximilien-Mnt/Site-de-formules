@@ -1,0 +1,7 @@
+title: La pente d'une perpendiculaire
+statement: |
+  Une droite a pour pente $2$. Quelle est la pente d'une droite qui lui est perpendiculaire (valeur décimale) ?
+hints:
+  - 'Le produit des pentes vaut $-1$.'
+solution: |
+  $2 \times m_{2} = -1$ donc $m_{2} = -\dfrac{1}{2} = -0{,}5$.

@@ -1,0 +1,11 @@
+subject: math
+domain: calculus
+level: 5
+difficulty: 3
+formulas: [asymptote-oblique]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 2
+  tolerance: 0
+status: draft

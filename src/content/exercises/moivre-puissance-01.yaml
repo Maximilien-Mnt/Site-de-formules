@@ -1,0 +1,11 @@
+subject: math
+domain: algebra
+level: 5
+difficulty: 3
+formulas: [forme-trigonometrique-moivre]
+kind: numeric
+estimatedMinutes: 4
+answer:
+  value: 16
+  tolerance: 0
+status: draft

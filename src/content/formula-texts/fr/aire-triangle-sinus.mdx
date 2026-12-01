@@ -1,0 +1,69 @@
+---
+title: Aire d'un triangle avec un sinus
+summary: L'aire d'un triangle est la moitié du produit de deux côtés par le sinus de l'angle qu'ils forment.
+aliases: [aire d'un triangle quelconque, deux côtés et un angle, demi-produit par le sinus]
+keywords: [aire, triangle, sinus, angle, deux côtés]
+variableNames:
+  A: L'aire du triangle
+  a: La longueur d'un côté
+  b: La longueur d'un deuxième côté
+  C: L'angle compris entre ces deux côtés
+variantLabels:
+  other-angle: Avec d'autres côtés
+---
+
+<Section kind="intuition">
+
+L'aire d'un triangle vaut $\dfrac{\text{base} \times \text{hauteur}}{2}$. Quand on ne connaît pas la hauteur mais un angle, on la retrouve avec le sinus : dans un triangle, la hauteur issue d'un sommet vaut un côté multiplié par le sinus de l'angle.
+
+</Section>
+
+<Section kind="explanation">
+
+Si deux côtés mesurent $a$ et $b$ et forment un angle $C$ :
+
+$$
+A = \frac{1}{2}\,a\,b\,\sin C
+$$
+
+**Exemple.** $a = 6$, $b = 8$ et $C = 30^\circ$ : $A = \dfrac{1}{2} \times 6 \times 8 \times 0{,}5 = 12$.
+
+**Cas particulier.** Si $C = 90^\circ$, $\sin C = 1$ et on retrouve $A = \dfrac{ab}{2}$.
+
+**Triangle isocèle de côtés $5$, $5$ et d'angle $60^\circ$ :** $A = \dfrac{1}{2} \times 5 \times 5 \times \dfrac{\sqrt{3}}{2} \approx 10{,}83$.
+
+</Section>
+
+<Section kind="proof">
+
+Soit $H$ le pied de la hauteur issue de $A$ sur la droite $(BC)$ (avec $BC = a$ et $AC = b$). Dans le triangle rectangle $AHC$, la hauteur vaut $h = b\sin C$. Donc $A = \dfrac{a \times h}{2} = \dfrac{1}{2}\,a\,b\sin C$. ∎
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère les **deux côtés** et **l'angle compris entre eux**.
+2. Multiplie les deux côtés et le sinus de l'angle.
+3. Divise par $2$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Topographie** : aire d'une parcelle triangulaire mesurée avec deux distances et un angle.
+- **Géométrie** : retrouver une hauteur ou un autre côté.
+- **Graphisme 3D** : aire d'un triangle d'un maillage.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Utiliser un angle qui n'est **pas compris** entre les deux côtés choisis.
+- Oublier le facteur $\dfrac{1}{2}$.
+- Laisser la calculatrice en radians.
+
+</Callout>
+
+</Section>

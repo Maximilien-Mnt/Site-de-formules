@@ -1,0 +1,17 @@
+subject: math
+domain: linear-algebra
+topics: [matrices, determinant, equations]
+level: 5
+difficulty: 3
+latex: 'x_{i} = \dfrac{\det A_{i}}{\det A} \quad (\det A \neq 0)'
+variants:
+  - id: system-2x2
+    latex: 'x = \dfrac{e\,d - b\,f}{a\,d - b\,c} \qquad y = \dfrac{a\,f - e\,c}{a\,d - b\,c}'
+variables:
+  - { symbol: 'x_{i}' }
+  - { symbol: 'A' }
+  - { symbol: 'A_{i}' }
+prerequisites: [determinant-inverse-2x2]
+related: [determinant-3x3-sarrus, inverse-matrice-adjointe]
+confusedWith: []
+status: draft

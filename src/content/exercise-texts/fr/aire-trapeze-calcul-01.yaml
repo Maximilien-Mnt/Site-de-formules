@@ -1,0 +1,8 @@
+title: Aire d'un trapèze
+statement: |
+  Un trapèze a pour bases $10$ cm et $6$ cm, et pour hauteur $4$ cm.
+  Calcule son aire, en cm².
+hints:
+  - 'Additionne les deux bases avant de multiplier par la hauteur.'
+solution: |
+  $A = \dfrac{(10 + 6) \times 4}{2} = \dfrac{64}{2} = 32$ cm².

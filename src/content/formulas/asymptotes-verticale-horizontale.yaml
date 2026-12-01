@@ -1,0 +1,16 @@
+subject: math
+domain: calculus
+topics: [limits, graphs, asymptotes]
+level: 5
+difficulty: 2
+latex: 'x = a \text{ asymptote verticale} \iff \lim_{x \to a} f(x) = \pm\infty \qquad y = b \text{ asymptote horizontale} \iff \lim_{x \to \pm\infty} f(x) = b'
+variants: []
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'x' }
+prerequisites: [limites-usuelles]
+related: [asymptote-oblique, conditions-existence]
+confusedWith: []
+status: draft

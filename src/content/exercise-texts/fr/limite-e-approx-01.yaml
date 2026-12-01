@@ -1,0 +1,7 @@
+title: Approcher e
+statement: |
+  Calcule $\left(1 + \dfrac{1}{1000}\right)^{1000}$ à la calculatrice, arrondi au dix-millième.
+hints:
+  - 'C''est $1{,}001^{1000}$.'
+solution: |
+  $1{,}001^{1000} \approx 2{,}7169$, proche de $e \approx 2{,}7183$.

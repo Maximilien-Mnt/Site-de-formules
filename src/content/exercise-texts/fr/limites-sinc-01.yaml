@@ -1,0 +1,7 @@
+title: La limite de sin x / x
+statement: |
+  Quelle est la limite de $\dfrac{\sin x}{x}$ quand $x$ tend vers $0$ ?
+hints:
+  - 'C''est le nombre dérivé de $\sin$ en $0$.'
+solution: |
+  $\dfrac{\sin x}{x} = \dfrac{\sin x - \sin 0}{x - 0}$ est le taux d'accroissement de $\sin$ en $0$. Il tend vers $(\sin)'(0) = \cos 0 = 1$.

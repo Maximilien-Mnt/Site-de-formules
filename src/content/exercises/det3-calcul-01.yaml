@@ -1,0 +1,11 @@
+subject: math
+domain: linear-algebra
+level: 5
+difficulty: 3
+formulas: [determinant-3x3-sarrus]
+kind: numeric
+estimatedMinutes: 4
+answer:
+  value: 1
+  tolerance: 0
+status: draft

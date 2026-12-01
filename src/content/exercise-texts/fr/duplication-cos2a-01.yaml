@@ -1,0 +1,7 @@
+title: Calculer cos 2a
+statement: |
+  On sait que $\cos a = 0{,}6$. Calcule $\cos 2a$ (résultat décimal).
+hints:
+  - 'Utilise la forme $\cos 2a = 2\cos^{2} a - 1$.'
+solution: |
+  $\cos 2a = 2\cos^{2} a - 1 = 2 \times 0{,}36 - 1 = 0{,}72 - 1 = -0{,}28$.

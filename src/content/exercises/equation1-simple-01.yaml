@@ -1,0 +1,11 @@
+subject: math
+domain: algebra
+level: 3
+difficulty: 1
+formulas: [equation-premier-degre]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 6
+  tolerance: 0
+status: draft

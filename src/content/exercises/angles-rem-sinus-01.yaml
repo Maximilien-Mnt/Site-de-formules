@@ -1,0 +1,11 @@
+subject: math
+domain: trigonometry
+level: 4
+difficulty: 1
+formulas: [angles-remarquables]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 0.866
+  tolerance: 0.001
+status: draft

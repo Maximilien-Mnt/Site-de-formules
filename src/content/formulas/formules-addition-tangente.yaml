@@ -1,0 +1,18 @@
+subject: math
+domain: trigonometry
+topics: [trigonometry, tangent]
+level: 4
+difficulty: 3
+latex: '\tan(x + y) = \dfrac{\tan x + \tan y}{1 - \tan x \tan y}'
+variants:
+  - id: difference
+    latex: '\tan(x - y) = \dfrac{\tan x - \tan y}{1 + \tan x \tan y}'
+  - id: double
+    latex: '\tan 2x = \dfrac{2\tan x}{1 - \tan^{2} x}'
+variables:
+  - { symbol: 'x' }
+  - { symbol: 'y' }
+prerequisites: [formules-addition-trigo, relations-tangente-cotangente]
+related: [formules-duplication, formules-angle-moitie]
+confusedWith: []
+status: draft

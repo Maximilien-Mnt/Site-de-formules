@@ -1,0 +1,11 @@
+subject: math
+domain: trigonometry
+level: 4
+difficulty: 3
+formulas: [formules-addition-trigo, angles-remarquables]
+kind: numeric
+estimatedMinutes: 4
+answer:
+  value: 0.2588
+  tolerance: 0.001
+status: draft

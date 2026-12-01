@@ -1,0 +1,12 @@
+title: Un intervalle
+statement: |
+  Avec $F(1) = 0{,}2$, $F(2) = 0{,}7$ et $F(3) = 1$, que vaut $P(1 < X \leq 3)$ ?
+choices:
+  a: '$0{,}8$'
+  b: '$0{,}5$'
+  c: '$1{,}2$'
+  d: '$0{,}3$'
+hints:
+  - 'Utilise $F(b) - F(a)$.'
+solution: |
+  $P(1 < X \leq 3) = F(3) - F(1) = 1 - 0{,}2 = 0{,}8$.

@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 1
+difficulty: 1
+formulas: [perimetre-polygone]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 28
+  tolerance: 0
+  unit: cm
+status: draft

@@ -1,15 +1,19 @@
 subject: math
 domain: arithmetic
-topics: [speed, proportionality, rate]
+topics: [speed, proportionality]
 level: 3
 difficulty: 1
-latex: 'v = \\dfrac{d}{t}'
-variants: []
+latex: 'v = \dfrac{d}{t}'
+variants:
+  - id: distance
+    latex: 'd = v \times t'
+  - id: time
+    latex: 't = \dfrac{d}{v}'
 variables:
   - { symbol: 'v' }
   - { symbol: 'd' }
   - { symbol: 't' }
 prerequisites: []
-related: [pourcentage]
+related: [produit-en-croix, fonction-affine]
 confusedWith: []
 status: draft

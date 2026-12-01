@@ -1,0 +1,17 @@
+title: 'Premier cycle universitaire (niveaux 6 et 7)'
+summary: 'Taylor, séries, matrices, produit vectoriel et distances dans l''espace, intégrale de Gauss.'
+steps:
+  suites-series:
+    title: 'Suites et séries'
+  limites-continuite:
+    title: 'Limites, asymptotes et continuité'
+  derivees:
+    title: 'Dérivation'
+  matrices-determinants:
+    title: 'Matrices et déterminants'
+  geometrie-espace:
+    title: 'Géométrie dans l''espace'
+  calcul-integral:
+    title: 'Calcul intégral, aires et volumes'
+  analyse-avancee:
+    title: 'Analyse avancée'

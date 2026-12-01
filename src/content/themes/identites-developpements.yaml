@@ -1,0 +1,7 @@
+order: 5
+pdfSection: 3
+domain: algebra
+icon: brackets
+levels: [3, 5]
+formulas: [double-distributivite, identites-remarquables, identites-cubes, binome-newton]
+status: draft

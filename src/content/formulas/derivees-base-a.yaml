@@ -1,0 +1,19 @@
+subject: math
+domain: calculus
+topics: [derivative, exponential, logarithm]
+level: 5
+difficulty: 3
+latex: '(a^{x})^{\prime} = a^{x}\ln a \qquad (\log_{a} x)^{\prime} = \dfrac{1}{x\ln a}'
+variants:
+  - id: composed-exponential
+    latex: '\bigl(a^{f(x)}\bigr)^{\prime} = a^{f(x)}\ln a \times f^{\prime}(x)'
+  - id: composed-logarithm
+    latex: '\bigl(\log_{a} f(x)\bigr)^{\prime} = \dfrac{f^{\prime}(x)}{f(x)\ln a}'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'x' }
+  - { symbol: 'f' }
+prerequisites: [derivees-exp-ln-trigo, derivee-composee, logarithmes-base-a]
+related: [exponentielle-proprietes, logarithme-proprietes]
+confusedWith: []
+status: draft

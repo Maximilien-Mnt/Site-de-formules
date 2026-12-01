@@ -1,0 +1,19 @@
+subject: math
+domain: algebra
+topics: [square-roots, powers]
+level: 3
+difficulty: 2
+originYear: -1800 # approximatif : tablette babylonienne YBC 7289 (racine de 2)
+latex: '\sqrt{a \times b} = \sqrt{a} \times \sqrt{b} \quad (a \geq 0,\ b \geq 0)'
+variants:
+  - id: quotient
+    latex: '\sqrt{\dfrac{a}{b}} = \dfrac{\sqrt{a}}{\sqrt{b}} \quad (a \geq 0,\ b > 0)'
+  - id: square
+    latex: '(\sqrt{a})^{2} = a \quad (a \geq 0)'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+prerequisites: [regles-puissances]
+related: [identites-remarquables, pythagore]
+confusedWith: []
+status: draft

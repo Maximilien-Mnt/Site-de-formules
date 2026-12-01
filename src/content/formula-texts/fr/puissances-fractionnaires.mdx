@@ -1,0 +1,51 @@
+---
+title: Puissances à exposant fractionnaire
+summary: Un exposant fractionnaire n/p désigne la racine p-ième de a puissance n. Par exemple a^(1/2) est la racine carrée de a.
+aliases: [exposant rationnel, racine cubique, racine p-ième, puissance fractionnaire, a puissance un demi]
+keywords: [racine, exposant fractionnaire, puissance, racine cubique]
+variableNames:
+  a: La base (strictement positive)
+  n: Le numérateur de l'exposant
+  p: Le dénominateur de l'exposant (entier supérieur ou égal à 2)
+variantLabels:
+  half: Exposant un demi
+  negative: Exposant négatif
+---
+
+<Section kind="intuition">
+
+Pour que la règle $(a^{m})^{k} = a^{mk}$ reste vraie, il faut que $(a^{1/2})^{2} = a^{1} = a$ : $a^{1/2}$ est donc le nombre dont le carré vaut $a$, c'est-à-dire $\sqrt{a}$. De même $a^{1/3}$ est la racine cubique.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+a^{n/p} = \sqrt[p]{a^{n}} = \bigl(\sqrt[p]{a}\bigr)^{n} \qquad (a > 0)
+$$
+
+**Exemples.** $8^{2/3} = \bigl(\sqrt[3]{8}\bigr)^{2} = 2^{2} = 4$ ; $27^{-1/3} = \dfrac{1}{\sqrt[3]{27}} = \dfrac{1}{3}$ ; $x^{3/2} = x\sqrt{x}$.
+
+Toutes les règles des puissances restent valables.
+
+</Section>
+
+<Section kind="methods">
+
+1. Écris l'exposant sous forme $\dfrac{n}{p}$.
+2. Prends d'abord la racine $p$-ième (plus facile), puis élève à la puissance $n$.
+3. Pour un exposant négatif, passe à l'inverse.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Confondre $a^{1/2}$ avec $\dfrac{a}{2}$ ou avec $a^{-2}$.
+- Prendre la puissance avant la racine avec de grands nombres : $8^{2/3}$ est plus simple par $\sqrt[3]{8}$ d'abord.
+- Appliquer la formule à une base négative sans précaution.
+
+</Callout>
+
+</Section>

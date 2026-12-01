@@ -1,0 +1,14 @@
+title: Quelle est l'aire ?
+statement: |
+  Un trapèze a pour bases $9$ cm et $5$ cm, et pour hauteur $3$ cm. Quelle est son aire ?
+choices:
+  a: '$21$ cm²'
+  b: '$42$ cm²'
+  c: '$135$ cm²'
+  d: '$17$ cm²'
+hints:
+  - '$A = \dfrac{(B + b) \times h}{2}$.'
+solution: |
+  $A = \dfrac{(9 + 5) \times 3}{2} = \dfrac{42}{2} = 21$ cm².
+
+  La réponse b oublie de diviser par $2$ ; la réponse c multiplie les trois nombres.

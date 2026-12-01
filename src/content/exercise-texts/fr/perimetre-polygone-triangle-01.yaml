@@ -1,0 +1,8 @@
+title: Le périmètre d'un triangle
+statement: |
+  Un triangle a des côtés de $7$ cm, $9$ cm et $12$ cm.
+  Calcule son périmètre, en cm.
+hints:
+  - 'Additionne les longueurs des trois côtés.'
+solution: |
+  $P = 7 + 9 + 12 = 28$ cm.

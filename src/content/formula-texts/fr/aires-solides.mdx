@@ -1,0 +1,63 @@
+---
+title: Aires latérale et totale des solides usuels
+summary: Aire latérale et aire totale d'un pavé, d'un cube, d'un cylindre et d'un cône de révolution. L'aire totale ajoute celle des bases.
+aliases: [aire latérale, aire totale, surface d'un cube, surface d'un cylindre, surface d'un cône, patron]
+keywords: [aire latérale, aire totale, pavé, cylindre, cône, génératrice]
+variableNames:
+  'A_{\text{lat}}': L'aire latérale (sans les bases)
+  'A_{\text{tot}}': L'aire totale (avec les bases)
+  L: La longueur
+  '\ell': La largeur
+  h: La hauteur
+  c: L'arête du cube
+  r: Le rayon de la base
+  g: La génératrice du cône (longueur d'un côté incliné)
+  '\pi': Le nombre pi, environ 3,14159
+variantLabels:
+  cube: Cube
+  cylinder-lateral: Cylindre, aire latérale
+  cylinder-total: Cylindre, aire totale
+  cone-lateral: Cône, aire latérale
+  cone-total: Cône, aire totale
+---
+
+<Section kind="intuition">
+
+Déplie le solide pour obtenir son **patron** : l'aire totale est l'aire de toutes les faces, l'aire latérale celle des faces qui ne sont pas des bases. Le côté d'un cylindre se déplie en un rectangle de largeur $2\pi r$ et de hauteur $h$.
+
+</Section>
+
+<Section kind="explanation">
+
+| Solide | Aire latérale | Aire totale |
+|---|---|---|
+| Pavé droit | $2h(L + \ell)$ | $2(L\ell + Lh + \ell h)$ |
+| Cube d'arête $c$ | $4c^{2}$ | $6c^{2}$ |
+| Cylindre | $2\pi r h$ | $2\pi r h + 2\pi r^{2}$ |
+| Cône | $\pi r g$ | $\pi r g + \pi r^{2}$ |
+
+Pour un cône, $g^{2} = r^{2} + h^{2}$.
+
+**Exemples.** Pavé $5 \times 4 \times 3$ : $A_{\text{tot}} = 2(20 + 15 + 12) = 94$. Cône de rayon $3$ et de hauteur $4$ : $g = 5$ et $A_{\text{lat}} = 15\pi$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Dessine le patron et repère les faces (rectangles, disques, secteur).
+2. Additionne les aires des faces voulues.
+3. Pour un cône, calcule d'abord $g$ avec Pythagore si on donne $h$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier les deux bases dans l'aire **totale**.
+- Confondre la hauteur $h$ du cône avec sa génératrice $g$.
+- Donner une aire en cm³ : une aire est en cm².
+
+</Callout>
+
+</Section>

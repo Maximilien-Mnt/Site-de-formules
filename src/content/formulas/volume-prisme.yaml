@@ -1,0 +1,22 @@
+subject: math
+domain: geometry
+topics: [solids, volume, area]
+level: 3
+difficulty: 2
+latex: 'V = A_{\text{base}} \times h'
+variants:
+  - id: lateral
+    latex: 'A_{\text{lat}} = P_{\text{base}} \times h'
+  - id: total
+    latex: 'A_{\text{tot}} = A_{\text{lat}} + 2\,A_{\text{base}}'
+variables:
+  - { symbol: 'V' }
+  - { symbol: 'A_{\text{base}}' }
+  - { symbol: 'h' }
+  - { symbol: 'P_{\text{base}}' }
+  - { symbol: 'A_{\text{lat}}' }
+  - { symbol: 'A_{\text{tot}}' }
+prerequisites: [volume-pave, aire-triangle]
+related: [volume-cylindre, aires-solides]
+confusedWith: []
+status: draft

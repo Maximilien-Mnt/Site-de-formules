@@ -1,0 +1,51 @@
+---
+title: Équations d'une droite de l'espace
+summary: Une droite de l'espace se décrit par un point A, un vecteur directeur et un paramètre k, ou par les équations cartésiennes symétriques.
+aliases: [équation vectorielle de droite, équations paramétriques de l'espace, droite dans l'espace, équations cartésiennes d'une droite]
+keywords: [droite, espace, vecteur directeur, paramètre, équations]
+variableNames:
+  A: Un point de la droite
+  X: Un point quelconque de la droite
+  '\vec{u}': Un vecteur directeur non nul
+  k: Le paramètre réel
+variantLabels:
+  symmetric: Équations cartésiennes (symétriques)
+---
+
+<Section kind="intuition">
+
+Dans l'espace, une droite n'a pas **une** équation, mais **deux** (intersection de deux plans). La description la plus simple est paramétrique : on part de $A$ et on avance $k$ fois le vecteur directeur.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\begin{cases} x = x_{A} + k\,x_{u} \\ y = y_{A} + k\,y_{u} \\ z = z_{A} + k\,z_{u} \end{cases} \quad (k \in \mathbb{R}) \qquad\iff\qquad \frac{x - x_{A}}{x_{u}} = \frac{y - y_{A}}{y_{u}} = \frac{z - z_{A}}{z_{u}}
+$$
+
+(la forme symétrique suppose $x_{u}$, $y_{u}$, $z_{u}$ non nuls).
+
+**Exemple.** $A(1\,;\,2\,;\,3)$ et $\vec{u}(2\,;\,-1\,;\,4)$ : pour $k = 2$, on obtient le point $(5\,;\,0\,;\,11)$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Identifie un point et un vecteur directeur (ou deux points : $\vec{u} = \overrightarrow{AB}$).
+2. Écris les trois équations paramétriques.
+3. Pour tester qu'un point est sur la droite, cherche un $k$ commun aux trois équations.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Chercher une seule équation cartésienne : il en faut deux.
+- Trouver des valeurs de $k$ **différentes** pour les trois coordonnées : le point n'est pas sur la droite.
+- Diviser par une coordonnée nulle dans la forme symétrique.
+
+</Callout>
+
+</Section>

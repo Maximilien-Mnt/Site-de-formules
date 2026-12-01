@@ -1,0 +1,14 @@
+title: Attention aux minutes
+statement: |
+  Un cycliste parcourt $12$ km en $30$ minutes. Quelle est sa vitesse moyenne ?
+choices:
+  a: '$24$ km/h'
+  b: '$12$ km/h'
+  c: '$6$ km/h'
+  d: '$360$ km/h'
+hints:
+  - 'Convertis $30$ minutes en heures.'
+solution: |
+  $30$ min $= 0{,}5$ h, donc $v = \dfrac{12}{0{,}5} = 24$ km/h.
+
+  La réponse b oublie de convertir les minutes en heures.

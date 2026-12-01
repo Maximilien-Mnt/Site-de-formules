@@ -1,15 +1,19 @@
 subject: math
 domain: algebra
-topics: [equations, first-degree, linear-equations]
+topics: [equations, linear-functions]
 level: 3
 difficulty: 1
-latex: 'ax + b = 0 \\iff x = -\\dfrac{b}{a}'
-variants: []
+originYear: -1650 # approximatif : problèmes « aha » du papyrus Rhind
+latex: 'ax + b = 0 \iff x = -\dfrac{b}{a} \quad (a \neq 0)'
+variants:
+  - id: general
+    latex: 'ax + b = c \iff x = \dfrac{c - b}{a} \quad (a \neq 0)'
 variables:
   - { symbol: 'a' }
   - { symbol: 'b' }
+  - { symbol: 'c' }
   - { symbol: 'x' }
-prerequisites: [fonction-affine]
-related: [identites-remarquables]
+prerequisites: [relation-addition-soustraction]
+related: [fonction-affine]
 confusedWith: []
 status: draft

@@ -1,0 +1,19 @@
+subject: math
+domain: arithmetic
+topics: [associativity, properties, addition, multiplication]
+level: 1
+difficulty: 2
+latex: '(a + b) + c = a + (b + c) \qquad (a \times b) \times c = a \times (b \times c)'
+variants:
+  - id: addition
+    latex: '(a + b) + c = a + (b + c)'
+  - id: multiplication
+    latex: '(a \times b) \times c = a \times (b \times c)'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+prerequisites: [commutativite]
+related: [distributivite]
+confusedWith: [commutativite]
+status: draft

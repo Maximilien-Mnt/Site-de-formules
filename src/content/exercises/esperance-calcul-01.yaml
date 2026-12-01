@@ -1,0 +1,11 @@
+subject: math
+domain: probability
+level: 5
+difficulty: 2
+formulas: [esperance-variance-discrete]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 1.1
+  tolerance: 0.001
+status: draft

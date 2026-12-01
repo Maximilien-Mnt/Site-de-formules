@@ -1,0 +1,19 @@
+subject: math
+domain: arithmetic
+topics: [proportionality, fractions]
+level: 3
+difficulty: 2
+latex: '\dfrac{a}{b} = \dfrac{c}{d} \iff a \times d = b \times c \quad (b \neq 0,\ d \neq 0)'
+variants:
+  - id: fourth-proportional
+    latex: '\dfrac{a}{b} = \dfrac{c}{x} \implies x = \dfrac{b \times c}{a} \quad (a \neq 0)'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'd' }
+  - { symbol: 'x' }
+prerequisites: [fractions-equivalentes]
+related: [thales, pourcentage]
+confusedWith: []
+status: draft

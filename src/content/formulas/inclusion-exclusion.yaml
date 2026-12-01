@@ -1,0 +1,17 @@
+subject: math
+domain: discrete
+topics: [sets, counting]
+level: 4
+difficulty: 2
+latex: '\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert'
+variants:
+  - id: three-sets
+    latex: '\lvert A \cup B \cup C \rvert = \lvert A \rvert + \lvert B \rvert + \lvert C \rvert - \lvert A \cap B \rvert - \lvert A \cap C \rvert - \lvert B \cap C \rvert + \lvert A \cap B \cap C \rvert'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'B' }
+  - { symbol: 'C' }
+prerequisites: []
+related: [probabilite-reunion, coefficient-binomial]
+confusedWith: []
+status: draft

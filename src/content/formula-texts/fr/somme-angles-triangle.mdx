@@ -1,0 +1,74 @@
+---
+title: Somme des angles d'un triangle
+summary: Dans un triangle, la somme des trois angles est toujours égale à 180 degrés.
+aliases: [angles d'un triangle, somme des angles, triangle équilatéral, triangle isocèle]
+keywords: [angle, 180 degrés, triangle, angle manquant]
+variableNames:
+  '\widehat{A}': La mesure de l'angle en A
+  '\widehat{B}': La mesure de l'angle en B
+  '\widehat{C}': La mesure de l'angle en C
+variantLabels:
+  right-triangle: Dans un triangle rectangle en A
+---
+
+<Section kind="intuition">
+
+Découpe les trois coins d'un triangle en papier et pose-les côte à côte, pointes réunies : ils forment un **angle plat**, c'est-à-dire $180^\circ$, quel que soit le triangle.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\widehat{A} + \widehat{B} + \widehat{C} = 180^\circ
+$$
+
+**Exemple.** Deux angles de $50^\circ$ et $65^\circ$ : le troisième vaut $180^\circ - (50^\circ + 65^\circ) = 65^\circ$.
+
+**Cas particuliers.**
+
+- Triangle **équilatéral** : chaque angle vaut $\dfrac{180^\circ}{3} = 60^\circ$.
+- Triangle **rectangle** en $A$ : $\widehat{B} + \widehat{C} = 90^\circ$ (angles complémentaires).
+- Triangle **isocèle** : deux angles sont égaux.
+
+</Section>
+
+<Section kind="proof">
+
+On trace par $A$ la droite parallèle à $(BC)$. Les angles alternes-internes sont égaux : l'angle en $B$ et l'angle en $C$ se retrouvent de part et d'autre de l'angle en $A$, et ces trois angles forment un angle plat de $180^\circ$. ∎
+
+</Section>
+
+<Section kind="history">
+
+Ce résultat est démontré par Euclide dans les *Éléments* (livre I, proposition 32, vers 300 av. J.-C.). Il est attribué dans la tradition aux pythagoriciens, voire à Thalès.
+
+</Section>
+
+<Section kind="methods">
+
+1. Additionne les deux angles connus.
+2. Soustrais le résultat à $180^\circ$.
+3. Vérifie que le triangle reste possible (aucun angle négatif ou nul).
+
+</Section>
+
+<Section kind="applications">
+
+- **Géométrie** : trouver un angle manquant, prouver que deux droites sont parallèles.
+- **Construction et topographie** : triangulation.
+- **Navigation** : calculs d'angles de route.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier de soustraire à $180^\circ$ et rendre la somme des deux angles.
+- Confondre avec $360^\circ$ (somme des angles d'un quadrilatère).
+- Croire que cela dépend de la taille du triangle : la somme reste $180^\circ$ pour tous les triangles du plan.
+
+</Callout>
+
+</Section>

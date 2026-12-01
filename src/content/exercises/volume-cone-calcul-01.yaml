@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 3
+difficulty: 2
+formulas: [volume-cone-pyramide]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 37.7
+  tolerance: 0.1
+  unit: cm³
+status: draft

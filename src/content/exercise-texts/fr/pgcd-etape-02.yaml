@@ -1,0 +1,14 @@
+title: La première étape
+statement: |
+  On calcule $\gcd(252, 105)$ avec l'algorithme d'Euclide. Quelle est la première division euclidienne à écrire ?
+choices:
+  a: '$252 = 2 \times 105 + 42$'
+  b: '$252 = 105 \times 2 + 52$'
+  c: '$105 = 252 \times 0 + 105$'
+  d: '$252 = 3 \times 105 - 63$'
+hints:
+  - 'Le reste doit être positif et strictement inférieur au diviseur.'
+solution: |
+  $252 = 2 \times 105 + 42$ avec $0 \leq 42 < 105$ : c'est la division euclidienne de $252$ par $105$.
+
+  Dans b, l'égalité est fausse ($210 + 52 = 262$). Dans d, le « reste » est négatif.

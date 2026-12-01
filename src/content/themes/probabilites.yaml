@@ -1,0 +1,7 @@
+order: 20
+pdfSection: 23
+domain: probability
+icon: dices
+levels: [3, 5]
+formulas: [probabilite-equiprobable, probabilite-reunion, probabilite-conditionnelle, evenements-independants, theoreme-de-bayes]
+status: draft

@@ -1,0 +1,19 @@
+subject: math
+domain: geometry
+topics: [sphere, volume, solids]
+level: 3
+difficulty: 3
+originYear: -225 # approximatif : Archimède, Sur la sphère et le cylindre
+latex: 'V = \dfrac{4}{3}\,\pi r^{3}'
+variants:
+  - id: area
+    latex: 'S = 4\pi r^{2}'
+variables:
+  - { symbol: 'V' }
+  - { symbol: 'S' }
+  - { symbol: 'r' }
+  - { symbol: '\pi' }
+prerequisites: [volume-cylindre]
+related: [volume-cone-pyramide, aire-disque]
+confusedWith: []
+status: draft

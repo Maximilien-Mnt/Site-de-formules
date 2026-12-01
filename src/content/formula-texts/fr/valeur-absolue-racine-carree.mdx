@@ -1,0 +1,51 @@
+---
+title: Valeur absolue et racine d'un carré
+summary: La valeur absolue d'un nombre est sa distance à zéro. La racine carrée de a au carré vaut |a|, et non a.
+aliases: [valeur absolue, racine de a au carré, distance sur la droite, équation avec valeur absolue]
+keywords: [valeur absolue, distance, racine carrée, signe]
+variableNames:
+  a: Un nombre réel
+  b: Un autre nombre réel
+variantLabels:
+  product: Produit
+  triangle-inequality: Inégalité triangulaire
+  distance: Distance entre deux nombres
+---
+
+<Section kind="intuition">
+
+La valeur absolue ignore le signe : $\lvert -5 \rvert = \lvert 5 \rvert = 5$, c'est la **distance à $0$**. Comme $\sqrt{\ }$ donne toujours un résultat positif, $\sqrt{(-5)^{2}} = \sqrt{25} = 5 = \lvert -5 \rvert$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\sqrt{a^{2}} = \lvert a \rvert = \begin{cases} a & \text{si } a \geq 0 \\ -a & \text{si } a < 0 \end{cases}
+$$
+
+On a aussi $\lvert ab \rvert = \lvert a \rvert\lvert b \rvert$, $\lvert a + b \rvert \leq \lvert a \rvert + \lvert b \rvert$ et $\lvert a - b \rvert$ = distance entre $a$ et $b$.
+
+**Équation.** $\lvert x - 3 \rvert = 5$ signifie « $x$ est à distance $5$ de $3$ » : $x = 8$ ou $x = -2$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Pour **calculer** $\lvert a \rvert$ : regarde le signe de $a$.
+2. Pour **résoudre** $\lvert x - c \rvert = r$ ($r \geq 0$) : $x = c + r$ ou $x = c - r$.
+3. Pour $\sqrt{u^{2}}$ : écris $\lvert u \rvert$, puis discute selon le signe de $u$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Écrire $\sqrt{a^{2}} = a$ : c'est faux si $a < 0$.
+- Oublier la deuxième solution d'une équation avec valeur absolue.
+- Croire que $\lvert a + b \rvert = \lvert a \rvert + \lvert b \rvert$ : seule l'inégalité est vraie.
+
+</Callout>
+
+</Section>

@@ -1,0 +1,11 @@
+subject: math
+domain: geometry
+level: 4
+difficulty: 2
+formulas: [produit-scalaire]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 23
+  tolerance: 0
+status: draft

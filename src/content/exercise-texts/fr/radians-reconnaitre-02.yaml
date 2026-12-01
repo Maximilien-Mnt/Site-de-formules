@@ -1,0 +1,12 @@
+title: À combien de degrés correspond π/4 ?
+statement: |
+  Un angle mesure $\dfrac{\pi}{4}$ radian. Combien mesure-t-il en degrés ?
+choices:
+  a: '$45^\circ$'
+  b: '$90^\circ$'
+  c: '$30^\circ$'
+  d: '$60^\circ$'
+hints:
+  - 'Rappelle-toi que $\pi$ rad $= 180^\circ$.'
+solution: |
+  $\dfrac{\pi}{4} \times \dfrac{180}{\pi} = \dfrac{180}{4} = 45^\circ$.

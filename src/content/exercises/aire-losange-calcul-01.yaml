@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 3
+difficulty: 1
+formulas: [aire-losange]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 30
+  tolerance: 0
+  unit: cm²
+status: draft

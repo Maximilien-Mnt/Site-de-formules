@@ -1,0 +1,19 @@
+subject: math
+domain: algebra
+topics: [powers, square-roots]
+level: 4
+difficulty: 2
+latex: 'a^{n/p} = \sqrt[p]{a^{n}} \quad (a > 0)'
+variants:
+  - id: half
+    latex: 'a^{1/2} = \sqrt{a}'
+  - id: negative
+    latex: 'a^{-n/p} = \dfrac{1}{a^{n/p}}'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'n' }
+  - { symbol: 'p' }
+prerequisites: [regles-puissances, racine-carree-regles]
+related: [derivees-usuelles]
+confusedWith: []
+status: draft

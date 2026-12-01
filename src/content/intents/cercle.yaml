@@ -1,0 +1,4 @@
+order: 23
+domain: geometry
+formulas: [perimetre-cercle, aire-disque, longueur-arc-aire-secteur, equation-cercle, conversion-radians-degres]
+status: draft

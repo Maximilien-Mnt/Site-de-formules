@@ -1,0 +1,7 @@
+title: Calculer 7 × 102
+statement: |
+  Calcule $7 \times 102$ en écrivant $102 = 100 + 2$.
+hints:
+  - 'Multiplie $7$ par $100$, puis $7$ par $2$.'
+solution: |
+  $7 \times 102 = 7 \times (100 + 2) = 7 \times 100 + 7 \times 2 = 700 + 14 = 714$.

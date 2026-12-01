@@ -1,0 +1,7 @@
+title: Distance à une droite
+statement: |
+  Dans un repère orthonormé, calcule la distance du point $M(1\,;\,2)$ à la droite d'équation $3x + 4y - 15 = 0$.
+hints:
+  - 'Calcule $3 \times 1 + 4 \times 2 - 15$, puis divise la valeur absolue par $\sqrt{3^{2} + 4^{2}}$.'
+solution: |
+  $d = \dfrac{\lvert 3 \times 1 + 4 \times 2 - 15 \rvert}{\sqrt{3^{2} + 4^{2}}} = \dfrac{\lvert -4 \rvert}{5} = 0{,}8$.

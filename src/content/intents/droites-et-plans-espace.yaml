@@ -1,0 +1,4 @@
+order: 19
+domain: geometry
+formulas: [equations-droite-espace, equations-plan-espace, produit-vectoriel, produit-scalaire-norme-espace, distance-point-plan]
+status: draft

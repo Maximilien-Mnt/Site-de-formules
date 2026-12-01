@@ -1,0 +1,14 @@
+title: Une primitive de 1/x
+statement: |
+  Quelle est une primitive de $f(x) = \dfrac{1}{x}$ sur $]0\,;\,+\infty[$ ?
+choices:
+  a: '$F(x) = \ln x$'
+  b: '$F(x) = -\dfrac{1}{x^{2}}$'
+  c: '$F(x) = \dfrac{x^{0}}{0}$'
+  d: '$F(x) = x\ln x$'
+hints:
+  - 'Dérive chaque proposition.'
+solution: |
+  $(\ln x)' = \dfrac{1}{x}$ : la réponse **a**.
+
+  La réponse b est la dérivée de $\dfrac{1}{x}$, pas une primitive ; la réponse c n'a pas de sens (la formule des puissances exclut $n = -1$).

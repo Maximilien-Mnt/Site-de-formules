@@ -1,0 +1,12 @@
+title: Un produit en somme
+statement: |
+  Quelle égalité est correcte pour tous $x$ et $y$ ?
+choices:
+  a: '$\sin x\cos y = \dfrac{1}{2}\bigl(\sin(x + y) + \sin(x - y)\bigr)$'
+  b: '$\sin x\cos y = \sin(x + y) + \sin(x - y)$'
+  c: '$\sin x\cos y = \dfrac{1}{2}\bigl(\cos(x + y) + \cos(x - y)\bigr)$'
+  d: '$\sin x\cos y = \dfrac{1}{2}\bigl(\sin(x + y) - \sin(x - y)\bigr)$'
+hints:
+  - 'Additionne $\sin(x + y)$ et $\sin(x - y)$ avec les formules d''addition.'
+solution: |
+  $\sin(x + y) + \sin(x - y) = 2\sin x\cos y$, donc $\sin x\cos y = \dfrac{1}{2}\bigl(\sin(x + y) + \sin(x - y)\bigr)$. Il manque le facteur $\dfrac{1}{2}$ dans b.

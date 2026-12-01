@@ -1,0 +1,22 @@
+subject: math
+domain: calculus
+topics: [integral, area, volume]
+level: 5
+difficulty: 3
+latex: 'A = \int_{a}^{b} \lvert f(x) - g(x) \rvert\,dx \qquad V = \pi \int_{a}^{b} \bigl(f(x)\bigr)^{2}\,dx'
+variants:
+  - id: area-between-curves
+    latex: 'A = \int_{a}^{b} \lvert f(x) - g(x) \rvert\,dx'
+  - id: volume-of-revolution
+    latex: 'V = \pi \int_{a}^{b} \bigl(f(x)\bigr)^{2}\,dx'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'V' }
+  - { symbol: 'f' }
+  - { symbol: 'g' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+prerequisites: [theoreme-fondamental-analyse, volume-cylindre]
+related: [primitives-usuelles, volume-cone-pyramide, volume-sphere]
+confusedWith: []
+status: draft

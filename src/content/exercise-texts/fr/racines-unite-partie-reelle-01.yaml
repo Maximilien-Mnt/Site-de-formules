@@ -1,0 +1,7 @@
+title: Une racine sixième de l'unité
+statement: |
+  Pour $n = 6$, quelle est la partie réelle de $z_{1} = e^{\,2i\pi/6}$ ? (Résultat décimal.)
+hints:
+  - 'Simplifie l''angle : $\dfrac{2\pi}{6} = \dfrac{\pi}{3}$.'
+solution: |
+  $z_{1} = \cos\dfrac{\pi}{3} + i\sin\dfrac{\pi}{3}$, donc la partie réelle est $\cos\dfrac{\pi}{3} = 0{,}5$.

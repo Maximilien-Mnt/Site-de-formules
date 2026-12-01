@@ -1,0 +1,12 @@
+title: Sur une médiane
+statement: |
+  La médiane issue de $A$ mesure $AM = 9$. Quelle est la longueur $AG$ ?
+choices:
+  a: '$6$'
+  b: '$3$'
+  c: '$4{,}5$'
+  d: '$9$'
+hints:
+  - 'G est aux deux tiers de la médiane en partant du sommet.'
+solution: |
+  $AG = \dfrac{2}{3} \times 9 = 6$ (et $GM = 3$).

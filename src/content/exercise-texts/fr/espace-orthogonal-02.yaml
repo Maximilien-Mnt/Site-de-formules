@@ -1,0 +1,12 @@
+title: Vecteurs orthogonaux
+statement: |
+  Lesquels de ces vecteurs sont orthogonaux ?
+choices:
+  a: '$\vec{u}(1\,;\,2\,;\,-1)$ et $\vec{v}(3\,;\,-1\,;\,1)$'
+  b: '$\vec{u}(1\,;\,1\,;\,1)$ et $\vec{v}(1\,;\,2\,;\,3)$'
+  c: '$\vec{u}(2\,;\,0\,;\,1)$ et $\vec{v}(1\,;\,5\,;\,2)$'
+  d: '$\vec{u}(1\,;\,0\,;\,0)$ et $\vec{v}(2\,;\,3\,;\,0)$'
+hints:
+  - 'Calcule les produits scalaires.'
+solution: |
+  a : $3 - 2 - 1 = 0$ ✓. b : $6$. c : $4$. d : $2$. Seule la paire a est orthogonale.

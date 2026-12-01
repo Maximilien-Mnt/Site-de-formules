@@ -1,0 +1,7 @@
+title: Distance de l'origine à un plan
+statement: |
+  Dans un repère orthonormé de l'espace, calcule la distance de l'origine au plan d'équation $2x - y + 2z - 9 = 0$.
+hints:
+  - 'Pour l''origine, le numérateur vaut $\lvert d \rvert$.'
+solution: |
+  $\dfrac{\lvert -9 \rvert}{\sqrt{2^{2} + (-1)^{2} + 2^{2}}} = \dfrac{9}{3} = 3$.

@@ -1,0 +1,18 @@
+subject: math
+domain: algebra
+topics: [functions, equations]
+level: 3
+difficulty: 2
+latex: 'f(x) = \dfrac{g(x)}{h(x)} \Rightarrow h(x) \neq 0 \qquad f(x) = \sqrt{g(x)} \Rightarrow g(x) \geq 0'
+variants:
+  - id: logarithm
+    latex: 'f(x) = \ln g(x) \Rightarrow g(x) > 0'
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'g' }
+  - { symbol: 'h' }
+  - { symbol: 'x' }
+prerequisites: [racine-carree-regles]
+related: [equation-premier-degre, logarithme-proprietes]
+confusedWith: []
+status: draft

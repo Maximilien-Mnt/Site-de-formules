@@ -1,0 +1,7 @@
+order: 3
+pdfSection: 1
+domain: geometry
+icon: ruler
+levels: [1, 5]
+formulas: [perimetre-rectangle, perimetre-polygone, perimetre-cercle, aire-rectangle, aire-triangle, aire-parallelogramme, aire-trapeze, aire-losange, aire-disque, volume-pave, volume-prisme, volume-cylindre, volume-cone-pyramide, volume-sphere, aires-solides, volume-tetraedre]
+status: draft

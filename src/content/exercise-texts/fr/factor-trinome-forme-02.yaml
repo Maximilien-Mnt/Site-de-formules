@@ -1,0 +1,12 @@
+title: Factoriser x² − x − 6
+statement: |
+  Quelle est la forme factorisée de $x^{2} - x - 6$ ?
+choices:
+  a: '$(x - 3)(x + 2)$'
+  b: '$(x + 3)(x - 2)$'
+  c: '$(x - 3)(x - 2)$'
+  d: '$(x + 3)(x + 2)$'
+hints:
+  - 'Cherche deux nombres de somme $1$ et de produit $-6$ : ce sont les racines.'
+solution: |
+  Les racines sont $3$ et $-2$ (somme $1$, produit $-6$), donc $x^{2} - x - 6 = (x - 3)(x + 2)$.

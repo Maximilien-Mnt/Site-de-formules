@@ -1,0 +1,14 @@
+title: Quelle loi utiliser ?
+statement: |
+  On connaît deux côtés d'un triangle et l'angle **compris** entre eux. On cherche le troisième côté. Quelle formule utilises-tu ?
+choices:
+  a: 'La loi des sinus.'
+  b: 'La somme des angles d''un triangle.'
+  c: 'La loi des cosinus.'
+  d: 'Le théorème de Thalès.'
+hints:
+  - 'Dans la loi des sinus, il faut un côté et l''angle opposé qui soient tous deux connus.'
+solution: |
+  Avec deux côtés et l'angle compris, on utilise la **loi des cosinus** : $a^{2} = b^{2} + c^{2} - 2bc\cos A$.
+
+  La loi des sinus ne convient pas car aucun côté connu n'est accompagné de son angle opposé.

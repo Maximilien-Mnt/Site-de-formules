@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 4
+difficulty: 2
+formulas: [aire-triangle-sinus]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 12
+  tolerance: 0
+  unit: cm²
+status: draft

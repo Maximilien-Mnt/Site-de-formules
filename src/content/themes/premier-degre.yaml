@@ -1,0 +1,7 @@
+order: 12
+pdfSection: 11
+domain: algebra
+icon: variable
+levels: [3, 3]
+formulas: [equation-premier-degre, fonction-affine]
+status: draft

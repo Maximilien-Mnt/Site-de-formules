@@ -1,0 +1,6 @@
+order: 4
+domain: geometry
+icon: shapes
+levels: [3, 4]
+formulas: [somme-angles-triangle, somme-angles-polygone, thales, longueur-arc-aire-secteur]
+status: draft

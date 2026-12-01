@@ -1,0 +1,79 @@
+---
+title: Loi des sinus
+summary: Dans un triangle, le rapport entre la longueur d'un côté et le sinus de l'angle opposé est le même pour les trois côtés.
+aliases: [théorème des sinus, formule des sinus, triangle quelconque, cercle circonscrit]
+keywords: [triangle, sinus, angle opposé, côté, rayon du cercle circonscrit]
+variableNames:
+  a: Longueur du côté opposé à l'angle A
+  b: Longueur du côté opposé à l'angle B
+  c: Longueur du côté opposé à l'angle C
+  A: L'angle en A
+  B: L'angle en B
+  C: L'angle en C
+  R: Le rayon du cercle circonscrit
+variantLabels:
+  circumcircle: Avec le cercle circonscrit
+---
+
+<Section kind="intuition">
+
+Dans un triangle, le plus grand côté est toujours en face du plus grand angle. La loi des sinus précise cette idée : **chaque côté est proportionnel au sinus de l'angle opposé**, avec le même coefficient pour les trois côtés.
+
+</Section>
+
+<Section kind="explanation">
+
+Dans un triangle $ABC$, avec $a = BC$, $b = AC$ et $c = AB$ :
+
+$$
+\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C} = 2R
+$$
+
+où $R$ est le rayon du cercle circonscrit.
+
+**Exemple.** $A = 30^\circ$, $B = 45^\circ$ et $a = 10$ : $b = \dfrac{a \sin B}{\sin A} = \dfrac{10 \times 0{,}7071}{0{,}5} \approx 14{,}14$.
+
+**Quand l'utiliser ?** Quand on connaît un côté et deux angles (ou deux côtés et un angle **non compris** entre eux). Avec deux côtés et l'angle compris, ou trois côtés, on préfère la loi des cosinus.
+
+</Section>
+
+<Section kind="proof">
+
+Soit $H$ le pied de la hauteur issue de $C$. Dans les triangles rectangles $AHC$ et $BHC$ : $CH = b\sin A$ et $CH = a\sin B$. Donc $b\sin A = a\sin B$, c'est-à-dire $\dfrac{a}{\sin A} = \dfrac{b}{\sin B}$. On procède de même pour la troisième égalité. ∎
+
+</Section>
+
+<Section kind="history">
+
+Cette loi est souvent associée à des mathématiciens de l'Inde puis du monde arabo-persan médiéval ; Nasir ad-Din at-Tusi (XIIIe siècle) en donne une présentation systématique dans son traité sur le quadrilatère complet.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère les côtés connus et les angles opposés.
+2. Écris l'égalité qui contient l'inconnue et deux données (un côté et son angle opposé, plus un autre élément).
+3. Résous avec le produit en croix.
+4. Pour trouver un angle, utilise $\sin^{-1}$ (deux solutions possibles : attention à l'angle obtus).
+
+</Section>
+
+<Section kind="applications">
+
+- **Topographie et navigation** : triangulation à partir d'une base mesurée et de deux angles.
+- **Astronomie** : distances entre astres.
+- **Cercle circonscrit** : calculer son rayon à partir d'un côté et d'un angle.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Associer un côté avec le sinus d'un angle qui n'est **pas** opposé.
+- Utiliser la loi des sinus avec deux côtés et l'angle compris : on tombe sur une équation à plusieurs inconnues.
+- Ignorer le cas où $\sin^{-1}$ donne un angle aigu alors que l'angle cherché est obtus.
+
+</Callout>
+
+</Section>

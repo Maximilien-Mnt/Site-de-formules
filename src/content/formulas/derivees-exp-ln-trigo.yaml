@@ -1,0 +1,15 @@
+subject: math
+domain: calculus
+topics: [derivative, exponential, logarithm, trigonometry]
+level: 5
+difficulty: 2
+latex: '(e^{x})^{\prime} = e^{x} \quad (\ln x)^{\prime} = \dfrac{1}{x} \quad (\sin x)^{\prime} = \cos x \quad (\cos x)^{\prime} = -\sin x'
+variants:
+  - id: tangent
+    latex: '(\tan x)^{\prime} = 1 + \tan^{2} x = \dfrac{1}{\cos^{2} x}'
+variables:
+  - { symbol: 'x' }
+prerequisites: [exponentielle-proprietes, logarithme-proprietes, derivees-usuelles]
+related: [derivee-composee, primitives-usuelles]
+confusedWith: []
+status: draft

@@ -1,0 +1,19 @@
+subject: math
+domain: linear-algebra
+topics: [matrices, determinant, inverse]
+level: 6
+difficulty: 3
+latex: 'A^{-1} = \dfrac{1}{\det A}\,\operatorname{Adj}(A) \quad (\det A \neq 0)'
+variants:
+  - id: adjugate
+    latex: '\operatorname{Adj}(A) = \bigl(C_{ij}\bigr)^{\mathsf{T}}'
+  - id: cofactor
+    latex: 'C_{ij} = (-1)^{i+j}\,M_{ij}'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'C_{ij}' }
+  - { symbol: 'M_{ij}' }
+prerequisites: [determinant-inverse-2x2, determinant-3x3-sarrus]
+related: [regle-de-cramer, produit-matriciel]
+confusedWith: []
+status: draft

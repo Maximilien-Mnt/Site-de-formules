@@ -1,0 +1,15 @@
+title: Les bonnes mesures
+statement: |
+  Un losange a des côtés de $5$ cm et des diagonales de $6$ cm et de $8$ cm.
+  Quelle est son aire ?
+choices:
+  a: '$25$ cm²'
+  b: '$48$ cm²'
+  c: '$24$ cm²'
+  d: '$40$ cm²'
+hints:
+  - 'La formule utilise les diagonales, pas le côté.'
+solution: |
+  $A = \dfrac{6 \times 8}{2} = 24$ cm².
+
+  La réponse a est $5^{2}$ (aire d'un carré de côté $5$), et la réponse b oublie de diviser par $2$.

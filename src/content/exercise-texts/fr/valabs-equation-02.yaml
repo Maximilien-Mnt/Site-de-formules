@@ -1,0 +1,14 @@
+title: Résoudre |x − 3| = 5
+statement: |
+  Quelles sont les solutions de $\lvert x - 3 \rvert = 5$ ?
+choices:
+  a: '$x = 8$ seulement'
+  b: '$x = -2$ seulement'
+  c: '$x = 8$ ou $x = -2$'
+  d: '$x = 2$ ou $x = -8$'
+hints:
+  - '$x$ est à distance $5$ de $3$.'
+solution: |
+  $x - 3 = 5$ donne $x = 8$, et $x - 3 = -5$ donne $x = -2$.
+
+  Les deux nombres sont à distance $5$ de $3$ sur la droite des réels.

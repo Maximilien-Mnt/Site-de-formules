@@ -1,0 +1,7 @@
+order: 17
+pdfSection: 20
+domain: linear-algebra
+icon: brackets
+levels: [5, 6]
+formulas: [determinant-inverse-2x2, produit-matriciel, determinant-3x3-sarrus, regle-de-cramer, inverse-matrice-adjointe]
+status: draft

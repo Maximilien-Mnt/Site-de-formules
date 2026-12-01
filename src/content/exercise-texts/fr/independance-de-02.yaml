@@ -1,0 +1,12 @@
+title: Pair et au moins 5
+statement: |
+  On lance un dé équilibré. $A$ : « le résultat est pair » et $B$ : « le résultat est au moins $5$ ». Les événements $A$ et $B$ sont-ils indépendants ?
+choices:
+  a: 'Oui, car $P(A \cap B) = \dfrac{1}{6} = P(A)P(B)$.'
+  b: 'Non, car ils ont un résultat commun.'
+  c: 'Non, car $P(A \cap B) \neq 0$.'
+  d: 'On ne peut pas le savoir.'
+hints:
+  - 'Calcule $P(A)$, $P(B)$ et $P(A \cap B)$ avec $A \cap B = \{6\}$.'
+solution: |
+  $P(A) = \dfrac{1}{2}$, $P(B) = \dfrac{1}{3}$ et $P(A \cap B) = \dfrac{1}{6} = \dfrac{1}{2} \times \dfrac{1}{3}$ : indépendants. Avoir une issue commune n'empêche pas l'indépendance.

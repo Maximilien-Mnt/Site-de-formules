@@ -1,0 +1,7 @@
+title: Aire entre une droite et une parabole
+statement: |
+  Calcule l'aire du domaine compris entre les courbes de $y = x$ et de $y = x^{2}$ sur $[0\,;\,1]$ (valeur décimale).
+hints:
+  - 'Sur $[0\,;\,1]$, $x \geq x^{2}$ : intègre $x - x^{2}$.'
+solution: |
+  $A = \displaystyle\int_{0}^{1}(x - x^{2})dx = \left[\dfrac{x^{2}}{2} - \dfrac{x^{3}}{3}\right]_{0}^{1} = \dfrac{1}{2} - \dfrac{1}{3} = \dfrac{1}{6} \approx 0{,}1667$.

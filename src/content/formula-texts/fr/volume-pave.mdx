@@ -1,68 +1,59 @@
 ---
 title: Volume d'un pavé droit et d'un cube
-summary: Le volume d'un pavé droit se calcule en multipliant longueur par largeur par hauteur
-aliases: [pavé droit, cube, volume, solide]
-keywords: [volume, pavé, cube, longueur, largeur, hauteur]
+summary: Le volume d'un pavé droit est le produit de sa longueur, de sa largeur et de sa hauteur. Pour un cube de côté c, il vaut c au cube.
+aliases: [volume d'un cube, volume d'une boîte, pavé droit, parallélépipède rectangle, litre]
+keywords: [volume, cm³, litre, boîte, aquarium]
 variableNames:
-  V: Volume (espace occupé par le solide)
-  L: Longueur du pavé
-  '\\ell': Largeur du pavé
-  h: Hauteur du pavé
-  c: Côté du cube
+  V: Le volume
+  L: La longueur
+  '\ell': La largeur
+  h: La hauteur
+  c: L'arête du cube
 variantLabels:
-  cube: Volume d'un cube
+  cube: Pour un cube
 ---
 
 <Section kind="intuition">
 
-Le volume, c'est la quantité d'espace qu'un objet occupe en trois dimensions. Pour un pavé droit, on empile des couches de rectangles : chaque couche a une aire de longueur fois largeur, et il y a autant de couches que la hauteur.
+Le volume, c'est le nombre de petits cubes (cubes unités) qu'il faut pour **remplir** une boîte. Une boîte de 5 cubes de long, 4 de large et 3 de haut contient 3 étages de $5 \times 4 = 20$ cubes, soit $60$ cubes.
 
 </Section>
 
 <Section kind="explanation">
 
-Pour un pavé droit de longueur $L$, de largeur $\ell$ et de hauteur $h$ :
-
 $$
-V = L \\times \\ell \\times h
+V = L \times \ell \times h
 $$
 
-**Exemple.** Un pavé droit mesure 3 cm de long, 4 cm de large et 5 cm de haut. Son volume vaut $3 \\times 4 \\times 5 = 60$ cm³.
+C'est l'aire de la base ($L \times \ell$) multipliée par la hauteur.
 
-Pour un cube de côté $c$, tous les côtés sont égaux :
+**Exemple.** Un pavé de $5$ cm, $4$ cm et $3$ cm a pour volume $5 \times 4 \times 3 = 60$ cm³.
 
-$$
-V = c \\times c \\times c = c^{3}
-$$
+**Cube** d'arête $c$ : $V = c \times c \times c = c^{3}$. Pour $c = 3$ dm : $V = 27$ dm³.
 
-</Section>
-
-<Section kind="proof">
-
-Un pavé droit se remplit de petits cubes de 1 cm de côté. Il y a $L$ cubes sur la longueur, $\ell$ sur la largeur et $h$ couches de hauteur. Le nombre total de petits cubes est donc $L \\times \\ell \\times h$, soit le volume en cm³. ∎
+**Capacité.** $1\ \text{dm}^{3} = 1\ \text{L}$. Un cube de 3 dm d'arête contient donc $27$ L.
 
 </Section>
 
 <Section kind="history">
 
-Le calcul du volume des solides est connu depuis l'Antiquité. Archimède a calculé le volume de nombreux solides vers 250 av. J.-C., mais la formule du pavé droit était déjà utilisée par les Égyptiens pour mesurer les greniers et les entrepôts.
+Les Égyptiens et les Babyloniens calculaient déjà des volumes de briques, de greniers et de canaux pour organiser les constructions et les réserves de grain.
 
 </Section>
 
 <Section kind="methods">
 
-1. Repère la longueur, la largeur et la hauteur du pavé droit.
-2. Vérifie que les trois mesures sont dans la même unité (tout en cm, ou tout en m).
-3. Multiplie les trois nombres entre eux.
-4. Pour un cube, mesure un côté et élève-le au cube.
+1. Écris les trois dimensions dans la **même unité**.
+2. Multiplie-les.
+3. Écris l'unité **au cube** (cm³, m³, dm³).
 
 </Section>
 
 <Section kind="applications">
 
-- **Déménagement** : calculer le volume d'un carton pour savoir s'il passe dans le camion.
-- **Aquarium** : connaître la contenance en litres (1 litre = 1 dm³).
-- **Construction** : estimer la quantité de béton nécessaire pour une dalle.
+- **Aquarium, piscine, citerne** : combien de litres ?
+- **Emballage** : choisir une boîte.
+- **Construction** : volume de béton à couler.
 
 </Section>
 
@@ -70,10 +61,9 @@ Le calcul du volume des solides est connu depuis l'Antiquité. Archimède a calc
 
 <Callout type="warning" title="Les pièges classiques">
 
-- Confondre largeur et hauteur (le résultat est le même, mais il faut identifier les bonnes dimensions).
-- Multiplier seulement deux dimensions au lieu de trois.
-- Oublier l'unité cube (cm³, m³) dans le résultat.
-- Confondre volume (3D) et aire (2D).
+- Additionner les dimensions au lieu de les multiplier.
+- Oublier que l'unité est **au cube** : $1\ \text{m}^{3} = 1\,000\ \text{dm}^{3}$, pas $100$.
+- Confondre volume (l'intérieur) et aire (la surface extérieure).
 
 </Callout>
 

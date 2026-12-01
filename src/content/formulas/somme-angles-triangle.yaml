@@ -1,0 +1,18 @@
+subject: math
+domain: geometry
+topics: [triangles, angles]
+level: 3
+difficulty: 1
+originYear: -300 # approximatif : Éléments d'Euclide, livre I, proposition 32
+latex: '\widehat{A} + \widehat{B} + \widehat{C} = 180^{\circ}'
+variants:
+  - id: right-triangle
+    latex: '\widehat{B} + \widehat{C} = 90^{\circ} \quad (\widehat{A} = 90^{\circ})'
+variables:
+  - { symbol: '\widehat{A}' }
+  - { symbol: '\widehat{B}' }
+  - { symbol: '\widehat{C}' }
+prerequisites: []
+related: [somme-angles-polygone, trigonometrie-triangle-rectangle]
+confusedWith: []
+status: draft

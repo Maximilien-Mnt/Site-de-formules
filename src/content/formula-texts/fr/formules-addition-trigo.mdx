@@ -1,0 +1,73 @@
+---
+title: Formules d'addition du cosinus et du sinus
+summary: Elles donnent le cosinus et le sinus d'une somme ou d'une différence d'angles à partir des cosinus et sinus de chaque angle.
+aliases: [formules d'addition, cos(a+b), sin(a+b), somme d'angles, différence d'angles]
+keywords: [cosinus, sinus, somme, différence, angle composé]
+variableNames:
+  a: Un premier angle
+  b: Un second angle
+variantLabels:
+  cos-difference: Cosinus d'une différence
+  sin-sum: Sinus d'une somme
+  sin-difference: Sinus d'une différence
+---
+
+<Section kind="intuition">
+
+Tourner d'un angle $a$ puis d'un angle $b$, c'est tourner d'un angle $a + b$. Les coordonnées du point final sont $(\cos(a+b)\,;\,\sin(a+b))$ : on peut les exprimer avec celles des deux rotations successives.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\cos(a + b) = \cos a \cos b - \sin a \sin b \qquad \sin(a + b) = \sin a \cos b + \cos a \sin b
+$$
+
+Et pour une différence : $\cos(a - b) = \cos a \cos b + \sin a \sin b$ et $\sin(a - b) = \sin a \cos b - \cos a \sin b$.
+
+**Exemple.** Avec $75^\circ = 45^\circ + 30^\circ$ :
+
+$\cos 75^\circ = \cos 45^\circ \cos 30^\circ - \sin 45^\circ \sin 30^\circ = \dfrac{\sqrt{2}}{2}\times\dfrac{\sqrt{3}}{2} - \dfrac{\sqrt{2}}{2}\times\dfrac{1}{2} = \dfrac{\sqrt{6} - \sqrt{2}}{4} \approx 0{,}2588$.
+
+</Section>
+
+<Section kind="proof">
+
+Sur le cercle trigonométrique, soit $M(\cos a\,;\,\sin a)$ et $N(\cos b\,;\,\sin b)$. D'après la loi des cosinus dans le triangle $OMN$ (avec $OM = ON = 1$), $MN^{2} = 2 - 2\cos(a - b)$. Avec la formule de la distance, $MN^{2} = (\cos a - \cos b)^{2} + (\sin a - \sin b)^{2} = 2 - 2(\cos a \cos b + \sin a \sin b)$. On en déduit $\cos(a - b) = \cos a \cos b + \sin a \sin b$. Les autres formules s'en déduisent en remplaçant $b$ par $-b$ ou $a$ par $\dfrac{\pi}{2} - a$. ∎
+
+</Section>
+
+<Section kind="history">
+
+Ptolémée (IIe siècle) démontre dans l'*Almageste* des relations équivalentes sur les cordes, qu'il utilise pour construire sa table trigonométrique. Les mathématiciens indiens et arabes en développent ensuite des versions avec le sinus.
+
+</Section>
+
+<Section kind="methods">
+
+1. Écris l'angle comme somme ou différence d'angles **remarquables** ($75^\circ = 45^\circ + 30^\circ$, $15^\circ = 45^\circ - 30^\circ$).
+2. Applique la bonne formule (attention aux signes).
+3. Remplace par les valeurs exactes et simplifie.
+
+</Section>
+
+<Section kind="applications">
+
+- **Valeurs exactes** d'angles non remarquables.
+- **Physique** : composition d'ondes, interférences.
+- **Formules de duplication** et linéarisation (obtenues avec $a = b$).
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Écrire $\cos(a + b) = \cos a + \cos b$ : c'est **faux** (avec $a = b = 0$ on aurait $1 = 2$).
+- Se tromper de signe : le cosinus d'une **somme** a un signe $-$ au milieu.
+- Mélanger les produits : $\sin a \cos b$ et non $\sin a \sin b$ dans $\sin(a+b)$.
+
+</Callout>
+
+</Section>

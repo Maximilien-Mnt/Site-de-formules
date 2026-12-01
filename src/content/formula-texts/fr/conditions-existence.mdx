@@ -1,0 +1,52 @@
+---
+title: Conditions d'existence
+summary: Un dénominateur ne doit pas être nul, un radicande doit être positif ou nul, et l'argument d'un logarithme strictement positif.
+aliases: [domaine de définition, condition d'existence, C.E., ensemble de définition, division par zéro]
+keywords: [domaine, dénominateur non nul, racine carrée, logarithme, définition]
+variableNames:
+  f: La fonction étudiée
+  g: L'expression au numérateur, sous la racine ou dans le logarithme
+  h: L'expression au dénominateur
+  x: La variable
+variantLabels:
+  logarithm: Logarithme
+---
+
+<Section kind="intuition">
+
+On ne peut pas diviser par $0$, ni prendre la racine d'un nombre négatif (dans les réels), ni le logarithme de $0$ ou d'un négatif. Ces interdits donnent les valeurs de $x$ à **exclure** avant de résoudre.
+
+</Section>
+
+<Section kind="explanation">
+
+- $\dfrac{g(x)}{h(x)}$ : il faut $h(x) \neq 0$.
+- $\sqrt{g(x)}$ : il faut $g(x) \geq 0$.
+- $\ln g(x)$ : il faut $g(x) > 0$.
+
+**Exemples.** $\dfrac{1}{x - 2}$ existe pour $x \neq 2$ ; $\sqrt{x - 3}$ existe pour $x \geq 3$ ; $\dfrac{\sqrt{x}}{x - 1}$ existe pour $x \geq 0$ et $x \neq 1$.
+
+Quand plusieurs conditions s'appliquent, on les **cumule**.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère les dénominateurs, les racines et les logarithmes.
+2. Écris chaque condition et résous-la.
+3. Prends l'intersection des conditions.
+4. Après avoir résolu l'équation, **écarte** les solutions qui ne respectent pas les conditions.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier une condition quand il y a plusieurs restrictions.
+- Écrire $g(x) > 0$ pour une racine : le zéro est autorisé ($g(x) \geq 0$).
+- Garder une solution qui annule un dénominateur.
+
+</Callout>
+
+</Section>

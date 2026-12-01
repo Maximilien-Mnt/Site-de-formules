@@ -1,0 +1,8 @@
+title: Calculer une espérance
+statement: |
+  La variable $X$ prend les valeurs $0$, $1$ et $2$ avec les probabilités $0{,}2$, $0{,}5$ et $0{,}3$.
+  Calcule $E(X)$.
+hints:
+  - 'Calcule $0 \times 0{,}2 + 1 \times 0{,}5 + 2 \times 0{,}3$.'
+solution: |
+  $E(X) = 0 \times 0{,}2 + 1 \times 0{,}5 + 2 \times 0{,}3 = 0 + 0{,}5 + 0{,}6 = 1{,}1$.

@@ -1,0 +1,56 @@
+order: 5
+levels: [1, 7]
+status: draft
+steps:
+  - id: calcul-de-base
+    formulas: [commutativite, relation-addition-soustraction, associativite, distributivite, division-euclidienne, notation-scientifique]
+  - id: fractions-proportionnalite
+    formulas: [pourcentage, fractions-equivalentes, vitesse-moyenne, evolution-pourcentage, operations-fractions, produit-en-croix]
+  - id: perimetres-aires-volumes
+    formulas: [perimetre-polygone, perimetre-rectangle, aire-rectangle, aire-parallelogramme, aire-triangle, volume-pave, aire-disque, aire-losange, perimetre-cercle, aire-trapeze, aires-solides, volume-cylindre, volume-prisme, volume-cone-pyramide, volume-sphere, volume-tetraedre]
+  - id: geometrie-plane-classique
+    formulas: [somme-angles-triangle, somme-angles-polygone, thales, longueur-arc-aire-secteur]
+  - id: identites-developpements
+    formulas: [double-distributivite, identites-remarquables, identites-cubes, binome-newton]
+  - id: puissances-racines
+    formulas: [racine-carree-regles, regles-puissances, puissances-fractionnaires, valeur-absolue-racine-carree]
+  - id: suites-series
+    formulas: [somme-premiers-entiers, suite-arithmetique, suite-geometrique, somme-carres, limite-suite-geometrique, serie-geometrique]
+  - id: geometrie-analytique-plan
+    formulas: [milieu-segment, vecteur-coordonnees-norme, colinearite-vecteurs, distance-plan, droites-paralleles-perpendiculaires, equation-cercle, equation-droite-cartesienne, equations-droite-plan, produit-scalaire, aire-triangle-coordonnees, distance-point-droite]
+  - id: triangle-rectangle-trigo-base
+    formulas: [pythagore, trigonometrie-triangle-rectangle]
+  - id: triangle-quelconque
+    formulas: [centre-gravite-triangle, aire-triangle-sinus, formule-heron, loi-des-cosinus, loi-des-sinus]
+  - id: trigonometrie-plane
+    formulas: [conversion-radians-degres, angles-remarquables, identite-trigonometrique, relations-tangente-cotangente, formules-addition-tangente, formules-addition-trigo, formules-duplication, formules-angle-moitie, formules-simpson, formules-triplication]
+  - id: premier-degre
+    formulas: [equation-premier-degre, fonction-affine]
+  - id: second-degre
+    formulas: [discriminant-reduit, discriminant-trinome, factorisation-trinome, signe-binome-trinome, forme-canonique-trinome, viete-somme-produit]
+  - id: etude-de-fonctions
+    formulas: [intersections-axes, conditions-existence, parite-fonction, periodicite-fonction]
+  - id: limites-continuite
+    formulas: [asymptotes-verticale-horizontale, asymptote-oblique, continuite-derivabilite-point, limites-usuelles, regle-hopital]
+  - id: derivees
+    formulas: [derivees-usuelles, derivee-produit-quotient, nombre-derive, derivees-exp-ln-trigo, derivee-composee, derivees-base-a, derivees-trigo-inverses]
+  - id: matrices-determinants
+    formulas: [determinant-inverse-2x2, determinant-3x3-sarrus, regle-de-cramer, inverse-matrice-adjointe, produit-matriciel]
+  - id: geometrie-espace
+    formulas: [distance-point-plan, equations-droite-espace, equations-plan-espace, produit-scalaire-norme-espace, produit-vectoriel, distance-point-droite-espace, distance-deux-droites-gauches]
+  - id: exponentielles-logarithmes
+    formulas: [exponentielle-proprietes, logarithme-proprietes, logarithmes-base-a, limites-definissant-e]
+  - id: probabilites
+    formulas: [probabilite-equiprobable, evenements-independants, probabilite-reunion, probabilite-conditionnelle, theoreme-de-bayes]
+  - id: denombrement
+    formulas: [arrangements-permutations, inclusion-exclusion, coefficient-binomial, combinaisons-avec-repetition]
+  - id: statistiques-lois
+    formulas: [frequence, moyenne-arithmetique, variance-ecart-type, fonction-repartition, regle-trois-sigmas, esperance-variance-discrete, intervalle-fluctuation, loi-binomiale, loi-uniforme-exponentielle, lois-continues-densite]
+  - id: nombres-complexes
+    formulas: [forme-polaire-conversion, module-complexe, euler-formule, forme-trigonometrique-moivre, produit-quotient-complexes, racines-nieme-unite]
+  - id: calcul-integral
+    formulas: [primitives-usuelles, aire-volume-integrales, integration-quasi-immediate, theoreme-fondamental-analyse, valeur-moyenne, integration-par-parties, primitives-complementaires]
+  - id: analyse-avancee
+    formulas: [equation-differentielle-ordre-1, taylor, integrale-gaussienne]
+  - id: arithmetique-nombres
+    formulas: [pgcd-euclide, congruences, identite-bezout]

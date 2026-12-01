@@ -75,7 +75,7 @@ function ResultsGridClient({ exercises, lang }: { exercises: SearchExercise[]; l
       <ul
         className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"
         role="list"
-        aria-label={t(lang, 'common.results.other', { count: total })}
+        aria-label={t(lang, 'exercise.catalogTitle')}
       >
         {exercises.map((e) => (
           <li key={e.id}>
@@ -452,9 +452,6 @@ export default function ExerciseCatalogApp({ lang }: { lang: Lang }) {
             <option value="levelDesc">{t(lang, 'catalog.sort.levelDesc')}</option>
             <option value="difficulty">{t(lang, 'catalog.sort.difficulty')}</option>
           </select>
-        </div>
-        <div className="flex items-center justify-between gap-2 mb-4">
-          <span className="text-sm text-muted">{t(lang, 'common.results.other', { count: results.length })}</span>
         </div>
         <ResultsGridClient exercises={results} lang={lang} />
       </div>

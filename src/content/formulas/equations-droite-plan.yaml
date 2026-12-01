@@ -1,0 +1,24 @@
+subject: math
+domain: geometry
+topics: [lines, vectors, coordinates]
+level: 4
+difficulty: 2
+latex: '\overrightarrow{AX} = k\,\vec{u} \quad (k \in \mathbb{R})'
+variants:
+  - id: parametric
+    latex: 'x = x_{A} + k\,x_{u} \qquad y = y_{A} + k\,y_{u}'
+  - id: reduced
+    latex: 'y = a\,x + b'
+  - id: two-points
+    latex: 'y - y_{A} = \dfrac{y_{B} - y_{A}}{x_{B} - x_{A}}\,(x - x_{A})'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'X' }
+  - { symbol: '\vec{u}' }
+  - { symbol: 'k' }
+  - { symbol: 'x_{A}' }
+  - { symbol: 'y_{A}' }
+prerequisites: [fonction-affine, vecteur-coordonnees-norme]
+related: [equation-droite-cartesienne, droites-paralleles-perpendiculaires, colinearite-vecteurs]
+confusedWith: []
+status: draft

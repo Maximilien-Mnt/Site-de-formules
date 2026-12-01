@@ -1,0 +1,55 @@
+title: 'Le formulaire complet (ordre du PDF)'
+summary: 'Toutes les formules, dans l''ordre d''un formulaire papier : de l''arithmétique aux intégrales.'
+steps:
+  calcul-de-base:
+    title: 'Calcul de base et propriétés des opérations'
+  fractions-proportionnalite:
+    title: 'Fractions, pourcentages et proportionnalité'
+  perimetres-aires-volumes:
+    title: 'Périmètres, aires et volumes'
+  geometrie-plane-classique:
+    title: 'Géométrie plane : angles, Thalès, arcs'
+  identites-developpements:
+    title: 'Identités remarquables et développements'
+  puissances-racines:
+    title: 'Puissances, racines et valeur absolue'
+  suites-series:
+    title: 'Suites et séries'
+  geometrie-analytique-plan:
+    title: 'Géométrie analytique du plan'
+  triangle-rectangle-trigo-base:
+    title: 'Triangle rectangle et trigonométrie de base'
+  triangle-quelconque:
+    title: 'Triangle quelconque'
+  trigonometrie-plane:
+    title: 'Trigonométrie plane'
+  premier-degre:
+    title: 'Premier degré'
+  second-degre:
+    title: 'Second degré'
+  etude-de-fonctions:
+    title: 'Étude de fonctions : domaine, axes, parité, périodicité'
+  limites-continuite:
+    title: 'Limites, asymptotes et continuité'
+  derivees:
+    title: 'Dérivation'
+  matrices-determinants:
+    title: 'Matrices et déterminants'
+  geometrie-espace:
+    title: 'Géométrie dans l''espace'
+  exponentielles-logarithmes:
+    title: 'Exponentielles et logarithmes'
+  probabilites:
+    title: 'Probabilités'
+  denombrement:
+    title: 'Analyse combinatoire'
+  statistiques-lois:
+    title: 'Statistiques et lois de probabilité'
+  nombres-complexes:
+    title: 'Nombres complexes'
+  calcul-integral:
+    title: 'Calcul intégral, aires et volumes'
+  analyse-avancee:
+    title: 'Analyse avancée'
+  arithmetique-nombres:
+    title: 'Arithmétique : PGCD, Bézout, congruences'

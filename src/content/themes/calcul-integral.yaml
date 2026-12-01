@@ -1,0 +1,7 @@
+order: 24
+pdfSection: 27
+domain: calculus
+icon: sigma
+levels: [5, 6]
+formulas: [theoreme-fondamental-analyse, primitives-usuelles, primitives-complementaires, integration-quasi-immediate, integration-par-parties, valeur-moyenne, aire-volume-integrales]
+status: draft

@@ -1,0 +1,12 @@
+title: Asymptote verticale
+statement: |
+  Quelle est l'asymptote verticale de la courbe de $f(x) = \dfrac{2x + 1}{x - 3}$ ?
+choices:
+  a: '$x = 3$'
+  b: '$y = 3$'
+  c: '$x = 2$'
+  d: '$y = 2$'
+hints:
+  - 'Cherche la valeur qui annule le dénominateur.'
+solution: |
+  $x - 3 = 0$ pour $x = 3$ et le numérateur vaut $7 \neq 0$ : $f(x)$ tend vers $\pm\infty$. L'asymptote verticale est $x = 3$.

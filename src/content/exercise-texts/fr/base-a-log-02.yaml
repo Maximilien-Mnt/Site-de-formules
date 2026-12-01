@@ -1,0 +1,12 @@
+title: Dériver le logarithme décimal
+statement: |
+  Quelle est la dérivée de $f(x) = \log_{10} x$ sur $]0\,;\,+\infty[$ ?
+choices:
+  a: '$\dfrac{1}{x\ln 10}$'
+  b: '$\dfrac{1}{x}$'
+  c: '$\dfrac{\ln 10}{x}$'
+  d: '$\dfrac{10}{x}$'
+hints:
+  - 'Écris $\log_{10} x = \dfrac{\ln x}{\ln 10}$.'
+solution: |
+  $\log_{10} x = \dfrac{\ln x}{\ln 10}$, donc $f'(x) = \dfrac{1}{\ln 10} \times \dfrac{1}{x} = \dfrac{1}{x\ln 10}$.

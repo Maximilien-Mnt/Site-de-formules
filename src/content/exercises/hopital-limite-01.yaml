@@ -1,0 +1,11 @@
+subject: math
+domain: calculus
+level: 6
+difficulty: 3
+formulas: [regle-hopital]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 0.5
+  tolerance: 0
+status: draft

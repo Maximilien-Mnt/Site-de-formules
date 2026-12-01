@@ -1,0 +1,7 @@
+title: Trouver la constante d
+statement: |
+  Un plan passe par $A(1\,;\,0\,;\,0)$ et a pour vecteur normal $\vec{n}(2\,;\,1\,;\,-1)$. Son équation est $2x + y - z + d = 0$. Quelle est la valeur de $d$ ?
+hints:
+  - 'Remplace $x$, $y$, $z$ par les coordonnées de $A$.'
+solution: |
+  $2 \times 1 + 0 - 0 + d = 0$ donc $d = -2$.

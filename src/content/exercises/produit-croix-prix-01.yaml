@@ -1,0 +1,12 @@
+subject: math
+domain: arithmetic
+level: 3
+difficulty: 2
+formulas: [produit-en-croix]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 12.5
+  tolerance: 0.01
+  unit: €
+status: draft

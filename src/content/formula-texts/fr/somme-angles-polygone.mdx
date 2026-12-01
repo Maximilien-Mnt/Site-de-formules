@@ -1,0 +1,67 @@
+---
+title: Somme des angles d'un polygone convexe
+summary: La somme des angles d'un polygone convexe à n côtés vaut (n − 2) × 180 degrés. Pour un polygone régulier, chaque angle vaut cette somme divisée par n.
+aliases: [angles d'un polygone, angle d'un polygone régulier, somme des angles d'un quadrilatère, hexagone, pentagone]
+keywords: [polygone convexe, angle intérieur, triangulation, polygone régulier]
+variableNames:
+  S: La somme des angles intérieurs
+  n: Le nombre de côtés
+  '\alpha': L'angle d'un polygone régulier
+variantLabels:
+  regular: Angle d'un polygone régulier
+---
+
+<Section kind="intuition">
+
+Choisis un sommet d'un polygone convexe et trace les diagonales qui en partent : tu le découpes en **triangles**. Un polygone à $n$ côtés se découpe en $n - 2$ triangles, chacun avec une somme d'angles de $180^\circ$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+S = (n - 2) \times 180^\circ
+$$
+
+**Exemples.**
+
+- Quadrilatère ($n = 4$) : $S = 2 \times 180 = 360^\circ$.
+- Hexagone ($n = 6$) : $S = 4 \times 180 = 720^\circ$.
+
+**Polygone régulier** : tous les angles sont égaux, donc chacun vaut $\alpha = \dfrac{(n - 2) \times 180^\circ}{n}$. Pour un pentagone régulier : $\alpha = \dfrac{3 \times 180^\circ}{5} = 108^\circ$.
+
+</Section>
+
+<Section kind="history">
+
+La formule se déduit du résultat sur la somme des angles d'un triangle, connu d'Euclide (*Éléments*, livre I). Les polygones réguliers sont étudiés dès l'Antiquité grecque.
+
+</Section>
+
+<Section kind="methods">
+
+1. Compte le nombre de côtés $n$.
+2. Calcule $(n - 2) \times 180^\circ$.
+3. Pour un polygone régulier, divise par $n$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Pavages** : quels polygones réguliers recouvrent un plan sans trou (triangles, carrés, hexagones) ?
+- **Dessin** et construction de figures à angles réguliers.
+- **Calcul d'un angle manquant** dans un quadrilatère ou un pentagone.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Multiplier par $n$ au lieu de $n - 2$.
+- Appliquer la formule à un polygone **non convexe** sans précaution.
+- Oublier de diviser par $n$ pour l'angle d'**un** sommet d'un polygone régulier.
+
+</Callout>
+
+</Section>

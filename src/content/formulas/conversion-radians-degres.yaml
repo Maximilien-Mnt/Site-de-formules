@@ -1,0 +1,19 @@
+subject: math
+domain: trigonometry
+topics: [radians, angles, unit-circle]
+level: 4
+difficulty: 1
+latex: '\alpha_{\text{rad}} = \alpha_{\text{deg}} \times \dfrac{\pi}{180}'
+variants:
+  - id: to-degrees
+    latex: '\alpha_{\text{deg}} = \alpha_{\text{rad}} \times \dfrac{180}{\pi}'
+variables:
+  - { symbol: '\alpha_{\text{rad}}' }
+  - { symbol: '\alpha_{\text{deg}}' }
+prerequisites: [perimetre-cercle]
+related: [angles-remarquables, longueur-arc-aire-secteur, identite-trigonometrique]
+confusedWith: []
+graph:
+  kind: preset
+  preset: unit-circle
+status: draft

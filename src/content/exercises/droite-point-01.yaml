@@ -1,0 +1,11 @@
+subject: math
+domain: geometry
+level: 4
+difficulty: 1
+formulas: [equation-droite-cartesienne]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 3
+  tolerance: 0
+status: draft

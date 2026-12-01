@@ -1,0 +1,15 @@
+title: Ce jeu est-il équitable ?
+statement: |
+  Dans un jeu, on gagne $10$ € avec la probabilité $0{,}1$ et on perd $2$ € avec la probabilité $0{,}9$.
+  Quelle est l'espérance du gain ?
+choices:
+  a: '$-0{,}8$ €'
+  b: '$0{,}8$ €'
+  c: '$-0{,}2$ €'
+  d: '$4$ €'
+hints:
+  - 'Une perte compte avec un signe moins.'
+solution: |
+  $E(X) = 10 \times 0{,}1 + (-2) \times 0{,}9 = 1 - 1{,}8 = -0{,}8$ €.
+
+  L'espérance est négative : en moyenne, le joueur perd $0{,}80$ € par partie.

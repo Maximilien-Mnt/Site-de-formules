@@ -1,0 +1,16 @@
+subject: math
+domain: probability
+topics: [probability, events]
+level: 4
+difficulty: 2
+latex: 'P(A \cup B) = P(A) + P(B) - P(A \cap B)'
+variants:
+  - id: disjoint
+    latex: 'P(A \cup B) = P(A) + P(B) \quad (A \cap B = \varnothing)'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'B' }
+prerequisites: [probabilite-equiprobable]
+related: [inclusion-exclusion, probabilite-conditionnelle]
+confusedWith: []
+status: draft

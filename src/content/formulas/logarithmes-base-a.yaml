@@ -1,0 +1,25 @@
+subject: math
+domain: calculus
+topics: [logarithm, exponential]
+level: 5
+difficulty: 2
+latex: 'a^{\log_{a} x} = x \qquad \log_{a}(a^{x}) = x'
+variants:
+  - id: change-of-base
+    latex: '\log_{a} b = \dfrac{\log_{c} b}{\log_{c} a}'
+  - id: product
+    latex: '\log_{a} x + \log_{a} y = \log_{a}(x\,y)'
+  - id: quotient
+    latex: '\log_{a} x - \log_{a} y = \log_{a}\dfrac{x}{y}'
+  - id: power
+    latex: '\log_{a}(x^{y}) = y\,\log_{a} x'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'x' }
+  - { symbol: 'y' }
+prerequisites: [logarithme-proprietes]
+related: [derivees-base-a, exponentielle-proprietes]
+confusedWith: []
+status: draft

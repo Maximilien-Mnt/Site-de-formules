@@ -1,0 +1,7 @@
+order: 15
+pdfSection: 17
+domain: calculus
+icon: infinity
+levels: [5, 6]
+formulas: [limites-usuelles, asymptotes-verticale-horizontale, asymptote-oblique, continuite-derivabilite-point, regle-hopital]
+status: draft

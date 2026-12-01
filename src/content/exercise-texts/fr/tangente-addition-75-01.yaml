@@ -1,0 +1,7 @@
+title: Calculer tan 75°
+statement: |
+  En écrivant $75^\circ = 45^\circ + 30^\circ$, calcule $\tan 75^\circ$ (arrondi au dix-millième).
+hints:
+  - '$\tan 45^\circ = 1$ et $\tan 30^\circ = \dfrac{\sqrt{3}}{3} \approx 0{,}5774$.'
+solution: |
+  $\tan 75^\circ = \dfrac{1 + 0{,}5774}{1 - 0{,}5774} = \dfrac{1{,}5774}{0{,}4226} \approx 3{,}7321$ (valeur exacte $2 + \sqrt{3}$).

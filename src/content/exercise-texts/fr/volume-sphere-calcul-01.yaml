@@ -1,0 +1,7 @@
+title: Volume d'une boule
+statement: |
+  Une boule a un rayon de $3$ cm. Calcule son volume en cm³, arrondi au dixième.
+hints:
+  - 'Calcule $r^{3} = 27$ puis multiplie par $\dfrac{4}{3}\pi$.'
+solution: |
+  $V = \dfrac{4}{3}\pi \times 3^{3} = \dfrac{4}{3}\pi \times 27 = 36\pi \approx 113{,}1$ cm³.

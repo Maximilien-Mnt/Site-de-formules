@@ -1,0 +1,9 @@
+title: Une valeur de la solution
+statement: |
+  La fonction $y$ vérifie $y' = 2y$ et $y(0) = 3$. Calcule $y(1)$, arrondie au centième.
+hints:
+  - 'Les solutions sont de la forme $y(x) = Ce^{2x}$.'
+solution: |
+  $y(x) = Ce^{2x}$ et $y(0) = C = 3$, donc $y(x) = 3e^{2x}$.
+
+  $y(1) = 3e^{2} \approx 3 \times 7{,}389 = 22{,}17$.

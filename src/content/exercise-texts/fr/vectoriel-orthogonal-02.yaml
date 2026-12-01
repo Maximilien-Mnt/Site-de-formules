@@ -1,0 +1,12 @@
+title: Une propriété du produit vectoriel
+statement: |
+  Que peut-on dire de $\vec{u} \wedge \vec{v}$ par rapport à $\vec{u}$ et $\vec{v}$ ?
+choices:
+  a: 'Il est orthogonal aux deux vecteurs.'
+  b: 'Il est colinéaire à $\vec{u}$.'
+  c: 'Il est égal à $\vec{u} \cdot \vec{v}$.'
+  d: 'Il est toujours nul.'
+hints:
+  - 'Pense à la normale d''un plan.'
+solution: |
+  $\vec{u} \wedge \vec{v}$ est orthogonal à $\vec{u}$ et à $\vec{v}$ : ses produits scalaires avec chacun valent $0$. Il est nul seulement si les vecteurs sont colinéaires.

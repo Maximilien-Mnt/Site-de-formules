@@ -1,0 +1,74 @@
+---
+title: Identité de Bézout
+summary: Pour deux entiers a et b, il existe des entiers u et v tels que au + bv soit égal au PGCD de a et b. On les trouve en remontant l'algorithme d'Euclide.
+aliases: [théorème de Bézout, identité de Bachet-Bézout, coefficients de Bézout, inverse modulaire, premiers entre eux]
+keywords: [PGCD, Bézout, entiers premiers entre eux, algorithme d'Euclide étendu, inverse]
+variableNames:
+  a: Un entier non nul
+  b: Un entier non nul
+  u: Un coefficient entier (peut être négatif)
+  v: Un coefficient entier (peut être négatif)
+variantLabels:
+  coprime: Entiers premiers entre eux
+---
+
+<Section kind="intuition">
+
+Avec des pièces de $a$ et de $b$ centimes, que tu peux donner **ou rendre**, tu peux former n'importe quel multiple de leur PGCD, et pas moins. L'identité de Bézout affirme qu'on peut atteindre exactement le PGCD.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour deux entiers $a$ et $b$, il existe des entiers $u$ et $v$ tels que :
+
+$$
+a\,u + b\,v = \gcd(a, b)
+$$
+
+En particulier, $a$ et $b$ sont **premiers entre eux** si et seulement s'il existe $u$ et $v$ avec $au + bv = 1$.
+
+**Exemple.** On a vu $\gcd(252, 105) = 21$. En remontant l'algorithme d'Euclide :
+
+$21 = 105 - 2 \times 42 = 105 - 2 \times (252 - 2 \times 105) = 5 \times 105 - 2 \times 252$.
+
+Donc $252 \times (-2) + 105 \times 5 = 21$ : $u = -2$ et $v = 5$.
+
+**Un cas premier entre eux.** $7 \times (-2) + 5 \times 3 = 1$ prouve que $5$ et $7$ sont premiers entre eux.
+
+</Section>
+
+<Section kind="history">
+
+Claude-Gaspard Bachet de Méziriac démontre ce résultat pour les entiers dans ses *Problèmes plaisans et délectables* (1624). Étienne Bézout en établit plus tard une version pour les polynômes (1779), d'où le nom « identité de Bézout ».
+
+</Section>
+
+<Section kind="methods">
+
+1. Écris l'algorithme d'Euclide pour $a$ et $b$ (les divisions successives).
+2. Isole le dernier reste non nul (le PGCD) dans l'avant-dernière égalité.
+3. **Remonte** : remplace les restes un par un jusqu'à n'avoir plus que $a$ et $b$.
+4. Vérifie en calculant $au + bv$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Inverse modulaire** : si $au + nv = 1$, alors $au \equiv 1 \pmod{n}$, ce qui sert à diviser en arithmétique modulaire.
+- **Cryptographie (RSA)** : calcul de la clé privée.
+- **Équations diophantiennes** : résoudre $ax + by = c$ en nombres entiers.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Croire que $u$ et $v$ sont positifs : l'un des deux est en général **négatif**.
+- Croire que $u$ et $v$ sont uniques : il y en a une infinité.
+- Oublier de vérifier le résultat en refaisant le calcul.
+
+</Callout>
+
+</Section>

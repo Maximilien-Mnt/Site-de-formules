@@ -1,0 +1,64 @@
+---
+title: Valeur moyenne d'une fonction
+summary: La valeur moyenne d'une fonction continue sur [a ; b] est son intégrale divisée par la longueur b − a de l'intervalle.
+aliases: [valeur moyenne, moyenne d'une fonction, moyenne intégrale, hauteur moyenne]
+keywords: [intégrale, moyenne, rectangle, intervalle, fonction continue]
+variableNames:
+  '\mu': La valeur moyenne de f sur [a ; b]
+  a: La borne inférieure
+  b: La borne supérieure
+  f: Une fonction continue sur [a ; b]
+variantLabels:
+  rectangle: Interprétation en aire
+---
+
+<Section kind="intuition">
+
+La moyenne de $n$ nombres est leur somme divisée par $n$. Pour une fonction, la « somme » de toutes ses valeurs est l'**intégrale**, et le « nombre de valeurs » est la **longueur** de l'intervalle. La valeur moyenne est donc l'intégrale divisée par $b - a$.
+
+</Section>
+
+<Section kind="explanation">
+
+Si $f$ est continue sur $[a\,;\,b]$ :
+
+$$
+\mu = \frac{1}{b - a}\int_{a}^{b} f(x)\,dx
+$$
+
+**Interprétation.** L'aire sous la courbe est égale à l'aire du rectangle de base $[a\,;\,b]$ et de hauteur $\mu$ : $\displaystyle\int_{a}^{b} f(x)\,dx = \mu\,(b - a)$.
+
+**Exemples.**
+
+- $f(x) = x^{2}$ sur $[0\,;\,3]$ : $\mu = \dfrac{1}{3} \times 9 = 3$.
+- $f(x) = \sin x$ sur $[0\,;\,\pi]$ : $\mu = \dfrac{1}{\pi} \times 2 = \dfrac{2}{\pi} \approx 0{,}637$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule l'intégrale $\displaystyle\int_{a}^{b} f(x)\,dx$ avec une primitive.
+2. Divise par la longueur $b - a$ de l'intervalle.
+3. Vérifie que $\mu$ est compris entre le minimum et le maximum de $f$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Physique** : puissance moyenne, vitesse moyenne, température moyenne.
+- **Électricité** : valeur moyenne d'un signal périodique.
+- **Économie** : coût moyen sur une période.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier de diviser par $b - a$.
+- Calculer $\dfrac{f(a) + f(b)}{2}$ : ce n'est la valeur moyenne que pour une fonction affine.
+- Se tromper de bornes dans la primitive.
+
+</Callout>
+
+</Section>

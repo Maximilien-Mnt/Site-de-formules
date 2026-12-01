@@ -1,0 +1,25 @@
+subject: math
+domain: geometry
+topics: [planes, vectors, coordinates]
+level: 5
+difficulty: 3
+latex: 'a\,x + b\,y + c\,z + d = 0 \quad ((a\,;\,b\,;\,c) \neq (0\,;\,0\,;\,0))'
+variants:
+  - id: normal-vector
+    latex: '\vec{n}(a\,;\,b\,;\,c) \text{ est un vecteur normal au plan}'
+  - id: vector-equation
+    latex: '\overrightarrow{AX} = k\,\vec{u} + l\,\vec{v} \quad (k,\ l \in \mathbb{R})'
+  - id: determinant
+    latex: '\begin{vmatrix} x - x_{A} & x_{u} & x_{v} \\ y - y_{A} & y_{u} & y_{v} \\ z - z_{A} & z_{u} & z_{v} \end{vmatrix} = 0'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'd' }
+  - { symbol: 'x' }
+  - { symbol: 'y' }
+  - { symbol: 'z' }
+prerequisites: [equations-droite-espace, determinant-3x3-sarrus, produit-scalaire-norme-espace]
+related: [distance-point-plan, produit-vectoriel]
+confusedWith: []
+status: draft

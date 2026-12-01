@@ -1,0 +1,21 @@
+subject: math
+domain: calculus
+topics: [differential-equations, exponential]
+level: 5
+difficulty: 3
+latex: 'y^{\prime} = a\,y + b \iff y(x) = C\,e^{ax} - \dfrac{b}{a} \quad (a \neq 0)'
+variants:
+  - id: homogeneous
+    latex: 'y^{\prime} = a\,y \iff y(x) = C\,e^{ax}'
+  - id: initial-condition
+    latex: 'C = y(0) + \dfrac{b}{a}'
+variables:
+  - { symbol: 'y' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'C' }
+  - { symbol: 'x' }
+prerequisites: [exponentielle-proprietes, derivee-composee]
+related: [primitives-usuelles, taylor]
+confusedWith: []
+status: draft

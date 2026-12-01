@@ -1,0 +1,8 @@
+title: Calculer une fréquence
+statement: |
+  Dans une classe de $30$ élèves, $12$ ont un animal de compagnie.
+  Quelle est la fréquence des élèves qui ont un animal ? (Résultat décimal.)
+hints:
+  - 'Divise l''effectif de la valeur par l''effectif total.'
+solution: |
+  $f = \dfrac{12}{30} = 0{,}4$, soit $40\,\%$ des élèves.

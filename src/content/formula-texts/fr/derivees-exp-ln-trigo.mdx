@@ -1,0 +1,68 @@
+---
+title: Dérivées de exp, ln, sin et cos
+summary: Les dérivées de l'exponentielle, du logarithme népérien, du sinus et du cosinus, à connaître par cœur pour dériver la plupart des fonctions du lycée.
+aliases: [tableau de dérivées, dérivée de sin, dérivée de cos, dérivée de ln, dérivée de exp, dérivée de tan]
+keywords: [dérivée, sinus, cosinus, logarithme, exponentielle, tangente]
+variableNames:
+  x: La variable (en radians pour sin et cos)
+variantLabels:
+  tangent: Dérivée de la tangente
+---
+
+<Section kind="intuition">
+
+La courbe du sinus monte quand le cosinus est positif et descend quand il est négatif : sa pente en chaque point **est** le cosinus. De même, la pente du cosinus est l'opposé du sinus. Ces fonctions se dérivent « en tournant ».
+
+</Section>
+
+<Section kind="explanation">
+
+| $f(x)$ | $f'(x)$ | Valable sur |
+|---|---|---|
+| $e^{x}$ | $e^{x}$ | $\mathbb{R}$ |
+| $\ln x$ | $\dfrac{1}{x}$ | $]0\,;\,+\infty[$ |
+| $\sin x$ | $\cos x$ | $\mathbb{R}$ |
+| $\cos x$ | $-\sin x$ | $\mathbb{R}$ |
+| $\tan x$ | $1 + \tan^{2} x = \dfrac{1}{\cos^{2} x}$ | $x \neq \dfrac{\pi}{2} + k\pi$ |
+
+**Exemple.** $f(x) = \sin x + 2e^{x}$ donne $f'(x) = \cos x + 2e^{x}$ et $f'(0) = 1 + 2 = 3$.
+
+**Avec un produit.** $\bigl(x\sin x\bigr)' = \sin x + x\cos x$.
+
+Les formules pour $\sin$ et $\cos$ ne sont valables que si $x$ est en **radians**.
+
+</Section>
+
+<Section kind="history">
+
+Les séries du sinus et du cosinus (école du Kerala, puis Newton) permettent de voir que ces deux fonctions se dérivent l'une en l'autre. Euler en fait de véritables fonctions de la variable $x$ dans son *Introductio in analysin infinitorum* (1748).
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère les fonctions usuelles dans l'expression.
+2. Dérive-les avec le tableau, en combinant avec les règles de somme, de produit, de quotient et de composition.
+3. Vérifie le domaine de validité (par exemple $x > 0$ pour $\ln x$).
+
+</Section>
+
+<Section kind="applications">
+
+- **Étude de fonctions** : variations, extremums.
+- **Physique** : oscillations (la vitesse d'un oscillateur est la dérivée de $\sin$).
+- **Équations différentielles** : $y' = y$, $y'' = -y$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier le **signe moins** dans $(\cos x)' = -\sin x$.
+- Dériver $\sin x$ en degrés avec la même formule.
+- Dériver $e^{2x}$ comme $e^{x}$ (il faut multiplier par $2$ : dérivée d'une fonction composée).
+
+</Callout>
+
+</Section>

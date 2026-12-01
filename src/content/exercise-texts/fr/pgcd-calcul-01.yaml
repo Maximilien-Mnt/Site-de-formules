@@ -1,0 +1,10 @@
+title: Le PGCD de 84 et 36
+statement: |
+  Calcule le PGCD de $84$ et de $36$ avec l'algorithme d'Euclide.
+hints:
+  - 'Écris la division euclidienne de $84$ par $36$.'
+solution: |
+  - $84 = 2 \times 36 + 12$
+  - $36 = 3 \times 12 + 0$
+
+  Le dernier reste non nul est $12$ : $\gcd(84, 36) = 12$.

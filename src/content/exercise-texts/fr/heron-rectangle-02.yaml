@@ -1,0 +1,14 @@
+title: Un triangle 5, 12, 13
+statement: |
+  Un triangle a des côtés de $5$ cm, $12$ cm et $13$ cm. Quelle est son aire ?
+choices:
+  a: '$30$ cm²'
+  b: '$60$ cm²'
+  c: '$65$ cm²'
+  d: '$15$ cm²'
+hints:
+  - 'Ce triangle est rectangle : tu peux aussi vérifier avec $\dfrac{\text{base} \times \text{hauteur}}{2}$.'
+solution: |
+  $p = 15$ et $A = \sqrt{15 \times 10 \times 3 \times 2} = \sqrt{900} = 30$ cm².
+
+  Vérification : $5^{2} + 12^{2} = 169 = 13^{2}$, donc le triangle est rectangle et $A = \dfrac{5 \times 12}{2} = 30$.

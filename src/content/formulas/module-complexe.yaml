@@ -1,0 +1,23 @@
+subject: math
+domain: algebra
+topics: [complex-numbers, modulus]
+level: 5
+difficulty: 2
+latex: '\lvert z \rvert^{2} = a^{2} + b^{2} = z\,\bar{z} \quad (z = a + ib)'
+variants:
+  - id: inverse
+    latex: '\dfrac{1}{z} = \dfrac{\bar{z}}{\lvert z \rvert^{2}} \quad (z \neq 0)'
+  - id: product
+    latex: '\lvert z\,z^{\prime} \rvert = \lvert z \rvert\,\lvert z^{\prime} \rvert'
+  - id: triangle-inequality
+    latex: '\lvert z + z^{\prime} \rvert \leq \lvert z \rvert + \lvert z^{\prime} \rvert'
+variables:
+  - { symbol: 'z' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: '\bar{z}' }
+  - { symbol: 'z^{\prime}' }
+prerequisites: [distance-plan]
+related: [euler-formule, forme-trigonometrique-moivre]
+confusedWith: []
+status: draft

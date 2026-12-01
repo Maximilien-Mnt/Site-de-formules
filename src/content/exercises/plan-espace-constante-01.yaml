@@ -1,0 +1,11 @@
+subject: math
+domain: geometry
+level: 5
+difficulty: 2
+formulas: [equations-plan-espace]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: -2
+  tolerance: 0
+status: draft

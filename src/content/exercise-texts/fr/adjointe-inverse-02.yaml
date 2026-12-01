@@ -1,0 +1,12 @@
+title: Inverse d'une matrice 2×2
+statement: |
+  Quelle est l'inverse de $A = \begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$ ?
+choices:
+  a: '$\begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$'
+  b: '$\begin{pmatrix} 3 & 1 \\ 5 & 2 \end{pmatrix}$'
+  c: '$\begin{pmatrix} 2 & -1 \\ -5 & 3 \end{pmatrix}$'
+  d: '$\begin{pmatrix} -3 & 1 \\ 5 & -2 \end{pmatrix}$'
+hints:
+  - 'Calcule $\det A = 6 - 5$.'
+solution: |
+  $\det A = 1$. On échange $2$ et $3$ et on change le signe de $1$ et de $5$ : $A^{-1} = \begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$.

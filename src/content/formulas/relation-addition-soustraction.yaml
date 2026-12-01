@@ -1,0 +1,17 @@
+subject: math
+domain: arithmetic
+topics: [addition, subtraction, properties]
+level: 1
+difficulty: 1
+latex: 'a + b = c \iff c - b = a \iff c - a = b'
+variants:
+  - id: check-subtraction
+    latex: 'a - b = c \iff c + b = a'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+prerequisites: []
+related: [commutativite]
+confusedWith: []
+status: draft

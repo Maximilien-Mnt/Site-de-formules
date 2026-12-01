@@ -1,0 +1,8 @@
+title: Un côté avec la loi des sinus
+statement: |
+  Dans le triangle $ABC$, on a $\widehat{A} = 30^\circ$, $\widehat{B} = 45^\circ$ et $a = BC = 10$.
+  Calcule $b = AC$, arrondi au centième.
+hints:
+  - 'Le côté $b$ est opposé à $\widehat{B}$ et le côté $a$ est opposé à $\widehat{A}$.'
+solution: |
+  $\dfrac{a}{\sin A} = \dfrac{b}{\sin B}$ donc $b = \dfrac{a\sin B}{\sin A} = \dfrac{10 \times \sin 45^\circ}{\sin 30^\circ} = \dfrac{10 \times 0{,}7071}{0{,}5} \approx 14{,}14$.

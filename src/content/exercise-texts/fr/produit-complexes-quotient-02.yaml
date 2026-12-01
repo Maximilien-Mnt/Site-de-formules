@@ -1,0 +1,12 @@
+title: Le module d'un quotient
+statement: |
+  Avec $\rho_{1} = 2$ et $\rho_{2} = 3$, quel est le module de $\dfrac{z_{1}}{z_{2}}$ ?
+choices:
+  a: '$\dfrac{2}{3}$'
+  b: '$6$'
+  c: '$-1$'
+  d: '$\dfrac{3}{2}$'
+hints:
+  - 'On divise les modules.'
+solution: |
+  $\left\lvert \dfrac{z_{1}}{z_{2}} \right\rvert = \dfrac{\rho_{1}}{\rho_{2}} = \dfrac{2}{3}$. La réponse b est le module du produit.

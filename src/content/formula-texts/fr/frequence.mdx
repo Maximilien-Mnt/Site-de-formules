@@ -1,61 +1,54 @@
 ---
-title: Fréquence et proportion
-summary: La fréquence d'un événement est le rapport entre le nombre de fois où il se produit et le nombre total d'essais
-aliases: [fréquence, proportion, pourcentage d'occurrence]
-keywords: [fréquence, proportion, essai, pourcentage, statistique]
+title: Fréquence d'une valeur
+summary: La fréquence d'une valeur est son effectif divisé par l'effectif total. On l'exprime en nombre décimal, en fraction ou en pourcentage.
+aliases: [fréquence, effectif, proportion, tableau statistique, effectif total]
+keywords: [statistiques, données, effectif, pourcentage, tableau]
 variableNames:
-  f: Fréquence (nombre entre 0 et 1, ou pourcentage)
-  n: Nombre de fois où l'événement se produit
-  N: Nombre total d'essais ou d'observations
-variantLabels: {}
+  f: La fréquence de la valeur
+  n: L'effectif de la valeur (combien de fois elle apparaît)
+  N: L'effectif total de la série
+variantLabels:
+  percentage: En pourcentage
 ---
 
 <Section kind="intuition">
 
-La fréquence, c'est la proportion de fois où quelque chose se produit. Si tu lances un dé 60 fois et que le 6 sort 12 fois, la fréquence de sortie du 6 est de 12 sur 60, soit 1 sur 5, ou 20 %.
+Dans une classe de 30 élèves, 12 ont un animal. Pour comparer avec une autre classe (25 élèves), on ne peut pas comparer 12 à un autre nombre : il faut regarder **la part** des élèves concernés. C'est la fréquence.
 
 </Section>
 
 <Section kind="explanation">
 
-Pour un événement qui se produit $n$ fois sur $N$ essais :
-
 $$
-f = \\dfrac{n}{N}
+f = \frac{n}{N}
 $$
 
-**Exemple.** Dans une urne contenant 10 billes dont 4 rouges, on tire une bille 50 fois (avec remise). La bille rouge sort 19 fois. La fréquence du rouge vaut $19 \\div 50 = 0{,}38$, soit 38 %.
+**Exemple.** $12$ élèves sur $30$ : $f = \dfrac{12}{30} = 0{,}4$, soit $40\,\%$.
 
-On peut aussi exprimer la fréquence en pourcentage : $0{,}38 \\times 100 = 38\\%$.
-
-</Section>
-
-<Section kind="proof">
-
-Par définition, la fréquence est le rapport entre le nombre de cas favorables et le nombre total de cas. Si tous les cas sont équiprobables, la fréquence tend vers la probabilité quand le nombre d'essais augmente. ∎
+La fréquence est toujours comprise entre $0$ et $1$ (entre $0\,\%$ et $100\,\%$). La **somme** des fréquences de toutes les valeurs d'une série vaut $1$ (ou $100\,\%$).
 
 </Section>
 
 <Section kind="history">
 
-La notion de fréquence comme proportion d'occurrences a été formalisée avec le développement des statistiques au XVIIe et XVIIIe siècles, notamment par les travaux de John Graunt et d'Edmond Halley sur les tables de mortalité.
+Les premières tables de fréquences apparaissent avec les recensements et les registres de décès. John Graunt en publie une analyse célèbre à Londres en 1662, considérée comme l'un des débuts de la statistique.
 
 </Section>
 
 <Section kind="methods">
 
-1. Compte le nombre de fois où l'événement se produit ($n$).
-2. Compte le nombre total d'essais ($N$).
-3. Divise $n$ par $N$.
-4. Si besoin, multiplie par 100 pour obtenir un pourcentage.
+1. Compte l'**effectif total** $N$.
+2. Compte l'**effectif** $n$ de la valeur étudiée.
+3. Divise $n$ par $N$ (puis multiplie par $100$ pour un pourcentage).
+4. Vérifie que la somme des fréquences vaut $1$.
 
 </Section>
 
 <Section kind="applications">
 
-- **Sondages** : estimer la proportion de personnes qui préfèrent un produit.
-- **Qualité** : calculer le taux de pièces défectueuses dans une fabrication.
-- **Météo** : indiquer le risque de pluie en pourcentage.
+- **Sondages** : part des personnes qui répondent « oui ».
+- **Qualité** : fréquence des pièces défectueuses.
+- **Probabilités** : la fréquence observée d'un événement s'approche de sa probabilité quand on répète l'expérience.
 
 </Section>
 
@@ -63,9 +56,9 @@ La notion de fréquence comme proportion d'occurrences a été formalisée avec 
 
 <Callout type="warning" title="Les pièges classiques">
 
-- Confondre fréquence (résultat d'un décompte réel) et probabilité (ce qu'on attend théoriquement).
-- Oublier que la fréquence est toujours entre 0 et 1 (ou entre 0 % et 100 %).
-- Utiliser $n$ et $N$ à l'envers (le résultat serait supérieur à 1, ce qui est impossible pour une fréquence).
+- Diviser par le mauvais total.
+- Confondre **effectif** (un nombre de personnes) et **fréquence** (une part).
+- Comparer des effectifs de groupes de tailles différentes au lieu de comparer des fréquences.
 
 </Callout>
 

@@ -1,0 +1,20 @@
+subject: math
+domain: geometry
+topics: [lines, slope]
+level: 4
+difficulty: 2
+latex: 'd_{1} \parallel d_{2} \iff m_{1} = m_{2} \qquad d_{1} \perp d_{2} \iff m_{1}\,m_{2} = -1'
+variants:
+  - id: angle-with-axis
+    latex: '\theta = \arctan(a) \quad (\text{droite } y = a\,x + b \text{ et axe } Ox)'
+variables:
+  - { symbol: 'd_{1}' }
+  - { symbol: 'd_{2}' }
+  - { symbol: 'm_{1}' }
+  - { symbol: 'm_{2}' }
+  - { symbol: 'a' }
+  - { symbol: '\theta' }
+prerequisites: [fonction-affine]
+related: [equations-droite-plan, colinearite-vecteurs, produit-scalaire]
+confusedWith: []
+status: draft

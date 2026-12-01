@@ -1,16 +1,16 @@
 subject: math
 domain: geometry
-topics: [volume, solids, cuboid]
+topics: [volume, solids, cube]
 level: 2
 difficulty: 2
-latex: 'V = L \\times \\ell \\times h'
+latex: 'V = L \times \ell \times h'
 variants:
   - id: cube
-    latex: 'V = c \\times c \\times c = c^{3}'
+    latex: 'V = c^{3}'
 variables:
   - { symbol: 'V' }
   - { symbol: 'L' }
-  - { symbol: '\\ell' }
+  - { symbol: '\ell' }
   - { symbol: 'h' }
   - { symbol: 'c' }
 prerequisites: [aire-rectangle]

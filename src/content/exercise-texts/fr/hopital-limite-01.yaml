@@ -1,0 +1,7 @@
+title: Une limite avec l'Hôpital
+statement: |
+  Calcule $\displaystyle\lim_{x \to 0}\frac{1 - \cos x}{x^{2}}$ (résultat décimal).
+hints:
+  - 'La forme est $\dfrac{0}{0}$. Dérive en haut et en bas, deux fois si besoin.'
+solution: |
+  $\dfrac{1 - \cos x}{x^{2}} \to \dfrac{\sin x}{2x} \to \dfrac{\cos x}{2}$ en $0$, donc la limite vaut $\dfrac{1}{2} = 0{,}5$.

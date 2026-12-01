@@ -1,0 +1,12 @@
+title: Vérifier une soustraction
+statement: |
+  Tu as calculé $83 - 29 = 54$. Quelle addition permet de vérifier ce résultat ?
+choices:
+  a: '$54 + 29 = 83$'
+  b: '$83 + 29 = 112$'
+  c: '$54 - 29 = 25$'
+  d: '$83 + 54 = 137$'
+hints:
+  - 'On additionne le résultat et le nombre qu''on a retiré.'
+solution: |
+  Si $83 - 29 = 54$, alors $54 + 29$ doit redonner $83$ : c'est la réponse **a**, et c'est bien le cas.

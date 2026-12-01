@@ -1,0 +1,20 @@
+subject: math
+domain: algebra
+topics: [complex-numbers, roots]
+level: 5
+difficulty: 4
+latex: 'z_{k} = e^{\,2ik\pi / n} \quad (k = 0,\,1,\,\dots,\,n - 1)'
+variants:
+  - id: equation
+    latex: 'z^{n} = 1'
+  - id: sum
+    latex: '\sum_{k=0}^{n-1} z_{k} = 0 \quad (n \geq 2)'
+variables:
+  - { symbol: 'z_{k}' }
+  - { symbol: 'z' }
+  - { symbol: 'n' }
+  - { symbol: 'k' }
+prerequisites: [forme-trigonometrique-moivre]
+related: [euler-formule]
+confusedWith: []
+status: draft

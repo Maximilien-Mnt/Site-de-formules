@@ -54,9 +54,6 @@ const filtered = sortExercises(filterExercises(serverFiltered, state), state.sor
 <section aria-label={t(lang, 'exercise.catalogTitle')}>
   <header class="mb-6">
     <h1 class="font-serif text-2xl font-semibold text-text">{t(lang, 'exercise.catalogTitle')}</h1>
-    <p class="text-muted text-sm mt-1">
-      {t(lang, 'common.results.other', { count: filtered.length })}
-    </p>
   </header>
 
   <!-- Recherche + tri : formulaire GET, fonctionne sans JavaScript. -->
@@ -112,7 +109,7 @@ const filtered = sortExercises(filterExercises(serverFiltered, state), state.sor
       <ul
         class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"
         role="list"
-        aria-label={t(lang, 'common.results.other', { count: filtered.length })}
+        aria-label={t(lang, 'exercise.catalogTitle')}
       >
         {filtered.map((exercise) => (
           <li>

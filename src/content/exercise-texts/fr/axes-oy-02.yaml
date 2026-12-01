@@ -1,0 +1,12 @@
+title: Intersection avec Oy
+statement: |
+  Quel est le point d'intersection de la courbe de $f(x) = x^{2} - 4$ avec l'axe des ordonnées ?
+choices:
+  a: '$(0\,;\,-4)$'
+  b: '$(-4\,;\,0)$'
+  c: '$(2\,;\,0)$'
+  d: '$(0\,;\,4)$'
+hints:
+  - 'Calcule $f(0)$.'
+solution: |
+  $f(0) = 0 - 4 = -4$ : le point est $(0\,;\,-4)$.

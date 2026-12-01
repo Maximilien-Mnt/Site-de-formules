@@ -1,0 +1,53 @@
+---
+title: Droites parallèles et perpendiculaires
+summary: Deux droites sont parallèles si elles ont la même pente, perpendiculaires si le produit de leurs pentes vaut −1. L'angle avec l'axe Ox est arctan(a).
+aliases: [droites parallèles, droites perpendiculaires, coefficient angulaire, pente, angle d'une droite]
+keywords: [parallèles, perpendiculaires, pente, coefficient angulaire, angle]
+variableNames:
+  'd_{1}': La première droite
+  'd_{2}': La seconde droite
+  'm_{1}': La pente de d1
+  'm_{2}': La pente de d2
+  a: La pente de la droite y = ax + b
+  '\theta': L'angle de la droite avec l'axe Ox
+variantLabels:
+  angle-with-axis: Angle avec l'axe Ox
+---
+
+<Section kind="intuition">
+
+La pente mesure l'inclinaison : deux droites inclinées pareil sont parallèles. Quand on tourne une droite d'un quart de tour, la pente $m$ devient $-\dfrac{1}{m}$ : le produit des deux pentes vaut $-1$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+d_{1} \parallel d_{2} \iff m_{1} = m_{2} \qquad d_{1} \perp d_{2} \iff m_{1}\,m_{2} = -1
+$$
+
+L'angle entre la droite $y = ax + b$ et l'axe $Ox$ est $\theta = \arctan a$.
+
+**Exemples.** $y = 3x + 1$ et $y = 3x - 4$ sont parallèles. Une perpendiculaire à une droite de pente $2$ a pour pente $-\dfrac{1}{2}$. Pour $a = 1$ : $\theta = 45^\circ$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Écris chaque droite sous forme réduite et lis les pentes.
+2. Compare $m_{1}$ et $m_{2}$ (parallèles) ou calcule leur produit (perpendiculaires).
+3. Pour une droite **verticale**, la pente n'existe pas : utilise les vecteurs directeurs.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Prendre l'**opposé** au lieu de l'**opposé de l'inverse** pour la pente perpendiculaire.
+- Oublier que les droites verticales n'ont pas de pente.
+- Utiliser $m_{1}m_{2} = -1$ dans un repère non orthonormé.
+
+</Callout>
+
+</Section>

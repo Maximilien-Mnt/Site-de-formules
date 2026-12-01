@@ -1,0 +1,14 @@
+title: Prouver une égalité de fractions
+statement: |
+  Quelle égalité de produits prouve que $\dfrac{4}{6} = \dfrac{10}{15}$ ?
+choices:
+  a: '$4 \times 15 = 6 \times 10$'
+  b: '$4 \times 10 = 6 \times 15$'
+  c: '$4 + 15 = 6 + 10$'
+  d: '$4 \times 6 = 10 \times 15$'
+hints:
+  - 'On multiplie en croix : numérateur de l''une par dénominateur de l''autre.'
+solution: |
+  Produits en croix : $4 \times 15 = 60$ et $6 \times 10 = 60$. Ils sont égaux, donc les fractions sont égales : la réponse **a**.
+
+  Dans b : $4 \times 10 = 40$ et $6 \times 15 = 90$, ce qui ne prouve rien.

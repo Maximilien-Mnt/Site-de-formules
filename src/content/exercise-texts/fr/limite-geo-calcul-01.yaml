@@ -1,0 +1,7 @@
+title: Une limite
+statement: |
+  Quelle est la limite de la suite $u_{n} = 5 \times 0{,}8^{n} + 2$ quand $n$ tend vers $+\infty$ ?
+hints:
+  - 'Que devient $0{,}8^{n}$ ?'
+solution: |
+  $0{,}8^{n} \to 0$ car $-1 < 0{,}8 < 1$, donc $u_{n} \to 5 \times 0 + 2 = 2$.

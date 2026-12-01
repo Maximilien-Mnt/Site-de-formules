@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 2
+difficulty: 1
+formulas: [volume-pave]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 60
+  tolerance: 0
+  unit: cm³
+status: draft

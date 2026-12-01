@@ -1,0 +1,20 @@
+subject: math
+domain: arithmetic
+topics: [fractions]
+level: 3
+difficulty: 2
+latex: '\dfrac{a}{b} + \dfrac{c}{d} = \dfrac{a \times d + c \times b}{b \times d}'
+variants:
+  - id: product
+    latex: '\dfrac{a}{b} \times \dfrac{c}{d} = \dfrac{a \times c}{b \times d}'
+  - id: quotient
+    latex: '\dfrac{a}{b} \div \dfrac{c}{d} = \dfrac{a}{b} \times \dfrac{d}{c} \quad (c \neq 0)'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'd' }
+prerequisites: [fractions-equivalentes]
+related: [produit-en-croix]
+confusedWith: []
+status: draft

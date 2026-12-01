@@ -1,0 +1,4 @@
+order: 17
+domain: statistics
+formulas: [frequence, moyenne-arithmetique, variance-ecart-type, esperance-variance-discrete, regle-trois-sigmas, intervalle-fluctuation]
+status: draft

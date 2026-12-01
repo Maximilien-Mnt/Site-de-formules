@@ -1,0 +1,11 @@
+subject: math
+domain: linear-algebra
+level: 5
+difficulty: 2
+formulas: [produit-vectoriel]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 7
+  tolerance: 0
+status: draft

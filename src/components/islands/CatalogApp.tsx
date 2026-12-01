@@ -78,7 +78,7 @@ function ResultsGridClient({ formulas, lang, count }: { formulas: SearchFormula[
       <ul
         className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"
         role="list"
-        aria-label={t(lang, 'common.results.other', { count: total })}
+        aria-label={t(lang, 'catalog.title')}
       >
         {formulas.map((f) => (
           <li key={f.id}>
@@ -512,9 +512,6 @@ export default function CatalogApp({ lang }: { lang: Lang }) {
             <option value="difficulty">{t(lang, 'catalog.sort.difficulty')}</option>
             <option value="oldest">{t(lang, 'catalog.sort.oldest')}</option>
           </select>
-        </div>
-        <div className="flex items-center justify-between gap-2 mb-4">
-          <span className="text-sm text-muted">{t(lang, 'common.results.other', { count: results.length })}</span>
         </div>
         <ResultsGridClient formulas={results} lang={lang} count={results.length} />
       </div>

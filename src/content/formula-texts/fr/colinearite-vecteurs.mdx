@@ -1,0 +1,64 @@
+---
+title: Colinéarité de deux vecteurs
+summary: Deux vecteurs (x ; y) et (x' ; y') sont colinéaires si et seulement si xy' − x'y = 0. On en déduit l'alignement de points et le parallélisme.
+aliases: [vecteurs colinéaires, points alignés, droites parallèles, déterminant de deux vecteurs]
+keywords: [colinéaires, alignés, parallèles, déterminant, vecteurs]
+variableNames:
+  x: L'abscisse du premier vecteur
+  y: L'ordonnée du premier vecteur
+  'x^{\prime}': L'abscisse du second vecteur
+  'y^{\prime}': L'ordonnée du second vecteur
+variantLabels:
+  proportional: Vecteurs proportionnels
+---
+
+<Section kind="intuition">
+
+Deux vecteurs sont **colinéaires** quand ils ont la même direction : l'un est un multiple de l'autre. Leurs coordonnées sont alors proportionnelles, et le « produit en croix » $x\,y' - x'\,y$ est nul.
+
+</Section>
+
+<Section kind="explanation">
+
+Soit $\vec{u}(x\,;\,y)$ et $\vec{v}(x'\,;\,y')$. Ils sont colinéaires si et seulement si :
+
+$$
+x\,y' - x'\,y = 0
+$$
+
+**Exemple.** $\vec{u}(2\,;\,3)$ et $\vec{v}(4\,;\,6)$ : $2 \times 6 - 4 \times 3 = 0$. Ils sont colinéaires ($\vec{v} = 2\vec{u}$).
+
+**Points alignés.** $A(1\,;\,1)$, $B(3\,;\,2)$, $C(7\,;\,4)$ : $\overrightarrow{AB}(2\,;\,1)$ et $\overrightarrow{AC}(6\,;\,3)$ donnent $2 \times 3 - 6 \times 1 = 0$. Les points $A$, $B$, $C$ sont alignés.
+
+**Droites parallèles.** $(AB) \parallel (CD)$ si et seulement si $\overrightarrow{AB}$ et $\overrightarrow{CD}$ sont colinéaires.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule les coordonnées des vecteurs ($\overrightarrow{AB} = (x_{B} - x_{A}\,;\,y_{B} - y_{A})$).
+2. Calcule $x\,y' - x'\,y$.
+3. Si le résultat est $0$ : colinéaires (points alignés, droites parallèles). Sinon : non colinéaires.
+4. Pour trouver une valeur inconnue (par exemple $k$ dans $\vec{v}(4\,;\,k)$), pose l'égalité à $0$ et résous.
+
+</Section>
+
+<Section kind="applications">
+
+- **Géométrie** : prouver qu'un quadrilatère est un trapèze ou un parallélogramme.
+- **Informatique graphique** : test d'alignement, d'orientation de points.
+- **Algèbre linéaire** : le déterminant $2 \times 2$ est nul exactement quand les colonnes sont proportionnelles.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Se tromper dans l'ordre du produit en croix.
+- Confondre **colinéarité** ($x\,y' - x'\,y = 0$) et **orthogonalité** ($x\,x' + y\,y' = 0$).
+- Oublier que le vecteur nul est colinéaire à tout vecteur.
+
+</Callout>
+
+</Section>

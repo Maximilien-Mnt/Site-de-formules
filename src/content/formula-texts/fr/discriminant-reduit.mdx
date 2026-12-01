@@ -1,0 +1,51 @@
+---
+title: Discriminant réduit
+summary: Quand le coefficient b est pair (b = 2b'), on calcule Δ' = b'² − ac et les racines valent (−b' ± √Δ')/a. Les calculs sont plus courts.
+aliases: [discriminant réduit, delta prime, b pair, second degré simplifié]
+keywords: [discriminant, second degré, b pair, racines]
+variableNames:
+  a: Le coefficient de x²
+  c: Le terme constant
+  'b^{\prime}': La moitié du coefficient b
+  '\Delta^{\prime}': Le discriminant réduit
+---
+
+<Section kind="intuition">
+
+Si $b = 2b'$, le discriminant $b^{2} - 4ac = 4(b'^{2} - ac)$ contient un facteur $4$ : on le « simplifie » dès le départ, d'où des nombres plus petits.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour $ax^{2} + 2b'x + c = 0$ :
+
+$$
+\Delta' = (b')^{2} - ac \qquad x_{1,2} = \frac{-b' \pm \sqrt{\Delta'}}{a}
+$$
+
+Le signe de $\Delta'$ est celui de $\Delta$ : mêmes cas ($>0$, $=0$, $<0$).
+
+**Exemple.** $x^{2} + 4x - 5 = 0$ : $b' = 2$, $\Delta' = 4 + 5 = 9$, $x = -2 \pm 3$, soit $1$ et $-5$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Vérifie que $b$ est **pair** et pose $b' = \dfrac{b}{2}$.
+2. Calcule $\Delta' = b'^{2} - ac$.
+3. Les racines sont $\dfrac{-b' \pm \sqrt{\Delta'}}{a}$ : **divise par $a$**, pas par $2a$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Diviser par $2a$ au lieu de $a$.
+- Utiliser $b$ à la place de $b'$.
+- Appliquer la formule quand $b$ est impair.
+
+</Callout>
+
+</Section>

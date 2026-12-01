@@ -1,0 +1,11 @@
+subject: math
+domain: discrete
+level: 5
+difficulty: 3
+formulas: [combinaisons-avec-repetition]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 35
+  tolerance: 0
+status: draft

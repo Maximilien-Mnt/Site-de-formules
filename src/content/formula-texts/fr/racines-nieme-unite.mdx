@@ -1,0 +1,77 @@
+---
+title: Racines n-ièmes de l'unité
+summary: L'équation z^n = 1 a exactement n solutions complexes, régulièrement réparties sur le cercle unité, de la forme e^(2ikπ/n).
+aliases: [racines de l'unité, polygone régulier, z puissance n égale 1, racines cubiques de 1]
+keywords: [racines, unité, polygone régulier, cercle unité, complexe]
+variableNames:
+  'z_{k}': La k-ième racine n-ième de l'unité
+  z: Une solution de z^n = 1
+  n: Le degré (entier supérieur ou égal à 1)
+  k: L'indice de la racine (de 0 à n − 1)
+variantLabels:
+  equation: Équation
+  sum: Somme des racines
+---
+
+<Section kind="intuition">
+
+Les solutions de $z^{n} = 1$ sont des points du **cercle unité**, séparés par le même angle $\dfrac{2\pi}{n}$. Elles forment les sommets d'un **polygone régulier à $n$ côtés** dont un sommet est $1$.
+
+</Section>
+
+<Section kind="explanation">
+
+L'équation $z^{n} = 1$ a exactement $n$ solutions dans $\mathbb{C}$ :
+
+$$
+z_{k} = e^{\,2ik\pi / n} = \cos\frac{2k\pi}{n} + i\sin\frac{2k\pi}{n} \qquad (k = 0, 1, \dots, n - 1)
+$$
+
+**Exemples.**
+
+- $n = 4$ : $1,\ i,\ -1,\ -i$ (les sommets d'un carré).
+- $n = 3$ : $1,\ -\dfrac{1}{2} + i\dfrac{\sqrt{3}}{2},\ -\dfrac{1}{2} - i\dfrac{\sqrt{3}}{2}$ (un triangle équilatéral).
+
+**Somme.** Pour $n \geq 2$, $z_{0} + z_{1} + \dots + z_{n-1} = 0$ : le « centre » du polygone régulier est l'origine.
+
+</Section>
+
+<Section kind="proof">
+
+Avec la formule de Moivre, $\bigl(e^{2ik\pi/n}\bigr)^{n} = e^{2ik\pi} = 1$ : les $z_{k}$ sont bien solutions. Elles sont distinctes pour $k = 0, \dots, n - 1$, et une équation polynomiale de degré $n$ a au plus $n$ solutions : ce sont donc toutes. Pour la somme, les $z_{k}$ sont les termes d'une suite géométrique de raison $z_{1} \neq 1$, de somme $\dfrac{1 - z_{1}^{n}}{1 - z_{1}} = 0$. ∎
+
+</Section>
+
+<Section kind="history">
+
+Roger Cotes (mort en 1716) et Abraham de Moivre étudient ces racines au début du XVIIIe siècle. Carl Friedrich Gauss s'appuie sur elles en 1796 pour démontrer que le polygone régulier à 17 côtés est constructible à la règle et au compas.
+
+</Section>
+
+<Section kind="methods">
+
+1. Pour résoudre $z^{n} = 1$ : écris $z_{k} = e^{2ik\pi/n}$ pour $k = 0$ à $n - 1$.
+2. Pour $z^{n} = w$ : écris $w = \rho e^{i\varphi}$, puis $z_{k} = \rho^{1/n}e^{i(\varphi + 2k\pi)/n}$.
+3. **Placer** les solutions sur le cercle : l'angle entre deux consécutives est $\dfrac{2\pi}{n}$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Géométrie** : construction de polygones réguliers.
+- **Traitement du signal** : la transformée de Fourier discrète utilise les racines de l'unité.
+- **Algèbre** : factorisation de $z^{n} - 1$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier des solutions : il y en a **$n$** dans $\mathbb{C}$ (pas seulement les réelles $1$ et $-1$).
+- Se tromper dans l'angle : le pas est $\dfrac{2\pi}{n}$.
+- Mettre $k$ jusqu'à $n$ au lieu de $n - 1$ : $z_{n} = z_{0}$.
+
+</Callout>
+
+</Section>

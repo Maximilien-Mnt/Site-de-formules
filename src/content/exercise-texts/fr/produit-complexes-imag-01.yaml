@@ -1,0 +1,7 @@
+title: Un produit de deux complexes
+statement: |
+  On pose $z_{1} = 2\operatorname{cis}\dfrac{\pi}{6}$ et $z_{2} = 3\operatorname{cis}\dfrac{\pi}{3}$. Quelle est la partie imaginaire de $z_{1}z_{2}$ ?
+hints:
+  - 'Multiplie les modules et additionne les arguments : $\dfrac{\pi}{6} + \dfrac{\pi}{3}$.'
+solution: |
+  $z_{1}z_{2} = 6\operatorname{cis}\dfrac{\pi}{2} = 6i$. La partie imaginaire vaut $6$.

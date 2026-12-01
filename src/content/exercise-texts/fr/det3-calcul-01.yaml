@@ -1,0 +1,9 @@
+title: Un déterminant 3×3
+statement: |
+  Calcule le déterminant de $A = \begin{pmatrix} 1 & 2 & 3 \\ 0 & 1 & 4 \\ 5 & 6 & 0 \end{pmatrix}$.
+hints:
+  - 'Descendantes : $1 \times 1 \times 0$, $2 \times 4 \times 5$, $3 \times 0 \times 6$.'
+solution: |
+  Diagonales descendantes : $0 + 40 + 0 = 40$. Diagonales montantes : $5 \times 1 \times 3 + 6 \times 4 \times 1 + 0 = 15 + 24 = 39$.
+
+  $\det A = 40 - 39 = 1$.

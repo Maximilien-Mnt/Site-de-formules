@@ -1,0 +1,52 @@
+---
+title: Inverse d'une matrice par l'adjointe
+summary: L'inverse d'une matrice carrée est l'adjointe divisée par le déterminant. L'adjointe est la transposée de la matrice des cofacteurs.
+aliases: [matrice adjointe, comatrice, cofacteurs, inverse d'une matrice, mineur]
+keywords: [inverse, adjointe, cofacteur, mineur, déterminant]
+variableNames:
+  A: Une matrice carrée de déterminant non nul
+  'C_{ij}': Le cofacteur de la ligne i et de la colonne j
+  'M_{ij}': Le mineur (déterminant obtenu en supprimant la ligne i et la colonne j)
+variantLabels:
+  adjugate: Adjointe
+  cofactor: Cofacteur
+---
+
+<Section kind="intuition">
+
+Pour $2 \times 2$, on échange $a$ et $d$ et on change le signe de $b$ et $c$ : c'est l'adjointe. La formule générale étend ce principe avec les **cofacteurs**.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+A^{-1} = \frac{1}{\det A}\,\operatorname{Adj}(A) \qquad \operatorname{Adj}(A) = (C_{ij})^{\mathsf{T}} \qquad C_{ij} = (-1)^{i+j} M_{ij}
+$$
+
+**Exemple de cofacteur.** Pour $A = \begin{pmatrix} 1 & 2 & 3 \\ 0 & 4 & 5 \\ 1 & 0 & 6 \end{pmatrix}$, $M_{12} = \begin{vmatrix} 0 & 5 \\ 1 & 6 \end{vmatrix} = -5$ et $C_{12} = (-1)^{3} \times (-5) = 5$.
+
+**Cas $2 \times 2$.** $A = \begin{pmatrix} 2 & 1 \\ 5 & 3 \end{pmatrix}$ : $\det A = 1$ et $A^{-1} = \begin{pmatrix} 3 & -1 \\ -5 & 2 \end{pmatrix}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule $\det A$ ; s'il est nul, pas d'inverse.
+2. Calcule tous les cofacteurs (signes en damier $+ - + \dots$).
+3. Transpose pour obtenir l'adjointe, puis divise par $\det A$.
+4. Vérifie : $A \times A^{-1} = I$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier de **transposer** la matrice des cofacteurs.
+- Oublier le signe $(-1)^{i+j}$.
+- Calculer cet inverse pour de grandes matrices : on préfère le pivot de Gauss.
+
+</Callout>
+
+</Section>

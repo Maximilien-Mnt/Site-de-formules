@@ -1,0 +1,11 @@
+subject: math
+domain: trigonometry
+level: 5
+difficulty: 3
+formulas: [formules-triplication]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 1
+  tolerance: 0
+status: draft

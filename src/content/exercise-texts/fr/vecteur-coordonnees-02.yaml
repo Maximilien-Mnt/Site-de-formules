@@ -1,0 +1,12 @@
+title: Les coordonnées de AB
+statement: |
+  Soit $A(-1\,;\,3)$ et $B(2\,;\,-1)$. Quelles sont les coordonnées de $\overrightarrow{AB}$ ?
+choices:
+  a: '$(3\,;\,-4)$'
+  b: '$(-3\,;\,4)$'
+  c: '$(1\,;\,2)$'
+  d: '$(3\,;\,4)$'
+hints:
+  - 'Arrivée moins départ : $B - A$.'
+solution: |
+  $\overrightarrow{AB}(2 - (-1)\,;\,-1 - 3) = (3\,;\,-4)$. La réponse b est $\overrightarrow{BA}$.

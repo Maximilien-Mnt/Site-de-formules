@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 3
+difficulty: 1
+formulas: [somme-angles-triangle]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 65
+  tolerance: 0
+  unit: °
+status: draft

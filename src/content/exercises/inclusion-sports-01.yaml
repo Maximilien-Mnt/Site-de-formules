@@ -1,0 +1,11 @@
+subject: math
+domain: discrete
+level: 4
+difficulty: 1
+formulas: [inclusion-exclusion]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 25
+  tolerance: 0
+status: draft

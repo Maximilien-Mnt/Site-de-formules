@@ -1,0 +1,80 @@
+---
+title: Dérivée d'une fonction composée
+summary: La dérivée de g(f(x)) est f'(x) multiplié par g'(f(x)). On dérive « l'extérieur » en gardant l'intérieur, puis on multiplie par la dérivée de l'intérieur.
+aliases: [règle de la chaîne, dérivée de g∘f, dérivée de e^u, dérivée de ln u, dérivée de u^n]
+keywords: [composition, chaîne, dérivée, fonction intérieure, fonction extérieure]
+variableNames:
+  f: La fonction intérieure
+  g: La fonction extérieure
+  u: Une fonction dérivable de x
+  n: Un entier
+  x: La variable
+variantLabels:
+  power: Puissance
+  exponential: Exponentielle
+  logarithm: Logarithme
+  sqrt: Racine carrée
+---
+
+<Section kind="intuition">
+
+Si une voiture roule à $f'$ fois la vitesse du vélo, et le vélo à $g'$ fois celle du piéton, la voiture va à $f' \times g'$ fois la vitesse du piéton : **les vitesses de variation se multiplient** quand on enchaîne deux fonctions.
+
+</Section>
+
+<Section kind="explanation">
+
+Si $f$ est dérivable en $x$ et $g$ dérivable en $f(x)$ :
+
+$$
+(g \circ f)'(x) = f'(x) \times g'\bigl(f(x)\bigr)
+$$
+
+Formules qui en découlent (avec $u$ fonction de $x$) :
+
+$$
+(u^{n})' = n\,u'\,u^{n-1} \qquad (e^{u})' = u'\,e^{u} \qquad (\ln u)' = \frac{u'}{u} \qquad (\sqrt{u})' = \frac{u'}{2\sqrt{u}}
+$$
+
+**Exemples.**
+
+- $\bigl((3x + 1)^{5}\bigr)' = 5 \times 3 \times (3x + 1)^{4} = 15(3x + 1)^{4}$.
+- $(e^{2x})' = 2e^{2x}$.
+- $\bigl(\ln(x^{2} + 1)\bigr)' = \dfrac{2x}{x^{2} + 1}$.
+
+</Section>
+
+<Section kind="history">
+
+La règle de dérivation des fonctions composées apparaît chez Leibniz dans les années 1670. Sa notation $\dfrac{dy}{dx} = \dfrac{dy}{du} \times \dfrac{du}{dx}$ suggère naturellement la règle : on « simplifie » $du$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Identifie la fonction **intérieure** $u$ (ce qu'il y a dans la parenthèse, l'exposant, le logarithme…).
+2. Dérive l'**extérieure** en gardant $u$ tel quel.
+3. **Multiplie** par $u'$.
+4. Simplifie.
+
+</Section>
+
+<Section kind="applications">
+
+- **Étude de fonctions** : variations de $e^{-x^{2}}$, $\ln(1 + x^{2})$.
+- **Physique** : taux de variation d'une grandeur qui dépend d'une autre variable.
+- **Apprentissage automatique** : la rétropropagation est une application de cette règle.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier de **multiplier par $u'$** : $(e^{2x})' = 2e^{2x}$, pas $e^{2x}$.
+- Dériver à l'intérieur de $g'$ : on garde $f(x)$ tel quel dans $g'(f(x))$.
+- Confondre avec la règle du produit.
+
+</Callout>
+
+</Section>

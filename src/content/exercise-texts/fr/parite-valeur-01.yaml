@@ -1,0 +1,7 @@
+title: Une fonction impaire
+statement: |
+  La fonction $f$ est impaire et $f(2) = 10$. Que vaut $f(-2)$ ?
+hints:
+  - 'Pour une fonction impaire, $f(-x) = -f(x)$.'
+solution: |
+  $f(-2) = -f(2) = -10$.

@@ -1,0 +1,18 @@
+subject: math
+domain: geometry
+topics: [lines, distances, vectors]
+level: 6
+difficulty: 4
+latex: '\operatorname{dist}(d_{1}, d_{2}) = \dfrac{\bigl\lvert \overrightarrow{A_{1}A_{2}} \cdot (\vec{u}_{1} \wedge \vec{u}_{2}) \bigr\rvert}{\lVert \vec{u}_{1} \wedge \vec{u}_{2} \rVert}'
+variants: []
+variables:
+  - { symbol: 'd_{1}' }
+  - { symbol: 'd_{2}' }
+  - { symbol: 'A_{1}' }
+  - { symbol: 'A_{2}' }
+  - { symbol: '\vec{u}_{1}' }
+  - { symbol: '\vec{u}_{2}' }
+prerequisites: [produit-vectoriel, distance-point-droite-espace]
+related: [volume-tetraedre]
+confusedWith: []
+status: draft

@@ -1,0 +1,18 @@
+subject: math
+domain: geometry
+topics: [lines, distances, coordinates]
+level: 5
+difficulty: 3
+latex: 'd(M, \mathcal{D}) = \dfrac{\lvert a\,x_{0} + b\,y_{0} + c \rvert}{\sqrt{a^{2} + b^{2}}}'
+variants: []
+variables:
+  - { symbol: 'd' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'x_{0}' }
+  - { symbol: 'y_{0}' }
+prerequisites: [equation-droite-cartesienne, distance-plan]
+related: [produit-scalaire]
+confusedWith: []
+status: draft

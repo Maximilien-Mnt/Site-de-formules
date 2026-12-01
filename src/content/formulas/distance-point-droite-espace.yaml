@@ -1,0 +1,15 @@
+subject: math
+domain: geometry
+topics: [lines, distances, vectors]
+level: 6
+difficulty: 3
+latex: '\operatorname{dist}(P, d) = \dfrac{\lVert \overrightarrow{AP} \wedge \vec{u} \rVert}{\lVert \vec{u} \rVert}'
+variants: []
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'P' }
+  - { symbol: '\vec{u}' }
+prerequisites: [produit-vectoriel, equations-droite-espace]
+related: [distance-point-plan, distance-deux-droites-gauches]
+confusedWith: []
+status: draft

@@ -1,0 +1,14 @@
+title: Hausse puis baisse
+statement: |
+  Un prix augmente de $10\,\%$, puis diminue de $10\,\%$. Que devient-il par rapport au prix de départ ?
+choices:
+  a: 'Il revient exactement au prix de départ.'
+  b: 'Il baisse de $1\,\%$.'
+  c: 'Il augmente de $1\,\%$.'
+  d: 'Il baisse de $10\,\%$.'
+hints:
+  - 'Multiplie les deux coefficients multiplicateurs.'
+solution: |
+  $1{,}1 \times 0{,}9 = 0{,}99$ : le prix est multiplié par $0{,}99$, soit une baisse de $1\,\%$. La réponse est **b**.
+
+  La baisse de $10\,\%$ s'applique à un prix plus élevé que le prix de départ : elle « enlève » plus que ce que la hausse avait ajouté.

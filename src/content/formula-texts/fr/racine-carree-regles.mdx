@@ -1,0 +1,70 @@
+---
+title: Règles de calcul sur les racines carrées
+summary: La racine carrée d'un produit est le produit des racines carrées. Même règle pour un quotient, mais pas pour une somme.
+aliases: [racine carrée, simplifier une racine, produit de racines, racine d'un quotient, radical]
+keywords: [racine carrée, simplifier, radical, carré parfait]
+variableNames:
+  a: Un nombre positif ou nul
+  b: Un autre nombre positif ou nul (non nul pour un quotient)
+variantLabels:
+  quotient: Racine d'un quotient
+  square: Carré d'une racine
+---
+
+<Section kind="intuition">
+
+$\sqrt{a}$ est le nombre positif dont le carré vaut $a$. Un rectangle de côtés $\sqrt{a}$ et $\sqrt{b}$ a pour aire $\sqrt{a}\sqrt{b}$ ; c'est aussi l'aire du carré de côté $\sqrt{ab}$ (puisque $\sqrt{ab}^{\,2} = ab$) : les deux écritures désignent la même longueur.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour $a \geq 0$ et $b \geq 0$ :
+
+$$
+\sqrt{a \times b} = \sqrt{a} \times \sqrt{b} \qquad \sqrt{\frac{a}{b}} = \frac{\sqrt{a}}{\sqrt{b}} \quad (b > 0) \qquad (\sqrt{a})^{2} = a
+$$
+
+**Simplifier une racine.** On cherche un carré parfait : $\sqrt{75} = \sqrt{25 \times 3} = \sqrt{25} \times \sqrt{3} = 5\sqrt{3}$.
+
+<Callout type="warning" title="Attention">
+
+En général, $\sqrt{a + b} \neq \sqrt{a} + \sqrt{b}$. Par exemple $\sqrt{9 + 16} = 5$ mais $\sqrt{9} + \sqrt{16} = 7$.
+
+</Callout>
+
+</Section>
+
+<Section kind="history">
+
+Une tablette babylonienne (YBC 7289, vers 1800 av. J.-C.) donne une très bonne valeur approchée de $\sqrt{2}$. Le signe $\sqrt{\phantom{x}}$ est introduit par l'Allemand Christoph Rudolff au début du XVIe siècle.
+
+</Section>
+
+<Section kind="methods">
+
+1. Décompose le nombre sous la racine avec un **carré parfait** ($4$, $9$, $16$, $25$, $36$…).
+2. Sépare avec $\sqrt{a \times b} = \sqrt{a} \times \sqrt{b}$.
+3. Remplace la racine du carré parfait par sa valeur.
+
+</Section>
+
+<Section kind="applications">
+
+- **Pythagore** : calcul de longueurs ($\sqrt{50} = 5\sqrt{2}$).
+- **Équations du second degré** : racines du discriminant.
+- **Géométrie** : diagonale d'un carré de côté $c$ : $c\sqrt{2}$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Écrire $\sqrt{a + b} = \sqrt{a} + \sqrt{b}$ : c'est faux.
+- Oublier que la racine d'un nombre **négatif** n'existe pas dans les réels.
+- Prendre $\sqrt{a^{2}} = a$ pour tout $a$ : il vaut $|a|$.
+
+</Callout>
+
+</Section>

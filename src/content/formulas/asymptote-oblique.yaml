@@ -1,0 +1,18 @@
+subject: math
+domain: calculus
+topics: [limits, graphs, asymptotes]
+level: 5
+difficulty: 3
+latex: 'y = a\,x + b \quad\text{avec}\quad a = \lim_{x \to \pm\infty}\dfrac{f(x)}{x} \quad\text{et}\quad b = \lim_{x \to \pm\infty}\bigl(f(x) - a\,x\bigr)'
+variants:
+  - id: relative-position
+    latex: '\text{position de } C_{f} \text{ par rapport à l''asymptote : signe de } f(x) - (a\,x + b)'
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'x' }
+prerequisites: [asymptotes-verticale-horizontale]
+related: [limites-usuelles, signe-binome-trinome]
+confusedWith: []
+status: draft

@@ -1,0 +1,11 @@
+subject: math
+domain: arithmetic
+level: 3
+difficulty: 1
+formulas: [notation-scientifique]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 7
+  tolerance: 0
+status: draft

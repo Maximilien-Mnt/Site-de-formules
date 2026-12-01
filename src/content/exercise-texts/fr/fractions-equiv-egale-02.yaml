@@ -1,0 +1,14 @@
+title: Quelle fraction est égale à 6/9 ?
+statement: |
+  Quelle fraction est égale à $\dfrac{6}{9}$ ?
+choices:
+  a: '$\dfrac{2}{3}$'
+  b: '$\dfrac{3}{4}$'
+  c: '$\dfrac{6}{10}$'
+  d: '$\dfrac{5}{8}$'
+hints:
+  - 'Simplifie $\dfrac{6}{9}$ en divisant le numérateur et le dénominateur par $3$.'
+solution: |
+  $\dfrac{6}{9} = \dfrac{6 \div 3}{9 \div 3} = \dfrac{2}{3}$ : la réponse **a**.
+
+  La réponse c a été obtenue en ajoutant $1$ au dénominateur seulement : c'est une erreur classique.

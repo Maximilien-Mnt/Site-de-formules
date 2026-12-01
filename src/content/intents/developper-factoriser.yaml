@@ -1,0 +1,4 @@
+order: 7
+domain: algebra
+formulas: [distributivite, double-distributivite, identites-remarquables, identites-cubes, binome-newton, factorisation-trinome]
+status: draft

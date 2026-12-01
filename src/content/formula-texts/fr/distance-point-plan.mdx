@@ -1,0 +1,54 @@
+---
+title: Distance d'un point à un plan
+summary: La distance du point M au plan d'équation ax + by + cz + d = 0 est la valeur absolue de axM + byM + czM + d divisée par la norme du vecteur normal.
+aliases: [distance à un plan, distance point plan, projection orthogonale sur un plan]
+keywords: [distance, plan, vecteur normal, point, espace]
+variableNames:
+  a: Le coefficient de x dans l'équation du plan
+  b: Le coefficient de y
+  c: Le coefficient de z
+  d: Le terme constant
+  'x_{M}': L'abscisse du point M
+  'y_{M}': L'ordonnée du point M
+  'z_{M}': La cote du point M
+variantLabels:
+  normal-vector: Avec le vecteur normal
+---
+
+<Section kind="intuition">
+
+La distance cherchée est la longueur du segment **perpendiculaire** au plan. En projetant $\overrightarrow{AM}$ sur le vecteur normal $\vec{n}$ (avec $A$ un point du plan), on obtient exactement cette longueur.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\operatorname{dist}(M, \mathcal{P}) = \frac{\lvert a\,x_{M} + b\,y_{M} + c\,z_{M} + d \rvert}{\sqrt{a^{2} + b^{2} + c^{2}}} = \frac{\lvert \overrightarrow{AM} \cdot \vec{n} \rvert}{\lVert\vec{n}\rVert}
+$$
+
+**Exemple.** L'origine et le plan $2x - y + 2z - 9 = 0$ : $\dfrac{\lvert -9 \rvert}{\sqrt{4 + 1 + 4}} = \dfrac{9}{3} = 3$.
+
+Si le point est dans le plan, la distance vaut $0$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Écris le plan sous la forme $ax + by + cz + d = 0$.
+2. Remplace les coordonnées du point et prends la valeur absolue.
+3. Divise par $\sqrt{a^{2} + b^{2} + c^{2}}$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier la valeur absolue.
+- Oublier la racine au dénominateur.
+- Appliquer la formule dans un repère non orthonormé.
+
+</Callout>
+
+</Section>

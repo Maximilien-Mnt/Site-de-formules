@@ -1,0 +1,21 @@
+subject: math
+domain: trigonometry
+topics: [triangles, law-of-sines]
+level: 4
+difficulty: 3
+latex: '\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}'
+variants:
+  - id: circumcircle
+    latex: '\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C} = 2R'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'A' }
+  - { symbol: 'B' }
+  - { symbol: 'C' }
+  - { symbol: 'R' }
+prerequisites: [trigonometrie-triangle-rectangle, somme-angles-triangle]
+related: [loi-des-cosinus, aire-triangle-sinus]
+confusedWith: [loi-des-cosinus]
+status: draft

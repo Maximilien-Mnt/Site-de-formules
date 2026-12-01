@@ -1,0 +1,49 @@
+---
+title: Centre de gravité d'un triangle
+summary: Le centre de gravité G d'un triangle a pour coordonnées les moyennes de celles des sommets. Il est situé aux deux tiers de chaque médiane en partant du sommet.
+aliases: [centre de gravité, isobarycentre, médianes, barycentre d'un triangle]
+keywords: [centre de gravité, médiane, barycentre, triangle, moyenne]
+variableNames:
+  G: Le centre de gravité
+  'x_{A}': L'abscisse du sommet A
+  'y_{A}': L'ordonnée du sommet A
+variantLabels:
+  vector: Relation vectorielle
+  median: Sur une médiane
+---
+
+<Section kind="intuition">
+
+Si tu découpes un triangle dans du carton, il tient en équilibre sur la pointe d'un crayon posée en $G$. C'est le point de rencontre des trois **médianes**, et ses coordonnées sont la **moyenne** de celles des trois sommets.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+G\left(\frac{x_{A} + x_{B} + x_{C}}{3}\ ;\ \frac{y_{A} + y_{B} + y_{C}}{3}\right) \qquad \overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} = \vec{0} \qquad AG = \frac{2}{3}AM
+$$
+
+**Exemple.** $A(0\,;\,0)$, $B(6\,;\,0)$, $C(3\,;\,9)$ : $G(3\,;\,3)$. Si la médiane $AM$ mesure $9$, alors $AG = 6$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Additionne les trois abscisses et divise par $3$.
+2. Fais de même avec les ordonnées.
+3. Sur une médiane, compte deux tiers depuis le sommet.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Diviser par $2$ comme pour un milieu.
+- Mesurer les deux tiers depuis le **milieu du côté** au lieu du sommet.
+- Confondre centre de gravité, orthocentre et centre du cercle circonscrit.
+
+</Callout>
+
+</Section>

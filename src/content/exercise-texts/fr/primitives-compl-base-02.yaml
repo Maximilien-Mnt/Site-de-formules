@@ -1,0 +1,12 @@
+title: Une primitive de 2^x
+statement: |
+  Quelle est une primitive de $f(x) = 2^{x}$ ?
+choices:
+  a: '$\dfrac{2^{x}}{\ln 2}$'
+  b: '$2^{x}\ln 2$'
+  c: '$\dfrac{2^{x+1}}{x + 1}$'
+  d: '$2^{x}$'
+hints:
+  - 'Dérive chaque proposition avec $(a^{x})'' = a^{x}\ln a$.'
+solution: |
+  $\left(\dfrac{2^{x}}{\ln 2}\right)' = \dfrac{2^{x}\ln 2}{\ln 2} = 2^{x}$ : la réponse **a**.

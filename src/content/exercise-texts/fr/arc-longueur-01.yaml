@@ -1,0 +1,8 @@
+title: Longueur d'un arc
+statement: |
+  Un arc de cercle a pour rayon $6$ cm et pour angle au centre $\dfrac{\pi}{2}$ rad.
+  Calcule sa longueur, en cm, arrondie au centième.
+hints:
+  - 'Utilise $L = r\,\theta$ avec $\theta$ en radians.'
+solution: |
+  $L = 6 \times \dfrac{\pi}{2} = 3\pi \approx 9{,}42$ cm.

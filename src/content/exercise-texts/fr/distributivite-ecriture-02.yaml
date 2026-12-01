@@ -1,0 +1,14 @@
+title: Quelle écriture est égale à 6 × 47 ?
+statement: |
+  Laquelle de ces écritures est égale à $6 \times 47$ ?
+choices:
+  a: '$6 \times 40 + 7$'
+  b: '$6 \times 40 + 6 \times 7$'
+  c: '$6 + 40 \times 7$'
+  d: '$(6 + 40) \times (6 + 7)$'
+hints:
+  - 'Écris $47 = 40 + 7$ et multiplie **chaque** morceau par $6$.'
+solution: |
+  $6 \times 47 = 6 \times (40 + 7) = 6 \times 40 + 6 \times 7 = 240 + 42 = 282$ : la réponse **b** est correcte.
+
+  La réponse a ne multiplie que le premier morceau.

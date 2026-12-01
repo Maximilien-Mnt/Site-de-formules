@@ -1,0 +1,19 @@
+subject: math
+domain: calculus
+topics: [limits, exponential]
+level: 5
+difficulty: 3
+originYear: 1683 # approximatif : Jacques Bernoulli (intérêts composés)
+latex: '\lim_{x \to 0}(1 + x)^{1/x} = e \qquad \lim_{x \to +\infty}\left(1 + \dfrac{1}{x}\right)^{x} = e'
+variants:
+  - id: compound-interest
+    latex: '\lim_{n \to +\infty}\left(1 + \dfrac{t}{n}\right)^{n} = e^{t}'
+variables:
+  - { symbol: 'x' }
+  - { symbol: 'e' }
+  - { symbol: 't' }
+  - { symbol: 'n' }
+prerequisites: [exponentielle-proprietes, limites-usuelles]
+related: [suite-geometrique, evolution-pourcentage]
+confusedWith: []
+status: draft

@@ -1,0 +1,51 @@
+---
+title: Intégration quasi immédiate
+summary: Quand l'expression à intégrer contient f'(x) multiplié par une fonction de f(x), la primitive se lit comme une dérivée de fonction composée à l'envers.
+aliases: [intégration quasi immédiate, reconnaître u'u^n, primitive de u'/u, primitive de u'e^u, changement de variable simple]
+keywords: [primitive, composée, u prime, reconnaître, intégrale]
+variableNames:
+  f: Une fonction dérivable
+  n: Un entier différent de −1
+  x: La variable
+  C: Une constante quelconque
+variantLabels:
+  logarithm: Cas u'/u
+  exponential: Cas u'e^u
+---
+
+<Section kind="intuition">
+
+La dérivée d'une composée contient toujours le facteur $f'(x)$. Si on le voit dans l'intégrale, c'est qu'on est devant une composée dérivée : il suffit de **reconnaître** la forme.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\int f'(x)\bigl(f(x)\bigr)^{n}dx = \frac{\bigl(f(x)\bigr)^{n+1}}{n+1} + C \qquad \int \frac{f'(x)}{f(x)}dx = \ln\lvert f(x) \rvert + C \qquad \int f'(x)e^{f(x)}dx = e^{f(x)} + C
+$$
+
+**Exemples.** $\displaystyle\int_{0}^{1}\frac{2x}{x^{2} + 1}dx = \bigl[\ln(x^{2} + 1)\bigr]_{0}^{1} = \ln 2 \approx 0{,}6931$ ; $\displaystyle\int 2x\,e^{x^{2}}dx = e^{x^{2}} + C$ ; $\displaystyle\int f\,f'\,dx = \dfrac{f^{2}}{2} + C$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère une fonction $f$ **et sa dérivée** $f'$ dans l'expression.
+2. Choisis la forme : puissance, quotient $\dfrac{f'}{f}$ ou exponentielle.
+3. Si $f'$ n'apparaît qu'à une **constante près**, ajuste en multipliant et divisant.
+4. Vérifie en dérivant.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Appliquer la formule quand le facteur $f'(x)$ **manque** (la primitive n'est alors pas celle de la composée).
+- Oublier la valeur absolue dans $\ln\lvert f(x) \rvert$.
+- Appliquer la formule des puissances avec $n = -1$.
+
+</Callout>
+
+</Section>

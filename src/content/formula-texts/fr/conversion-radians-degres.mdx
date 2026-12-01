@@ -1,0 +1,67 @@
+---
+title: Radians et degrés
+summary: Un tour complet vaut 360 degrés ou 2π radians. On passe d'une unité à l'autre en multipliant par π/180 ou par 180/π.
+aliases: [radian, conversion degrés radians, angle en radians, pi radians, cercle trigonométrique]
+keywords: [radian, degré, angle, tour, cercle unité, longueur d'arc]
+variableNames:
+  '\alpha_{\text{rad}}': La mesure de l'angle en radians
+  '\alpha_{\text{deg}}': La mesure de l'angle en degrés
+variantLabels:
+  to-degrees: Des radians vers les degrés
+---
+
+<Section kind="intuition">
+
+Le **radian** mesure un angle par la longueur de l'arc qu'il découpe sur un cercle de rayon $1$. Un angle d'un radian découpe un arc de longueur $1$. Comme le tour complet du cercle mesure $2\pi$, un tour complet est un angle de $2\pi$ radians.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+180^\circ = \pi\ \text{rad} \qquad\text{donc}\qquad \alpha_{\text{rad}} = \alpha_{\text{deg}} \times \frac{\pi}{180}
+$$
+
+À connaître :
+
+- $30^\circ = \dfrac{\pi}{6}$ ; $45^\circ = \dfrac{\pi}{4}$ ; $60^\circ = \dfrac{\pi}{3}$ ; $90^\circ = \dfrac{\pi}{2}$ ; $180^\circ = \pi$ ; $360^\circ = 2\pi$.
+
+**Exemple.** $150^\circ = 150 \times \dfrac{\pi}{180} = \dfrac{5\pi}{6} \approx 2{,}618$ rad.
+
+**Dans l'autre sens.** $\dfrac{2\pi}{3}$ rad $= \dfrac{2\pi}{3} \times \dfrac{180}{\pi} = 120^\circ$.
+
+</Section>
+
+<Section kind="history">
+
+L'idée de mesurer un angle par la longueur d'un arc de cercle de rayon $1$ remonte à Roger Cotes (1714). Le mot « radian » n'apparaît qu'au début des années 1870.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère l'unité de départ.
+2. Degrés vers radians : multiplie par $\dfrac{\pi}{180}$. Radians vers degrés : multiplie par $\dfrac{180}{\pi}$.
+3. Simplifie la fraction avant de calculer une valeur approchée.
+
+</Section>
+
+<Section kind="applications">
+
+- **Analyse** : les dérivées $(\sin x)' = \cos x$ ne sont valables qu'en radians.
+- **Physique** : vitesse angulaire en rad/s.
+- **Longueur d'arc** : $L = r\theta$ avec $\theta$ en radians.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Laisser la calculatrice en **degrés** alors que l'angle est en radians (ou l'inverse).
+- Multiplier par $\dfrac{180}{\pi}$ quand il faut $\dfrac{\pi}{180}$ : un angle en degrés a un nombre plus grand qu'en radians.
+- Écrire $\pi = 180$ : c'est $\pi$ radians qui valent $180^\circ$.
+
+</Callout>
+
+</Section>

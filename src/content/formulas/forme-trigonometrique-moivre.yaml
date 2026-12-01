@@ -1,0 +1,21 @@
+subject: math
+domain: algebra
+topics: [complex-numbers, trigonometry]
+level: 5
+difficulty: 3
+originYear: 1722 # approximatif : formule de De Moivre
+latex: '(\cos\theta + i\sin\theta)^{n} = \cos(n\theta) + i\sin(n\theta)'
+variants:
+  - id: polar
+    latex: 'z = r\,(\cos\theta + i\sin\theta) \quad (r = \lvert z \rvert,\ \theta = \arg z)'
+  - id: product
+    latex: 'z\,z^{\prime} = r\,r^{\prime}\bigl(\cos(\theta + \theta^{\prime}) + i\sin(\theta + \theta^{\prime})\bigr)'
+variables:
+  - { symbol: 'r' }
+  - { symbol: '\theta' }
+  - { symbol: 'n' }
+  - { symbol: 'z' }
+prerequisites: [euler-formule, module-complexe]
+related: [racines-nieme-unite, formules-addition-trigo]
+confusedWith: []
+status: draft

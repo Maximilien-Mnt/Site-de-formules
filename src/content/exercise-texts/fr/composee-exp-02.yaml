@@ -1,0 +1,14 @@
+title: Dériver e^(−x²)
+statement: |
+  Quelle est la dérivée de $f(x) = e^{-x^{2}}$ ?
+choices:
+  a: '$-2x\,e^{-x^{2}}$'
+  b: '$e^{-x^{2}}$'
+  c: '$-x^{2}\,e^{-x^{2}-1}$'
+  d: '$2x\,e^{-x^{2}}$'
+hints:
+  - 'Utilise $(e^{u})'' = u''e^{u}$ avec $u = -x^{2}$.'
+solution: |
+  Avec $u = -x^{2}$ et $u' = -2x$ : $f'(x) = u'e^{u} = -2x\,e^{-x^{2}}$.
+
+  La réponse b oublie le facteur $u'$.

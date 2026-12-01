@@ -1,0 +1,15 @@
+title: Quelle paire est colinéaire ?
+statement: |
+  Parmi ces vecteurs, lequel est colinéaire à $\vec{u}(2\,;\,3)$ ?
+choices:
+  a: '$(4\,;\,5)$'
+  b: '$(-4\,;\,-6)$'
+  c: '$(3\,;\,2)$'
+  d: '$(-4\,;\,6)$'
+hints:
+  - 'Calcule $x\,y'' - x''\,y$ avec $\vec{u}(2\,;\,3)$ pour chaque vecteur.'
+solution: |
+  - $(4\,;\,5)$ : $2 \times 5 - 4 \times 3 = -2 \neq 0$.
+  - $(-4\,;\,-6)$ : $2 \times (-6) - (-4) \times 3 = -12 + 12 = 0$ ✓ (c'est $-2\vec{u}$).
+  - $(3\,;\,2)$ : $2 \times 2 - 3 \times 3 = -5 \neq 0$.
+  - $(-4\,;\,6)$ : $2 \times 6 - (-4) \times 3 = 24 \neq 0$.

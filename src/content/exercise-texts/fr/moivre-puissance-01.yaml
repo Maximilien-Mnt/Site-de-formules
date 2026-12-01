@@ -1,0 +1,9 @@
+title: Calculer (1 + i)^8
+statement: |
+  Calcule $(1 + i)^{8}$ (c'est un nombre réel).
+hints:
+  - 'Écris $1 + i$ sous forme trigonométrique : module $\sqrt{2}$, argument $\dfrac{\pi}{4}$.'
+solution: |
+  $1 + i = \sqrt{2}\left(\cos\dfrac{\pi}{4} + i\sin\dfrac{\pi}{4}\right)$.
+
+  $(1 + i)^{8} = (\sqrt{2})^{8}\bigl(\cos 2\pi + i\sin 2\pi\bigr) = 16 \times 1 = 16$.

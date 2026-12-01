@@ -1,0 +1,7 @@
+title: Une intégrale en u'/u
+statement: |
+  Calcule $\displaystyle\int_{0}^{1}\frac{2x}{x^{2} + 1}dx$, arrondie au dix-millième.
+hints:
+  - 'Pose $f(x) = x^{2} + 1$ : sa dérivée est $2x$.'
+solution: |
+  $\displaystyle\int_{0}^{1}\frac{2x}{x^{2} + 1}dx = \bigl[\ln(x^{2} + 1)\bigr]_{0}^{1} = \ln 2 - \ln 1 \approx 0{,}6931$.

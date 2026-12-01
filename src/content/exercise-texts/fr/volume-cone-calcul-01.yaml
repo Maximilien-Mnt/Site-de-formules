@@ -1,0 +1,8 @@
+title: Volume d'un cône
+statement: |
+  Un cône de révolution a pour rayon de base $3$ cm et pour hauteur $4$ cm.
+  Calcule son volume en cm³, arrondi au dixième.
+hints:
+  - 'Utilise $V = \dfrac{1}{3}\pi r^{2}h$.'
+solution: |
+  $V = \dfrac{1}{3} \times \pi \times 3^{2} \times 4 = 12\pi \approx 37{,}7$ cm³.

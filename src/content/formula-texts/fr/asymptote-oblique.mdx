@@ -1,0 +1,51 @@
+---
+title: Asymptote oblique
+summary: Si f(x)/x tend vers un réel a non nul et si f(x) − ax tend vers b, la droite y = ax + b est asymptote oblique. On étudie sa position avec le signe de f(x) − (ax + b).
+aliases: [asymptote oblique, AO, formules de Cauchy, droite asymptote, position relative]
+keywords: [asymptote oblique, limite, pente, ordonnée à l'origine, position relative]
+variableNames:
+  f: La fonction étudiée
+  a: La pente de l'asymptote (réel non nul)
+  b: L'ordonnée à l'origine de l'asymptote
+  x: La variable
+variantLabels:
+  relative-position: Position relative
+---
+
+<Section kind="intuition">
+
+Quand $f(x)$ se comporte comme une droite penchée loin de l'origine, cette droite est une **asymptote oblique**. On retrouve sa pente avec $\dfrac{f(x)}{x}$, puis son ordonnée à l'origine avec ce qui reste de $f(x) - ax$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+a = \lim_{x \to \pm\infty}\frac{f(x)}{x} \quad (a \neq 0, \text{ fini}) \qquad b = \lim_{x \to \pm\infty}\bigl(f(x) - a\,x\bigr)
+$$
+
+**Exemple.** $f(x) = \dfrac{2x^{2} + x + 1}{x} = 2x + 1 + \dfrac{1}{x}$ : $a = 2$, $b = 1$. Asymptote $y = 2x + 1$. Comme $f(x) - (2x + 1) = \dfrac{1}{x}$, la courbe est **au-dessus** de l'asymptote pour $x > 0$ et en dessous pour $x < 0$.
+
+Si $a = 0$, on retrouve une asymptote horizontale.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule $a = \lim \dfrac{f(x)}{x}$.
+2. Calcule $b = \lim\bigl(f(x) - ax\bigr)$.
+3. Étudie le signe de $f(x) - (ax + b)$ pour la position relative.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Calculer $b$ avant d'avoir trouvé $a$.
+- Oublier d'étudier les deux côtés ($+\infty$ et $-\infty$).
+- Confondre asymptote oblique et simple équivalent.
+
+</Callout>
+
+</Section>

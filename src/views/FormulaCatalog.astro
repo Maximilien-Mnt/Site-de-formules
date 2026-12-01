@@ -62,9 +62,6 @@ const filtered = sortFormulas(filterFormulas(serverFiltered, state), state.sort)
 <section aria-label={t(lang, 'catalog.title')}>
   <header class="mb-6">
     <h1 class="font-serif text-2xl font-semibold text-text">{t(lang, 'catalog.title')}</h1>
-    <p class="text-muted text-sm mt-1">
-      {t(lang, 'common.results.other', { count: filtered.length })}
-    </p>
   </header>
 
   <!-- Recherche + tri : formulaire GET, fonctionne sans JavaScript. -->
@@ -118,7 +115,7 @@ const filtered = sortFormulas(filterFormulas(serverFiltered, state), state.sort)
       <FilterPanel lang={lang} state={state} progressEnabled={false} />
     </aside>
     <div class="lg:col-span-9">
-      <ResultsGrid lang={lang} formulas={filtered} count={filtered.length} />
+      <ResultsGrid lang={lang} formulas={filtered} />
     </div>
   </div>
 

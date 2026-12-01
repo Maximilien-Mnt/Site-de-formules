@@ -1,0 +1,19 @@
+subject: math
+domain: linear-algebra
+topics: [vectors, cross-product]
+level: 5
+difficulty: 3
+latex: '\vec{u} \wedge \vec{v} = \begin{pmatrix} y_{u}z_{v} - z_{u}y_{v} \\ z_{u}x_{v} - x_{u}z_{v} \\ x_{u}y_{v} - y_{u}x_{v} \end{pmatrix}'
+variants:
+  - id: norm
+    latex: '\lVert\vec{u} \wedge \vec{v}\rVert = \lVert\vec{u}\rVert\,\lVert\vec{v}\rVert\,\sin\theta'
+  - id: anticommutativity
+    latex: '\vec{v} \wedge \vec{u} = -\,\vec{u} \wedge \vec{v}'
+variables:
+  - { symbol: '\vec{u}' }
+  - { symbol: '\vec{v}' }
+  - { symbol: '\theta' }
+prerequisites: [determinant-inverse-2x2, produit-scalaire]
+related: [aire-triangle-coordonnees, volume-tetraedre, produit-scalaire-norme-espace]
+confusedWith: [produit-scalaire]
+status: draft

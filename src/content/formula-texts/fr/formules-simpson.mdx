@@ -1,0 +1,64 @@
+---
+title: Formules de Simpson (somme en produit et produit en somme)
+summary: Elles transforment une somme de sinus ou de cosinus en produit, et inversement un produit en somme. Elles se déduisent des formules d'addition.
+aliases: [transformation somme produit, produit en somme, factorisation trigonométrique, formules de Simpson, linéarisation]
+keywords: [somme en produit, produit en somme, trigonométrie, factoriser, linéariser]
+variableNames:
+  p: Un premier angle
+  q: Un second angle
+  x: Un premier angle (produit en somme)
+  y: Un second angle (produit en somme)
+variantLabels:
+  sin-difference: sin p − sin q
+  cos-sum: cos p + cos q
+  cos-difference: cos p − cos q
+  tan-sum: tan p + tan q
+  tan-difference: tan p − tan q
+  product-sin-cos: sin x cos y
+  product-cos-cos: cos x cos y
+  product-sin-sin: sin x sin y
+---
+
+<Section kind="intuition">
+
+En additionnant ou en soustrayant les formules d'addition de $\sin(x + y)$ et $\sin(x - y)$, les termes se simplifient et il reste un **produit**. En posant $p = x + y$ et $q = x - y$, on lit la formule dans l'autre sens.
+
+</Section>
+
+<Section kind="explanation">
+
+**Somme en produit.**
+
+$$
+\sin p + \sin q = 2\sin\frac{p + q}{2}\cos\frac{p - q}{2} \qquad \cos p + \cos q = 2\cos\frac{p + q}{2}\cos\frac{p - q}{2}
+$$
+
+$$
+\sin p - \sin q = 2\cos\frac{p + q}{2}\sin\frac{p - q}{2} \qquad \cos p - \cos q = -2\sin\frac{p + q}{2}\sin\frac{p - q}{2}
+$$
+
+**Produit en somme.** $\sin x\cos y = \dfrac{1}{2}\bigl(\sin(x + y) + \sin(x - y)\bigr)$, $\cos x\cos y = \dfrac{1}{2}\bigl(\cos(x + y) + \cos(x - y)\bigr)$, $\sin x\sin y = -\dfrac{1}{2}\bigl(\cos(x + y) - \cos(x - y)\bigr)$.
+
+**Exemple.** $\sin 75^\circ + \sin 15^\circ = 2\sin 45^\circ\cos 30^\circ = 2 \times \dfrac{\sqrt{2}}{2} \times \dfrac{\sqrt{3}}{2} = \dfrac{\sqrt{6}}{2} \approx 1{,}2247$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère si l'expression est une **somme** (à factoriser) ou un **produit** (à linéariser).
+2. Calcule les demi-sommes et demi-différences des angles.
+3. Applique la formule, en surveillant le signe pour $\cos p - \cos q$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier le facteur $2$ (somme en produit) ou $\dfrac{1}{2}$ (produit en somme).
+- Se tromper de signe pour $\cos p - \cos q$ : il y a un $-2$.
+- Mélanger $\dfrac{p + q}{2}$ et $\dfrac{p - q}{2}$ entre le sinus et le cosinus.
+
+</Callout>
+
+</Section>

@@ -1,0 +1,4 @@
+order: 8
+domain: algebra
+formulas: [regles-puissances, puissances-fractionnaires, racine-carree-regles, valeur-absolue-racine-carree, notation-scientifique]
+status: draft

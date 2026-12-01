@@ -1,0 +1,12 @@
+title: La valeur absolue en 0
+statement: |
+  Que peut-on dire de $f(x) = \lvert x \rvert$ en $0$ ?
+choices:
+  a: 'Elle n''est ni continue ni dérivable.'
+  b: 'Elle est continue mais pas dérivable.'
+  c: 'Elle est dérivable mais pas continue.'
+  d: 'Elle est continue et dérivable.'
+hints:
+  - 'Compare la pente à gauche et à droite de $0$.'
+solution: |
+  $\lvert x \rvert \to 0 = f(0)$ des deux côtés : continue. La pente vaut $-1$ à gauche et $1$ à droite : pas dérivable (point anguleux).

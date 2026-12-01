@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 4
+difficulty: 3
+formulas: [formule-heron]
+kind: numeric
+estimatedMinutes: 4
+answer:
+  value: 84
+  tolerance: 0
+  unit: cm²
+status: draft

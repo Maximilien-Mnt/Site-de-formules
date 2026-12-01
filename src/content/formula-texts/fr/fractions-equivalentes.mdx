@@ -1,63 +1,57 @@
 ---
-title: Fractions égales
-summary: Multiplier le numérateur et le dénominateur par le même nombre ne change pas la valeur de la fraction
-aliases: [fraction équivalente, simplifier une fraction, réduire une fraction]
-keywords: [fraction, numérateur, dénominateur, simplifier, équivalente]
+title: Fractions égales et simplification
+summary: On ne change pas une fraction en multipliant (ou en divisant) son numérateur et son dénominateur par le même nombre non nul.
+aliases: [fractions équivalentes, simplifier une fraction, réduire au même dénominateur, comparer des fractions]
+keywords: [numérateur, dénominateur, simplifier, comparer, fraction irréductible]
 variableNames:
-  a: Numérateur (nombre au-dessus de la barre)
-  b: Dénominateur (nombre en dessous de la barre, non nul)
-  k: Nombre par lequel on multiplie le haut et le bas
-variantLabels: {}
+  a: Le numérateur
+  b: Le dénominateur (non nul)
+  c: Le numérateur d'une seconde fraction
+  d: Le dénominateur de la seconde fraction (non nul)
+  k: Un nombre non nul par lequel on multiplie
+variantLabels:
+  compare: Comparer deux fractions
 ---
 
 <Section kind="intuition">
 
-Deux fractions peuvent avoir l'air différentes et valoir exactement la même chose. Couper un gâteau en 2 et en prendre 1, c'est la même quantité que le couper en 4 et en prendre 2 : dans les deux cas, tu as la moitié du gâteau.
+Coupe une pizza en 2 parts et prends-en 1 : c'est la moitié. Coupe la même pizza en 4 parts et prends-en 2 : c'est encore la moitié. Les fractions $\dfrac{1}{2}$ et $\dfrac{2}{4}$ représentent **la même part**.
 
 </Section>
 
 <Section kind="explanation">
 
-Pour tous nombres entiers $a$, $b$ (avec $b \\neq 0$) et $k$ (avec $k \\neq 0$) :
-
 $$
-\\dfrac{a}{b} = \\dfrac{k \\times a}{k \\times b}
+\frac{a}{b} = \frac{k \times a}{k \times b} \qquad (b \neq 0,\ k \neq 0)
 $$
 
-**Exemple.** La fraction $\\dfrac{3}{5}$ est égale à $\\dfrac{3 \\times 2}{5 \\times 2} = \\dfrac{6}{10}$.
+**Exemple.** $\dfrac{3}{4} = \dfrac{3 \times 5}{4 \times 5} = \dfrac{15}{20}$.
 
-On peut aussi simplifier : $\\dfrac{12}{18} = \\dfrac{12 \\div 6}{18 \\div 6} = \\dfrac{2}{3}$ (ici, on divise par 6, c'est comme si $k = \\dfrac{1}{6}$).
+**Simplifier**, c'est utiliser la règle dans l'autre sens : $\dfrac{18}{24} = \dfrac{18 \div 6}{24 \div 6} = \dfrac{3}{4}$.
 
-La condition $b \\neq 0$ est indispensable : on ne peut pas diviser par zéro.
-
-</Section>
-
-<Section kind="proof">
-
-Multiplier le numérateur et le dénominateur par le même nombre $k$, c'est multiplier la fraction par $\\dfrac{k}{k}$, qui vaut 1. Multiplier par 1 ne change pas la valeur. ∎
+**Comparer** deux fractions de dénominateurs positifs : $\dfrac{a}{b} < \dfrac{c}{d}$ équivaut à $a \times d < b \times c$. Par exemple $\dfrac{3}{5} < \dfrac{2}{3}$ car $3 \times 3 = 9 < 5 \times 2 = 10$.
 
 </Section>
 
 <Section kind="history">
 
-La notion de fraction et d'équivalence des fractions est connue depuis l'Égypte antique, qui utilisait des fractions unitaires vers 1800 av. J.-C. La notation moderne avec une barre horizontale s'est imposée progressivement à partir du Moyen Âge.
+Les Égyptiens de l'Antiquité écrivaient presque toutes les fractions comme des sommes de fractions de numérateur 1 (papyrus Rhind, vers 1650 av. J.-C.). La barre de fraction est souvent attribuée à des mathématiciens arabes du Moyen Âge et diffusée en Europe au début du XIIIe siècle, notamment par Fibonacci.
 
 </Section>
 
 <Section kind="methods">
 
-1. Vérifie que le dénominateur n'est pas zéro.
-2. Pour créer une fraction équivalente, multiplie le haut et le bas par le même nombre non nul.
-3. Pour simplifier, divise le haut et le bas par leur plus grand diviseur commun.
-4. Une fraction est irréductible quand on ne peut plus la simplifier.
+1. Pour **rendre égales** deux écritures : multiplie numérateur et dénominateur par le même nombre.
+2. Pour **simplifier** : divise par un diviseur commun (le plus grand possible pour obtenir une fraction irréductible).
+3. Pour **comparer** : mets au même dénominateur, ou utilise les produits en croix.
 
 </Section>
 
 <Section kind="applications">
 
-- **Cuisson** : adapter une recette de 4 personnes à 6 personnes en multipliant toutes les quantités par le même facteur.
-- **Remises** : comprendre que $\\dfrac{1}{2}$ de réduction, c'est la même chose que $\\dfrac{50}{100}$ ou 50 %.
-- **Mesures** : convertir entre unités (cm et m, par exemple).
+- **Additionner des fractions** : on les met d'abord au même dénominateur.
+- **Recettes et mesures** : $\dfrac{1}{2}$ tasse $= \dfrac{2}{4}$ tasse.
+- **Proportionnalité** et échelles.
 
 </Section>
 
@@ -65,9 +59,9 @@ La notion de fraction et d'équivalence des fractions est connue depuis l'Égypt
 
 <Callout type="warning" title="Les pièges classiques">
 
-- Ajouter le même nombre au haut et au bas au lieu de multiplier : $\\dfrac{a+1}{b+1} \\neq \\dfrac{a}{b}$ en général.
-- Oublier de faire la même opération au numérateur et au dénominateur.
-- Oublier que le dénominateur ne peut pas être zéro.
+- **Ajouter** le même nombre en haut et en bas : $\dfrac{1}{2}$ n'est pas égal à $\dfrac{3}{4}$.
+- Simplifier une somme terme à terme : dans $\dfrac{2 + 3}{2 + 5}$, on ne peut pas « barrer » les 2.
+- Multiplier le numérateur seulement.
 
 </Callout>
 

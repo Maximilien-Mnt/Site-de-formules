@@ -1,0 +1,11 @@
+subject: math
+domain: algebra
+level: 4
+difficulty: 2
+formulas: [discriminant-reduit]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 9
+  tolerance: 0
+status: draft

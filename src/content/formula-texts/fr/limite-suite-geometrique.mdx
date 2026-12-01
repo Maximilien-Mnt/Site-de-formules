@@ -1,0 +1,67 @@
+---
+title: Limite d'une suite géométrique
+summary: La suite q^n tend vers 0 si −1 < q < 1, vers +∞ si q > 1, et n'a pas de limite si q ≤ −1. Pour q = 1, elle est constante.
+aliases: [limite de q puissance n, convergence d'une suite géométrique, suite qui tend vers 0, décroissance exponentielle]
+keywords: [suite, limite, convergence, divergence, raison]
+variableNames:
+  q: La raison de la suite géométrique
+  n: Le rang du terme
+variantLabels:
+  growth: Cas q > 1
+  divergence: Cas q ≤ −1
+---
+
+<Section kind="intuition">
+
+Si tu multiplies sans cesse un nombre par $0{,}5$, il devient de plus en plus petit : $1,\ 0{,}5,\ 0{,}25,\ \dots$ et se rapproche de $0$. Si tu le multiplies par $2$, il explose. Avec $-2$, il explose en alternant de signe : il n'a pas de limite.
+
+</Section>
+
+<Section kind="explanation">
+
+Selon la valeur de $q$ :
+
+- $-1 < q < 1$ : $q^{n} \to 0$.
+- $q = 1$ : $q^{n} = 1$ (suite constante).
+- $q > 1$ : $q^{n} \to +\infty$.
+- $q \leq -1$ : la suite $(q^{n})$ n'a pas de limite (elle oscille).
+
+**Exemples.** $0{,}5^{n} \to 0$ ; $1{,}05^{n} \to +\infty$ ; $(-2)^{n}$ diverge ; $u_{n} = 5 \times 0{,}8^{n} + 2$ tend vers $2$.
+
+**Suite géométrique $u_{n} = u_{0} \times q^{n}$** : si $-1 < q < 1$, elle converge vers $0$ ; si $q > 1$ et $u_{0} > 0$, elle tend vers $+\infty$.
+
+</Section>
+
+<Section kind="history">
+
+Le paradoxe d'Achille et de la tortue, proposé par Zénon d'Élée au Ve siècle av. J.-C., pose la question de la limite d'une suite géométrique de raison inférieure à $1$ : une infinité d'étapes qui conduisent pourtant à une durée finie.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère la **raison** $q$ (et le premier terme).
+2. Compare $q$ à $-1$ et à $1$.
+3. Pour une suite du type $u_{n} = a\,q^{n} + c$, la limite est $c$ si $\lvert q \rvert < 1$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Décroissance radioactive**, refroidissement, remboursement d'un prêt.
+- **Série géométrique** : convergence de la somme.
+- **Informatique** : convergence d'algorithmes itératifs.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Croire que $q^{n}$ tend vers $0$ dès que $q < 1$ : il faut aussi $q > -1$.
+- Oublier que $q = 1$ donne une suite constante (pas de limite infinie).
+- Se tromper de signe quand $q$ est négatif : la suite alterne.
+
+</Callout>
+
+</Section>

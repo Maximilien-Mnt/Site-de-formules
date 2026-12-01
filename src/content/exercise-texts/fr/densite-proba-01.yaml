@@ -1,0 +1,7 @@
+title: Une probabilité avec une densité
+statement: |
+  $X$ a pour densité $f(t) = 2t$ sur $[0\,;\,1]$ (et $0$ ailleurs). Calcule $P(0{,}5 \leq X \leq 1)$.
+hints:
+  - 'Une primitive de $2t$ est $t^{2}$.'
+solution: |
+  $P = \displaystyle\int_{0{,}5}^{1} 2t\,dt = \bigl[t^{2}\bigr]_{0{,}5}^{1} = 1 - 0{,}25 = 0{,}75$.

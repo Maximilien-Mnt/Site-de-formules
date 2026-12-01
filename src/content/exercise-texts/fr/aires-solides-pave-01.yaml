@@ -1,0 +1,7 @@
+title: Aire totale d'un pavé
+statement: |
+  Un pavé droit mesure $5$ cm, $4$ cm et $3$ cm. Calcule son aire totale, en cm².
+hints:
+  - 'Utilise $2(L\ell + Lh + \ell h)$.'
+solution: |
+  $A_{\text{tot}} = 2(5 \times 4 + 5 \times 3 + 4 \times 3) = 2(20 + 15 + 12) = 94$ cm².

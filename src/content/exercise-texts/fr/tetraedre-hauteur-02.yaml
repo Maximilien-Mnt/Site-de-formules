@@ -1,0 +1,12 @@
+title: Volume avec la hauteur
+statement: |
+  Dans un tétraèdre, $\lVert \overrightarrow{AB} \wedge \overrightarrow{AC} \rVert = 6$ et la hauteur issue de $D$ vaut $4$. Quel est son volume ?
+choices:
+  a: '$4$'
+  b: '$24$'
+  c: '$8$'
+  d: '$12$'
+hints:
+  - '$V = \dfrac{1}{6} \times \lVert \overrightarrow{AB} \wedge \overrightarrow{AC} \rVert \times h$.'
+solution: |
+  $V = \dfrac{1}{6} \times 6 \times 4 = 4$.

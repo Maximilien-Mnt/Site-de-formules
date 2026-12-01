@@ -1,0 +1,15 @@
+title: Cœur ou roi
+statement: |
+  On tire une carte au hasard dans un jeu de $32$ cartes (dont $8$ cœurs et $4$ rois, avec un seul roi de cœur).
+  Quelle est la probabilité de tirer un cœur **ou** un roi ?
+choices:
+  a: '$\dfrac{11}{32}$'
+  b: '$\dfrac{12}{32}$'
+  c: '$\dfrac{1}{32}$'
+  d: '$\dfrac{8}{32}$'
+hints:
+  - 'Le roi de cœur est à la fois un cœur et un roi.'
+solution: |
+  $P(\text{cœur ou roi}) = \dfrac{8}{32} + \dfrac{4}{32} - \dfrac{1}{32} = \dfrac{11}{32}$.
+
+  La réponse b compte deux fois le roi de cœur.
