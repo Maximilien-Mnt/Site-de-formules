@@ -1,0 +1,8 @@
+title: Aire avec deux côtés et un angle
+statement: |
+  Un triangle a deux côtés de $6$ cm et $8$ cm qui forment un angle de $30^\circ$ (on rappelle que $\sin 30^\circ = 0{,}5$).
+  Calcule son aire, en cm².
+hints:
+  - 'Applique $A = \dfrac{1}{2}\,a\,b\,\sin C$.'
+solution: |
+  $A = \dfrac{1}{2} \times 6 \times 8 \times 0{,}5 = 12$ cm².

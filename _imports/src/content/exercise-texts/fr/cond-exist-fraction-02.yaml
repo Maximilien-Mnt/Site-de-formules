@@ -1,0 +1,12 @@
+title: Le domaine de 1/(x − 2)
+statement: |
+  Quel est l'ensemble de définition de $f(x) = \dfrac{1}{x - 2}$ ?
+choices:
+  a: '$\mathbb{R} \setminus \{2\}$'
+  b: '$\mathbb{R} \setminus \{-2\}$'
+  c: '$[2\,;\,+\infty[$'
+  d: '$\mathbb{R}$'
+hints:
+  - 'Le dénominateur ne doit pas s''annuler.'
+solution: |
+  $x - 2 = 0$ pour $x = 2$ : on exclut cette valeur. Le domaine est $\mathbb{R} \setminus \{2\}$.

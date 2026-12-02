@@ -1,0 +1,26 @@
+subject: math
+domain: probability
+topics: [continuous-distributions, exponential]
+level: 5
+difficulty: 3
+latex: 'P(X \leq t) = 1 - e^{-\lambda t} \quad (t \geq 0)'
+variants:
+  - id: expectation
+    latex: 'E(X) = \dfrac{1}{\lambda}'
+  - id: memoryless
+    latex: 'P(X \geq s + t \mid X \geq s) = P(X \geq t)'
+  - id: uniform
+    latex: 'P(c \leq X \leq d) = \dfrac{d - c}{b - a} \quad (\text{loi uniforme sur } [a\,;\,b])'
+variables:
+  - { symbol: 'X' }
+  - { symbol: 't' }
+  - { symbol: '\lambda' }
+  - { symbol: 's' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'd' }
+prerequisites: [exponentielle-proprietes, theoreme-fondamental-analyse]
+related: [integrale-gaussienne, esperance-variance-discrete, loi-binomiale]
+confusedWith: []
+status: draft

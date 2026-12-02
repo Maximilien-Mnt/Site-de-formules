@@ -1,0 +1,12 @@
+title: Lire un vecteur directeur
+statement: |
+  Une droite a pour équations paramétriques $x = 1 + 2k$ et $y = 3 - k$. Quel est un vecteur directeur ?
+choices:
+  a: '$(2\,;\,-1)$'
+  b: '$(1\,;\,3)$'
+  c: '$(-1\,;\,2)$'
+  d: '$(2\,;\,1)$'
+hints:
+  - 'Les coefficients de $k$ sont les coordonnées du vecteur directeur.'
+solution: |
+  Les coefficients de $k$ sont $2$ et $-1$ : $\vec{u}(2\,;\,-1)$. Le point $(1\,;\,3)$ est le point de départ.

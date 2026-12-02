@@ -1,0 +1,74 @@
+---
+title: Primitives usuelles
+summary: Les primitives des fonctions de référence (puissances, exponentielle, inverse, sinus, cosinus), obtenues en lisant le tableau des dérivées à l'envers.
+aliases: [primitives, tableau de primitives, intégrales usuelles, antidérivée, calcul d'une intégrale]
+keywords: [primitive, intégrale, constante, tableau, dérivée à l'envers]
+variableNames:
+  x: La variable
+  C: Une constante quelconque
+  n: Un entier différent de −1
+  a: Un réel non nul
+  b: Un réel
+variantLabels:
+  power: Puissances
+  inverse: Inverse
+  cosine: Cosinus
+  sine: Sinus
+  affine: Exponentielle d'une fonction affine
+---
+
+<Section kind="intuition">
+
+Trouver une primitive, c'est **défaire** une dérivation : on cherche une fonction dont la dérivée est la fonction donnée. Comme $(\sin x)' = \cos x$, une primitive de $\cos$ est $\sin$. Toute primitive est définie **à une constante près**, puisque la dérivée d'une constante est nulle.
+
+</Section>
+
+<Section kind="explanation">
+
+| $f(x)$ | Une primitive $F(x)$ | Condition |
+|---|---|---|
+| $k$ | $kx$ | |
+| $x^{n}$ | $\dfrac{x^{n+1}}{n+1}$ | $n \neq -1$ |
+| $\dfrac{1}{x}$ | $\ln\lvert x \rvert$ | $x \neq 0$ |
+| $e^{x}$ | $e^{x}$ | |
+| $e^{ax+b}$ | $\dfrac{1}{a}e^{ax+b}$ | $a \neq 0$ |
+| $\cos x$ | $\sin x$ | |
+| $\sin x$ | $-\cos x$ | |
+
+L'ensemble des primitives est $F(x) + C$ avec $C$ réel.
+
+**Exemples.** $\displaystyle\int_{0}^{\pi} \sin x\,dx = \bigl[-\cos x\bigr]_{0}^{\pi} = 1 + 1 = 2$ et $\displaystyle\int_{1}^{e} \dfrac{1}{x}\,dx = \bigl[\ln x\bigr]_{1}^{e} = 1$.
+
+**Vérification** : dérive le résultat, tu dois retrouver la fonction de départ.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère la forme de la fonction dans le tableau.
+2. Écris une primitive et **dérive-la** pour vérifier.
+3. Pour une intégrale entre $a$ et $b$ : calcule $F(b) - F(a)$ (la constante n'est pas nécessaire).
+4. Pour un facteur constant : $\int k f = k \int f$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Calcul d'aires** et de valeurs moyennes.
+- **Physique** : de l'accélération à la vitesse, puis à la position.
+- **Probabilités** : fonction de répartition à partir d'une densité.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier la **constante** $C$ pour une primitive générale.
+- Appliquer la formule des puissances avec $n = -1$ : la primitive de $\dfrac{1}{x}$ est $\ln\lvert x \rvert$.
+- Oublier le facteur $\dfrac{1}{a}$ pour $e^{ax+b}$.
+- Se tromper de signe pour la primitive de $\sin$ : c'est $-\cos x$.
+
+</Callout>
+
+</Section>

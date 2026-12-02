@@ -1,0 +1,18 @@
+subject: math
+domain: algebra
+topics: [functions, symmetry]
+level: 4
+difficulty: 2
+latex: 'f \text{ paire} \iff f(-x) = f(x) \qquad f \text{ impaire} \iff f(-x) = -f(x)'
+variants:
+  - id: even-graph
+    latex: 'f \text{ paire} \iff C_{f} \text{ symétrique par rapport à } Oy'
+  - id: odd-graph
+    latex: 'f \text{ impaire} \iff C_{f} \text{ symétrique par rapport à l''origine}'
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'x' }
+prerequisites: [fonction-affine]
+related: [periodicite-fonction, regles-puissances]
+confusedWith: []
+status: draft

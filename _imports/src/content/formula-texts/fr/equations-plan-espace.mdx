@@ -1,0 +1,56 @@
+---
+title: Équations d'un plan de l'espace
+summary: Un plan a pour équation cartésienne ax + by + cz + d = 0, où (a ; b ; c) est un vecteur normal. On peut aussi le décrire par un point et deux vecteurs directeurs.
+aliases: [équation de plan, vecteur normal, équation cartésienne d'un plan, équation vectorielle d'un plan, plan dans l'espace]
+keywords: [plan, vecteur normal, équation cartésienne, espace, déterminant]
+variableNames:
+  a: Le coefficient de x (première coordonnée du vecteur normal)
+  b: Le coefficient de y
+  c: Le coefficient de z
+  d: Le terme constant
+  x: L'abscisse d'un point du plan
+  y: L'ordonnée d'un point du plan
+  z: La cote d'un point du plan
+variantLabels:
+  normal-vector: Vecteur normal
+  vector-equation: Équation vectorielle
+  determinant: Équation avec un déterminant
+---
+
+<Section kind="intuition">
+
+Un plan est caractérisé par sa direction **perpendiculaire**, le vecteur normal $\vec{n}$ : un point $M$ est dans le plan si $\overrightarrow{AM}$ est orthogonal à $\vec{n}$. En écrivant ce produit scalaire nul, on obtient l'équation $ax + by + cz + d = 0$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+a\,x + b\,y + c\,z + d = 0 \qquad \vec{n}(a\,;\,b\,;\,c) \text{ normal au plan}
+$$
+
+**Exemple.** Plan passant par $A(1\,;\,0\,;\,0)$ et de normale $\vec{n}(2\,;\,1\,;\,-1)$ : $2x + y - z + d = 0$, et $A$ impose $2 + d = 0$, soit $d = -2$.
+
+**Plan défini par un point et deux vecteurs** $\vec{u}$, $\vec{v}$ non colinéaires : $\overrightarrow{AX} = k\vec{u} + l\vec{v}$, ou le déterminant $\begin{vmatrix} x - x_{A} & x_{u} & x_{v} \\ y - y_{A} & y_{u} & y_{v} \\ z - z_{A} & z_{u} & z_{v} \end{vmatrix} = 0$. Un vecteur normal est $\vec{u} \wedge \vec{v}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Trouve un vecteur normal (donné, ou $\vec{u} \wedge \vec{v}$).
+2. Écris $ax + by + cz + d = 0$ avec $(a\,;\,b\,;\,c) = \vec{n}$.
+3. Détermine $d$ en remplaçant par les coordonnées d'un point du plan.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Prendre $(a\,;\,b\,;\,c)$ comme vecteur **directeur** : c'est un vecteur **normal**.
+- Oublier de calculer $d$.
+- Confondre l'équation d'un plan et celle d'une droite de l'espace (il en faut deux).
+
+</Callout>
+
+</Section>

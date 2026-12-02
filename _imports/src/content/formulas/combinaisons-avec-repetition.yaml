@@ -1,0 +1,14 @@
+subject: math
+domain: discrete
+topics: [combinatorics, counting]
+level: 5
+difficulty: 3
+latex: 'D_{n}^{p} = \dbinom{n + p - 1}{p} = \dfrac{(n + p - 1)!}{p!\,(n - 1)!}'
+variants: []
+variables:
+  - { symbol: 'n' }
+  - { symbol: 'p' }
+prerequisites: [coefficient-binomial, arrangements-permutations]
+related: [inclusion-exclusion]
+confusedWith: [coefficient-binomial]
+status: draft

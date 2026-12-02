@@ -1,0 +1,7 @@
+order: 10
+pdfSection: 9
+domain: trigonometry
+icon: triangle
+levels: [4, 4]
+formulas: [loi-des-cosinus, loi-des-sinus, aire-triangle-sinus, formule-heron, centre-gravite-triangle]
+status: draft

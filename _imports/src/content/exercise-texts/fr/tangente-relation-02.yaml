@@ -1,0 +1,12 @@
+title: Quelle relation est vraie ?
+statement: |
+  Quelle égalité est vraie pour tout $x$ où les expressions sont définies ?
+choices:
+  a: '$1 + \tan^{2} x = \dfrac{1}{\cos^{2} x}$'
+  b: '$1 + \tan^{2} x = \dfrac{1}{\sin^{2} x}$'
+  c: '$\tan x = \dfrac{\cos x}{\sin x}$'
+  d: '$1 + \cot^{2} x = \dfrac{1}{\cos^{2} x}$'
+hints:
+  - 'Divise $\cos^{2} x + \sin^{2} x = 1$ par $\cos^{2} x$.'
+solution: |
+  En divisant $\cos^{2} x + \sin^{2} x = 1$ par $\cos^{2} x$, on obtient $1 + \tan^{2} x = \dfrac{1}{\cos^{2} x}$. Dans d, c'est $1 + \cot^{2} x = \dfrac{1}{\sin^{2} x}$.

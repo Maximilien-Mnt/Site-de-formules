@@ -1,0 +1,7 @@
+title: Calculer tan²(30°)
+statement: |
+  Avec $x = 60^\circ$ et $\cos 60^\circ = \dfrac{1}{2}$, calcule $\tan^{2}\dfrac{x}{2}$ (valeur décimale).
+hints:
+  - 'Utilise $\tan^{2}\dfrac{x}{2} = \dfrac{1 - \cos x}{1 + \cos x}$.'
+solution: |
+  $\tan^{2} 30^\circ = \dfrac{1 - \frac{1}{2}}{1 + \frac{1}{2}} = \dfrac{1/2}{3/2} = \dfrac{1}{3} \approx 0{,}3333$.

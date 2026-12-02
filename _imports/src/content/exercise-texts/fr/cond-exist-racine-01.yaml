@@ -1,0 +1,7 @@
+title: Le plus petit entier du domaine
+statement: |
+  Quel est le plus petit entier $x$ pour lequel $\sqrt{x - 3}$ existe ?
+hints:
+  - 'Il faut $x - 3 \geq 0$.'
+solution: |
+  $x - 3 \geq 0$ donne $x \geq 3$ : le plus petit entier est $3$ (et $\sqrt{0} = 0$ existe).

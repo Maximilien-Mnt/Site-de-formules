@@ -1,0 +1,7 @@
+title: Trouver k
+statement: |
+  Pour quelle valeur de $k$ les vecteurs $\vec{u}(2\,;\,3)$ et $\vec{v}(4\,;\,k)$ sont-ils colinéaires ?
+hints:
+  - 'Écris $x\,y'' - x''\,y = 0$ avec $x = 2$, $y = 3$, $x'' = 4$ et $y'' = k$.'
+solution: |
+  $2 \times k - 4 \times 3 = 0$ donc $2k = 12$ et $k = 6$.

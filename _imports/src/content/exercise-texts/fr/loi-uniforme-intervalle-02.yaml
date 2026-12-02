@@ -1,0 +1,14 @@
+title: Un intervalle sous la loi uniforme
+statement: |
+  $X$ suit la loi uniforme sur $[0\,;\,10]$. Quelle est la valeur de $P(2 \leq X \leq 5)$ ?
+choices:
+  a: '$0{,}3$'
+  b: '$0{,}5$'
+  c: '$0{,}2$'
+  d: '$3$'
+hints:
+  - 'Compare la longueur de l''intervalle $[2\,;\,5]$ à celle de $[0\,;\,10]$.'
+solution: |
+  $P(2 \leq X \leq 5) = \dfrac{5 - 2}{10 - 0} = 0{,}3$.
+
+  La réponse d est la longueur de l'intervalle, pas une probabilité (une probabilité est toujours entre $0$ et $1$).

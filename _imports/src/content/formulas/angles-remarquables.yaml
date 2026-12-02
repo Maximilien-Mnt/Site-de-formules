@@ -1,0 +1,20 @@
+subject: math
+domain: trigonometry
+topics: [unit-circle, sine, cosine, tangent]
+level: 4
+difficulty: 2
+latex: '\sin\dfrac{\pi}{6} = \dfrac{1}{2} \quad \sin\dfrac{\pi}{4} = \dfrac{\sqrt{2}}{2} \quad \sin\dfrac{\pi}{3} = \dfrac{\sqrt{3}}{2}'
+variants:
+  - id: cosine
+    latex: '\cos\dfrac{\pi}{6} = \dfrac{\sqrt{3}}{2} \quad \cos\dfrac{\pi}{4} = \dfrac{\sqrt{2}}{2} \quad \cos\dfrac{\pi}{3} = \dfrac{1}{2}'
+  - id: tangent
+    latex: '\tan\dfrac{\pi}{6} = \dfrac{\sqrt{3}}{3} \quad \tan\dfrac{\pi}{4} = 1 \quad \tan\dfrac{\pi}{3} = \sqrt{3}'
+variables:
+  - { symbol: '\theta' }
+prerequisites: [trigonometrie-triangle-rectangle, conversion-radians-degres]
+related: [identite-trigonometrique, formules-addition-trigo]
+confusedWith: []
+graph:
+  kind: preset
+  preset: unit-circle
+status: draft

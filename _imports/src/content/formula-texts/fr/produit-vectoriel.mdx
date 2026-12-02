@@ -1,0 +1,49 @@
+---
+title: Produit vectoriel
+summary: Le produit vectoriel de deux vecteurs de l'espace est un vecteur orthogonal aux deux. Sa norme est ‖u‖·‖v‖·sin θ, l'aire du parallélogramme qu'ils engendrent.
+aliases: [produit vectoriel, cross product, vecteur normal, aire d'un parallélogramme, règle de la main droite]
+keywords: [produit vectoriel, vecteur orthogonal, aire, espace, normale]
+variableNames:
+  '\vec{u}': Un premier vecteur de l'espace
+  '\vec{v}': Un second vecteur de l'espace
+  '\theta': L'angle entre les deux vecteurs
+variantLabels:
+  norm: Norme
+  anticommutativity: Anticommutativité
+---
+
+<Section kind="intuition">
+
+Le produit scalaire donne un **nombre** (lié à l'angle). Le produit vectoriel donne un **vecteur** perpendiculaire au plan des deux vecteurs, dont la longueur mesure l'aire du parallélogramme qu'ils forment.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\vec{u} \wedge \vec{v} = \begin{pmatrix} y_{u}z_{v} - z_{u}y_{v} \\ z_{u}x_{v} - x_{u}z_{v} \\ x_{u}y_{v} - y_{u}x_{v} \end{pmatrix} \qquad \lVert\vec{u} \wedge \vec{v}\rVert = \lVert\vec{u}\rVert\lVert\vec{v}\rVert\sin\theta
+$$
+
+**Exemple.** $\vec{u}(2\,;\,1\,;\,3)$ et $\vec{v}(1\,;\,4\,;\,2)$ : la troisième coordonnée vaut $2 \times 4 - 1 \times 1 = 7$. Le produit est **nul** si les vecteurs sont colinéaires, et $\vec{v} \wedge \vec{u} = -\vec{u} \wedge \vec{v}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Écris les coordonnées de $\vec{u}$ et $\vec{v}$ en colonnes.
+2. Calcule chaque composante par un déterminant $2 \times 2$ (en « tournant » les indices).
+3. Vérifie : le résultat est orthogonal à $\vec{u}$ et $\vec{v}$ (deux produits scalaires nuls).
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Confondre produit vectoriel (un vecteur) et produit scalaire (un nombre).
+- Se tromper de signe de la composante centrale.
+- Croire que $\vec{u} \wedge \vec{v} = \vec{v} \wedge \vec{u}$ : il y a un signe moins.
+
+</Callout>
+
+</Section>

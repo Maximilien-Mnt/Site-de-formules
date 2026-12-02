@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 3
+difficulty: 2
+formulas: [somme-angles-polygone]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 720
+  tolerance: 0
+  unit: °
+status: draft

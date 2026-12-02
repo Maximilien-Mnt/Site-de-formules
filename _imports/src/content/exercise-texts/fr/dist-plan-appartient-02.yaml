@@ -1,0 +1,12 @@
+title: Un point du plan
+statement: |
+  Si le point $M$ appartient au plan $\mathcal{P}$, que vaut $\operatorname{dist}(M, \mathcal{P})$ ?
+choices:
+  a: '$0$'
+  b: '$1$'
+  c: '$\lVert\vec{n}\rVert$'
+  d: 'On ne peut pas le savoir.'
+hints:
+  - 'Un point du plan vérifie son équation.'
+solution: |
+  Si $M \in \mathcal{P}$, alors $a x_{M} + b y_{M} + c z_{M} + d = 0$ : le numérateur est nul, donc la distance vaut $0$.

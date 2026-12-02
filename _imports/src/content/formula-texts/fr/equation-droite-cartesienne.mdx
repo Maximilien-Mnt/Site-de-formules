@@ -1,0 +1,68 @@
+---
+title: Équation cartésienne d'une droite
+summary: Toute droite du plan a une équation de la forme ax + by + c = 0, et le vecteur (−b ; a) en est un vecteur directeur.
+aliases: [équation de droite, équation cartésienne, vecteur directeur, droite du plan, ax+by+c=0]
+keywords: [droite, vecteur directeur, équation, coordonnées, repère]
+variableNames:
+  a: Le coefficient de x
+  b: Le coefficient de y
+  c: Le terme constant
+  x: L'abscisse d'un point de la droite
+  y: L'ordonnée d'un point de la droite
+variantLabels:
+  direction: Vecteur directeur
+  slope-form: Forme réduite
+---
+
+<Section kind="intuition">
+
+Une droite verticale n'est pas le graphique d'une fonction : on ne peut pas écrire $y = ax + b$. L'équation cartésienne $ax + by + c = 0$ décrit **toutes** les droites, verticales comprises, avec une seule forme.
+
+</Section>
+
+<Section kind="explanation">
+
+Une droite a une équation de la forme :
+
+$$
+ax + by + c = 0 \qquad ((a\,;\,b) \neq (0\,;\,0))
+$$
+
+Le vecteur $\vec{u}(-b\,;\,a)$ est un **vecteur directeur** de cette droite.
+
+**Exemple.** Pour $3x + 2y - 12 = 0$ : si $x = 2$, alors $6 + 2y - 12 = 0$ donne $y = 3$ ; le point $(2\,;\,3)$ est sur la droite, et $\vec{u}(-2\,;\,3)$ est un vecteur directeur.
+
+**Droite par un point et un vecteur directeur.** La droite passe par $A(1\,;\,2)$ et a pour vecteur directeur $\vec{u}(3\,;\,1)$. Un point $M(x\,;\,y)$ est sur la droite si $\overrightarrow{AM}(x - 1\,;\,y - 2)$ est colinéaire à $\vec{u}$ : $(x - 1) \times 1 - (y - 2) \times 3 = 0$, soit $x - 3y + 5 = 0$.
+
+**Forme réduite** (si $b \neq 0$) : $y = -\dfrac{a}{b}x - \dfrac{c}{b}$, de pente $-\dfrac{a}{b}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. **Vérifier qu'un point est sur la droite** : remplace $x$ et $y$ ; le résultat doit faire $0$.
+2. **Lire un vecteur directeur** : $(-b\,;\,a)$.
+3. **Trouver l'équation** à partir d'un point et d'un vecteur directeur : écris la colinéarité de $\overrightarrow{AM}$ et $\vec{u}$.
+4. **Passer à la pente** : isole $y$ si $b \neq 0$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Géométrie analytique** : intersection de deux droites (système), parallélisme, perpendicularité.
+- **Optimisation** : contraintes linéaires.
+- **Informatique graphique** : tracé de droites.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Prendre $(a\,;\,b)$ comme vecteur directeur : c'est un vecteur **normal** (perpendiculaire à la droite). Le vecteur directeur est $(-b\,;\,a)$.
+- Oublier que l'équation n'est pas unique : on peut multiplier $a$, $b$, $c$ par un même nombre non nul.
+- Se tromper de signe en isolant $y$.
+
+</Callout>
+
+</Section>

@@ -1,0 +1,7 @@
+title: Retrouver le cosinus
+statement: |
+  L'angle $x$ est aigu et $\tan x = \dfrac{3}{4}$. Calcule $\cos x$ (valeur décimale).
+hints:
+  - 'Utilise $\cos^{2} x = \dfrac{1}{1 + \tan^{2} x}$.'
+solution: |
+  $\cos^{2} x = \dfrac{1}{1 + \frac{9}{16}} = \dfrac{16}{25}$, et $x$ aigu donne $\cos x = \dfrac{4}{5} = 0{,}8$.

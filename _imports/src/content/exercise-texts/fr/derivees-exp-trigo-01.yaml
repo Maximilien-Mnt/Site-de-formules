@@ -1,0 +1,7 @@
+title: Dériver sin x + 2eˣ
+statement: |
+  Soit $f(x) = \sin x + 2e^{x}$. Calcule $f'(0)$.
+hints:
+  - 'Dérive terme à terme : $(\sin x)'' = \cos x$ et $(e^{x})'' = e^{x}$.'
+solution: |
+  $f'(x) = \cos x + 2e^{x}$, donc $f'(0) = \cos 0 + 2e^{0} = 1 + 2 = 3$.

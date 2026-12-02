@@ -1,0 +1,31 @@
+title: 'Seconde et Première (niveau 4)'
+summary: 'Les formules de la fin du collège au début du lycée : second degré, vecteurs, trigonométrie, dérivation, suites.'
+steps:
+  geometrie-plane-classique:
+    title: 'Géométrie plane : angles, Thalès, arcs'
+  identites-developpements:
+    title: 'Identités remarquables et développements'
+  puissances-racines:
+    title: 'Puissances, racines et valeur absolue'
+  suites-series:
+    title: 'Suites et séries'
+  geometrie-analytique-plan:
+    title: 'Géométrie analytique du plan'
+  triangle-quelconque:
+    title: 'Triangle quelconque'
+  trigonometrie-plane:
+    title: 'Trigonométrie plane'
+  second-degre:
+    title: 'Second degré'
+  etude-de-fonctions:
+    title: 'Étude de fonctions : domaine, axes, parité, périodicité'
+  derivees:
+    title: 'Dérivation'
+  probabilites:
+    title: 'Probabilités'
+  denombrement:
+    title: 'Analyse combinatoire'
+  statistiques-lois:
+    title: 'Statistiques et lois de probabilité'
+  arithmetique-nombres:
+    title: 'Arithmétique : PGCD, Bézout, congruences'

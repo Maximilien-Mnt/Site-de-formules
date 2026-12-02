@@ -1,0 +1,11 @@
+subject: math
+domain: algebra
+level: 4
+difficulty: 2
+formulas: [factorisation-trinome]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 16
+  tolerance: 0
+status: draft

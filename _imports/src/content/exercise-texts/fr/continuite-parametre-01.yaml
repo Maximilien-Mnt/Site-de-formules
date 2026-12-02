@@ -1,0 +1,7 @@
+title: Rendre une fonction continue
+statement: |
+  On pose $f(x) = 3x - 1$ si $x < 2$ et $f(x) = ax - 3$ si $x \geq 2$. Pour quelle valeur de $a$ la fonction $f$ est-elle continue en $2$ ?
+hints:
+  - 'Calcule la limite à gauche en $2$.'
+solution: |
+  À gauche : $3 \times 2 - 1 = 5$. À droite : $2a - 3$. On veut $2a - 3 = 5$, donc $a = 4$.

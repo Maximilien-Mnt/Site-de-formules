@@ -1,0 +1,20 @@
+subject: math
+domain: arithmetic
+topics: [percentages, proportionality]
+level: 3
+difficulty: 2
+latex: 'V_{f} = V_{i} \times \left(1 + \dfrac{t}{100}\right)'
+variants:
+  - id: rate
+    latex: 't = \dfrac{V_{f} - V_{i}}{V_{i}} \times 100'
+  - id: multiplier
+    latex: 'CM = 1 + \dfrac{t}{100}'
+variables:
+  - { symbol: 'V_{f}' }
+  - { symbol: 'V_{i}' }
+  - { symbol: 't' }
+  - { symbol: 'CM' }
+prerequisites: [pourcentage]
+related: [suite-geometrique]
+confusedWith: []
+status: draft

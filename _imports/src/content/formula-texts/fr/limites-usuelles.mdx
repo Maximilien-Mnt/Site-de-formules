@@ -1,0 +1,73 @@
+---
+title: Limites usuelles et croissances comparées
+summary: L'exponentielle l'emporte sur toute puissance, et toute puissance l'emporte sur le logarithme. Quelques limites en 0 sont aussi à connaître.
+aliases: [croissances comparées, limites de référence, forme indéterminée, limite de sin x sur x, exponentielle contre puissance]
+keywords: [limite, infini, croissance comparée, forme indéterminée, exponentielle, logarithme]
+variableNames:
+  x: La variable
+  n: Un entier supérieur ou égal à 1
+variantLabels:
+  sine: Limite de sin x / x en 0
+  exponential-zero: Limite de (e^x − 1) / x en 0
+  x-log-x: Limite de x ln x en 0
+---
+
+<Section kind="intuition">
+
+Quand $x$ devient très grand, $e^{x}$, $x^{n}$ et $\ln x$ tendent tous vers $+\infty$, mais **pas à la même vitesse**. L'exponentielle explose bien plus vite que n'importe quelle puissance, et le logarithme est si lent qu'il est écrasé par n'importe quelle puissance.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour tout entier $n \geq 1$ :
+
+$$
+\lim_{x \to +\infty} \frac{e^{x}}{x^{n}} = +\infty \qquad \lim_{x \to +\infty} \frac{\ln x}{x^{n}} = 0 \qquad \lim_{x \to 0^{+}} x \ln x = 0
+$$
+
+On en déduit : $\displaystyle\lim_{x \to +\infty} x^{n}e^{-x} = 0$.
+
+**Limites en $0$** (liées aux nombres dérivés) :
+
+$$
+\lim_{x \to 0} \frac{\sin x}{x} = 1 \qquad \lim_{x \to 0} \frac{e^{x} - 1}{x} = 1
+$$
+
+**Exemple.** $\displaystyle\lim_{x \to +\infty} x\,e^{-x} = \lim_{x \to +\infty} \frac{x}{e^{x}} = 0$.
+
+</Section>
+
+<Section kind="history">
+
+Augustin-Louis Cauchy donne en 1821, dans son *Cours d'analyse*, la définition moderne de la limite d'une fonction. Les calculs de limites de formes indéterminées sont à l'origine de la règle de l'Hôpital (1696), publiée par le marquis de l'Hôpital d'après les travaux de Jean Bernoulli.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère une **forme indéterminée** ($\dfrac{\infty}{\infty}$, $0 \times \infty$, $\infty - \infty$).
+2. Réécris l'expression pour faire apparaître une **limite de référence**.
+3. Applique la croissance comparée : exponentielle $\gg$ puissance $\gg$ logarithme.
+
+</Section>
+
+<Section kind="applications">
+
+- **Étude de fonctions** : comportement en $+\infty$ et en $0$, asymptotes.
+- **Analyse d'algorithmes** : comparer des complexités ($n$, $n\ln n$, $2^{n}$).
+- **Physique** : amortissement exponentiel.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Penser que $\dfrac{\infty}{\infty} = 1$ : c'est une forme **indéterminée**.
+- Inverser la hiérarchie : c'est $e^{x}$ qui l'emporte sur $x^{n}$.
+- Oublier que $\lim \dfrac{\sin x}{x} = 1$ n'est valable qu'avec $x$ en **radians**.
+
+</Callout>
+
+</Section>

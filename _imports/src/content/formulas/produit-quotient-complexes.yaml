@@ -1,0 +1,20 @@
+subject: math
+domain: algebra
+topics: [complex-numbers, trigonometry]
+level: 5
+difficulty: 3
+latex: 'z_{1}z_{2} = \rho_{1}\rho_{2}\,\operatorname{cis}(\theta_{1} + \theta_{2}) \qquad \dfrac{z_{1}}{z_{2}} = \dfrac{\rho_{1}}{\rho_{2}}\,\operatorname{cis}(\theta_{1} - \theta_{2})'
+variants:
+  - id: exponential
+    latex: 'z_{1}z_{2} = \rho_{1}\rho_{2}\,e^{i(\theta_{1} + \theta_{2})} \qquad \dfrac{z_{1}}{z_{2}} = \dfrac{\rho_{1}}{\rho_{2}}\,e^{i(\theta_{1} - \theta_{2})}'
+variables:
+  - { symbol: 'z_{1}' }
+  - { symbol: 'z_{2}' }
+  - { symbol: '\rho_{1}' }
+  - { symbol: '\rho_{2}' }
+  - { symbol: '\theta_{1}' }
+  - { symbol: '\theta_{2}' }
+prerequisites: [forme-polaire-conversion, forme-trigonometrique-moivre]
+related: [euler-formule, racines-nieme-unite]
+confusedWith: []
+status: draft

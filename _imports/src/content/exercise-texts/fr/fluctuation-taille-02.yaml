@@ -1,0 +1,12 @@
+title: Diviser la marge d'erreur par 2
+statement: |
+  Un sondage sur $n$ personnes a une marge d'erreur $\dfrac{1}{\sqrt{n}}$. Par combien faut-il multiplier la taille de l'échantillon pour **diviser par 2** cette marge ?
+choices:
+  a: 'Par $2$'
+  b: 'Par $\sqrt{2}$'
+  c: 'Par $4$'
+  d: 'Par $8$'
+hints:
+  - 'Si $n$ est multiplié par $k$, la marge est divisée par $\sqrt{k}$.'
+solution: |
+  Pour diviser $\dfrac{1}{\sqrt{n}}$ par $2$, il faut multiplier $\sqrt{n}$ par $2$, donc $n$ par $4$ : $\dfrac{1}{\sqrt{4n}} = \dfrac{1}{2\sqrt{n}}$.

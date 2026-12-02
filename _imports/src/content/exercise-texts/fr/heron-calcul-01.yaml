@@ -1,0 +1,7 @@
+title: Aire d'un triangle 13, 14, 15
+statement: |
+  Un triangle a des côtés de $13$ cm, $14$ cm et $15$ cm. Calcule son aire, en cm².
+hints:
+  - 'Calcule le demi-périmètre $p$ : c''est $21$.'
+solution: |
+  $p = \dfrac{13 + 14 + 15}{2} = 21$ et $A = \sqrt{21 \times (21 - 13) \times (21 - 14) \times (21 - 15)} = \sqrt{21 \times 8 \times 7 \times 6} = \sqrt{7\,056} = 84$ cm².

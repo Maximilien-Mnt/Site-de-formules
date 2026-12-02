@@ -1,0 +1,7 @@
+title: Dériver arctan
+statement: |
+  Calcule la dérivée de $f(x) = \arctan x$ en $x = 1$ (résultat décimal).
+hints:
+  - '$(\arctan x)'' = \dfrac{1}{1 + x^{2}}$.'
+solution: |
+  $f'(1) = \dfrac{1}{1 + 1} = 0{,}5$.

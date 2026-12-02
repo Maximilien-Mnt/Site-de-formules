@@ -1,0 +1,32 @@
+order: 2
+levels: [4, 4]
+status: draft
+steps:
+  - id: geometrie-plane-classique
+    formulas: [longueur-arc-aire-secteur]
+  - id: identites-developpements
+    formulas: [identites-cubes]
+  - id: puissances-racines
+    formulas: [puissances-fractionnaires, valeur-absolue-racine-carree]
+  - id: suites-series
+    formulas: [somme-premiers-entiers, suite-arithmetique, suite-geometrique, somme-carres]
+  - id: geometrie-analytique-plan
+    formulas: [milieu-segment, vecteur-coordonnees-norme, colinearite-vecteurs, distance-plan, droites-paralleles-perpendiculaires, equation-cercle, equation-droite-cartesienne, equations-droite-plan, produit-scalaire]
+  - id: triangle-quelconque
+    formulas: [centre-gravite-triangle, aire-triangle-sinus, formule-heron, loi-des-cosinus, loi-des-sinus]
+  - id: trigonometrie-plane
+    formulas: [conversion-radians-degres, angles-remarquables, identite-trigonometrique, relations-tangente-cotangente, formules-addition-tangente, formules-addition-trigo, formules-duplication]
+  - id: second-degre
+    formulas: [discriminant-reduit, discriminant-trinome, factorisation-trinome, signe-binome-trinome, forme-canonique-trinome, viete-somme-produit]
+  - id: etude-de-fonctions
+    formulas: [parite-fonction, periodicite-fonction]
+  - id: derivees
+    formulas: [derivees-usuelles, derivee-produit-quotient, nombre-derive]
+  - id: probabilites
+    formulas: [evenements-independants, probabilite-reunion, probabilite-conditionnelle]
+  - id: denombrement
+    formulas: [arrangements-permutations, inclusion-exclusion, coefficient-binomial]
+  - id: statistiques-lois
+    formulas: [variance-ecart-type]
+  - id: arithmetique-nombres
+    formulas: [pgcd-euclide]

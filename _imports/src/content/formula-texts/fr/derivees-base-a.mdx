@@ -1,0 +1,51 @@
+---
+title: Dérivées de a^x et de log en base a
+summary: La dérivée de a^x est a^x ln a et celle de log en base a de x est 1/(x ln a). Pour a = e, on retrouve (e^x)' = e^x et (ln x)' = 1/x.
+aliases: [dérivée de 2^x, dérivée de 10^x, dérivée de log, exponentielle de base a, logarithme décimal]
+keywords: [dérivée, base a, exponentielle, logarithme, ln a]
+variableNames:
+  a: La base (strictement positive et différente de 1)
+  x: La variable
+  f: Une fonction dérivable de x
+variantLabels:
+  composed-exponential: Exponentielle composée
+  composed-logarithm: Logarithme composé
+---
+
+<Section kind="intuition">
+
+On peut écrire $a^{x} = e^{x\ln a}$. Dériver, c'est donc utiliser la dérivée de $e^{u}$ avec $u = x\ln a$, ce qui fait apparaître le facteur constant $\ln a$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+(a^{x})' = a^{x}\ln a \qquad (\log_{a} x)' = \frac{1}{x\ln a}
+$$
+
+Avec une fonction : $\bigl(a^{f(x)}\bigr)' = a^{f(x)}\ln a\,f'(x)$ et $\bigl(\log_{a} f(x)\bigr)' = \dfrac{f'(x)}{f(x)\ln a}$.
+
+**Exemples.** $(2^{x})' = 2^{x}\ln 2$, donc en $x = 3$ : $8\ln 2 \approx 5{,}545$. $(\log_{10} x)' = \dfrac{1}{x\ln 10}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère la base $a$ et la fonction $f(x)$.
+2. Applique la formule, puis **multiplie par $f'(x)$** si l'exposant ou l'argument n'est pas $x$.
+3. Simplifie.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier le facteur $\ln a$ : $(2^{x})' \neq 2^{x}$.
+- Dériver $a^{x}$ comme $x\,a^{x-1}$ (règle des puissances).
+- Oublier $f'(x)$ pour une fonction composée.
+
+</Callout>
+
+</Section>

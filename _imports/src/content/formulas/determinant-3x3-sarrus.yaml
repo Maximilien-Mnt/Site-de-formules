@@ -1,0 +1,17 @@
+subject: math
+domain: linear-algebra
+topics: [matrices, determinant]
+level: 5
+difficulty: 3
+latex: '\det A = (a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32}) - (a_{31}a_{22}a_{13} + a_{32}a_{23}a_{11} + a_{33}a_{21}a_{12})'
+variants:
+  - id: cofactor
+    latex: '\det A = a_{11}\,C_{11} + a_{12}\,C_{12} + a_{13}\,C_{13}'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'a_{ij}' }
+  - { symbol: 'C_{ij}' }
+prerequisites: [determinant-inverse-2x2]
+related: [regle-de-cramer, inverse-matrice-adjointe, produit-vectoriel]
+confusedWith: []
+status: draft

@@ -1,0 +1,37 @@
+title: 'Terminale (niveau 5)'
+summary: 'Les formules de la dernière année du lycée : exponentielle, logarithme, intégrales, complexes, probabilités avancées, espace.'
+steps:
+  perimetres-aires-volumes:
+    title: 'Périmètres, aires et volumes'
+  identites-developpements:
+    title: 'Identités remarquables et développements'
+  suites-series:
+    title: 'Suites et séries'
+  geometrie-analytique-plan:
+    title: 'Géométrie analytique du plan'
+  trigonometrie-plane:
+    title: 'Trigonométrie plane'
+  limites-continuite:
+    title: 'Limites, asymptotes et continuité'
+  derivees:
+    title: 'Dérivation'
+  matrices-determinants:
+    title: 'Matrices et déterminants'
+  geometrie-espace:
+    title: 'Géométrie dans l''espace'
+  exponentielles-logarithmes:
+    title: 'Exponentielles et logarithmes'
+  probabilites:
+    title: 'Probabilités'
+  denombrement:
+    title: 'Analyse combinatoire'
+  statistiques-lois:
+    title: 'Statistiques et lois de probabilité'
+  nombres-complexes:
+    title: 'Nombres complexes'
+  calcul-integral:
+    title: 'Calcul intégral, aires et volumes'
+  analyse-avancee:
+    title: 'Analyse avancée'
+  arithmetique-nombres:
+    title: 'Arithmétique : PGCD, Bézout, congruences'

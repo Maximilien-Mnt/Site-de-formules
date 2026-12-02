@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 3
+difficulty: 2
+formulas: [volume-sphere]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 113.1
+  tolerance: 0.2
+  unit: cm³
+status: draft

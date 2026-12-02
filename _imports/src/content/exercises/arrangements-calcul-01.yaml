@@ -1,0 +1,11 @@
+subject: math
+domain: discrete
+level: 4
+difficulty: 2
+formulas: [arrangements-permutations]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 336
+  tolerance: 0
+status: draft

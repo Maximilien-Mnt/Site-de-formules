@@ -1,0 +1,14 @@
+title: Aire d'un quart de disque
+statement: |
+  Un secteur circulaire a un rayon de $4$ cm et un angle au centre de $90^\circ$. Quelle est son aire ?
+choices:
+  a: '$4\pi$ cm²'
+  b: '$16\pi$ cm²'
+  c: '$2\pi$ cm²'
+  d: '$8\pi$ cm²'
+hints:
+  - 'Un angle de $90^\circ$ est le quart d''un tour.'
+solution: |
+  Le secteur est un quart de disque : $A = \dfrac{1}{4} \times \pi \times 4^{2} = 4\pi$ cm².
+
+  La réponse b est l'aire du disque entier.

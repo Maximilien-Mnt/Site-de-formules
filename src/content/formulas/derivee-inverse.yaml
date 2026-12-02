@@ -1,4 +1,4 @@
-subject: math
+ math
 domain: calculus
 topics: [derivative, inverse]
 level: 4
@@ -8,6 +8,6 @@ variables:
   - { symbol: 'f' }
   - { symbol: 'x' }
 prerequisites: [nombre-derive, derivees-usuelles]
-related: [derivees-usuelles, derivee-chaine]
+related: [derivees-usuelles, derivee-composee]
 confusedWith: []
 status: draft

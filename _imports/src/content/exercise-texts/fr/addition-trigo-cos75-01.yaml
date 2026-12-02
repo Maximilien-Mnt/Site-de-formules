@@ -1,0 +1,8 @@
+title: Calculer cos 75°
+statement: |
+  En écrivant $75^\circ = 45^\circ + 30^\circ$, calcule $\cos 75^\circ$. Donne une valeur approchée au dix-millième.
+hints:
+  - '$\cos(a + b) = \cos a \cos b - \sin a \sin b$.'
+  - 'Utilise $\cos 45^\circ = \sin 45^\circ = \dfrac{\sqrt{2}}{2}$, $\cos 30^\circ = \dfrac{\sqrt{3}}{2}$ et $\sin 30^\circ = \dfrac{1}{2}$.'
+solution: |
+  $\cos 75^\circ = \dfrac{\sqrt{2}}{2}\times\dfrac{\sqrt{3}}{2} - \dfrac{\sqrt{2}}{2}\times\dfrac{1}{2} = \dfrac{\sqrt{6} - \sqrt{2}}{4} \approx \dfrac{2{,}4495 - 1{,}4142}{4} \approx 0{,}2588$.

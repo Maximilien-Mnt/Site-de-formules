@@ -1,0 +1,12 @@
+title: Période de cos(2x)
+statement: |
+  Quelle est la période de la fonction $f(x) = \cos(2x)$ ?
+choices:
+  a: '$2\pi$'
+  b: '$\pi$'
+  c: '$4\pi$'
+  d: '$\dfrac{\pi}{4}$'
+hints:
+  - 'La période de $\cos(\omega x)$ est $\dfrac{2\pi}{\omega}$.'
+solution: |
+  $\omega = 2$, donc la période est $\dfrac{2\pi}{2} = \pi$ : $\cos(2(x + \pi)) = \cos(2x + 2\pi) = \cos(2x)$.

@@ -1,0 +1,20 @@
+subject: math
+domain: algebra
+topics: [functions, trigonometry]
+level: 4
+difficulty: 2
+latex: 'f(x + p) = f(x) \quad \text{pour tout } x \text{ du domaine}'
+variants:
+  - id: trigonometric
+    latex: '\sin(x + 2\pi) = \sin x \quad \cos(x + 2\pi) = \cos x \quad \tan(x + \pi) = \tan x'
+  - id: scaled
+    latex: 'f(x) = \cos(\omega x) \text{ a pour période } \dfrac{2\pi}{\omega}'
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'x' }
+  - { symbol: 'p' }
+  - { symbol: '\omega' }
+prerequisites: [fonction-affine, conversion-radians-degres]
+related: [parite-fonction, angles-remarquables]
+confusedWith: []
+status: draft

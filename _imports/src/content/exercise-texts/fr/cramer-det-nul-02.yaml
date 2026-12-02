@@ -1,0 +1,12 @@
+title: Quand Cramer ne s'applique pas
+statement: |
+  Que peut-on dire d'un système linéaire dont la matrice $A$ vérifie $\det A = 0$ ?
+choices:
+  a: 'Il n''a pas de solution unique.'
+  b: 'Il a toujours une solution unique.'
+  c: 'Il a exactement deux solutions.'
+  d: 'Toutes ses inconnues valent $0$.'
+hints:
+  - 'La formule divise par $\det A$.'
+solution: |
+  Avec $\det A = 0$, la règle de Cramer ne s'applique pas : le système n'a aucune solution ou une infinité de solutions.

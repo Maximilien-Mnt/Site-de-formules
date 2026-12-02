@@ -1,0 +1,4 @@
+order: 5
+domain: geometry
+formulas: [distance-plan, distance-point-droite, distance-point-plan, distance-point-droite-espace, distance-deux-droites-gauches, produit-scalaire-norme-espace]
+status: draft

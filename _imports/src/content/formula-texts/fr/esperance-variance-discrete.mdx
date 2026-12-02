@@ -1,0 +1,75 @@
+---
+title: Espérance et variance d'une variable aléatoire
+summary: L'espérance est la moyenne des valeurs de X pondérées par leurs probabilités. La variance mesure l'étalement autour de cette moyenne.
+aliases: [espérance, variance, écart type, variable aléatoire discrète, gain moyen, jeu équitable]
+keywords: [espérance, moyenne, loi de probabilité, jeu, gain, variance]
+variableNames:
+  X: Une variable aléatoire discrète
+  'x_{i}': Une valeur prise par X
+  'p_{i}': La probabilité de la valeur x_i
+  n: Le nombre de valeurs possibles
+variantLabels:
+  variance: Variance
+  standard-deviation: Écart type
+  linearity: Effet d'un changement affine
+---
+
+<Section kind="intuition">
+
+Si tu répètes une expérience aléatoire très souvent, la **moyenne** de tes résultats se rapproche d'un nombre : l'**espérance**. C'est la moyenne des valeurs possibles, chacune comptée en proportion de sa probabilité.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour une variable aléatoire $X$ qui prend les valeurs $x_{1}, \dots, x_{n}$ avec les probabilités $p_{1}, \dots, p_{n}$ :
+
+$$
+E(X) = \sum_{i=1}^{n} x_{i}\,p_{i} \qquad V(X) = \sum_{i=1}^{n} p_{i}\,\bigl(x_{i} - E(X)\bigr)^{2} = E(X^{2}) - E(X)^{2}
+$$
+
+et l'écart type est $\sigma(X) = \sqrt{V(X)}$.
+
+**Exemple (dé).** $E(X) = \dfrac{1 + 2 + \dots + 6}{6} = 3{,}5$ et $V(X) = \dfrac{91}{6} - 3{,}5^{2} = \dfrac{35}{12} \approx 2{,}92$.
+
+**Jeu de hasard.** On gagne $10$ € avec la probabilité $0{,}1$ et on perd $2$ € avec la probabilité $0{,}9$ : $E(X) = 10 \times 0{,}1 + (-2) \times 0{,}9 = -0{,}8$. En moyenne, on **perd** $0{,}80$ € par partie : le jeu est défavorable.
+
+**Changement affine.** $E(aX + b) = aE(X) + b$ et $V(aX + b) = a^{2}V(X)$.
+
+</Section>
+
+<Section kind="history">
+
+La notion d'espérance apparaît avec Christiaan Huygens dans son traité sur les jeux de hasard (1657), à la suite de la correspondance entre Pascal et Fermat. Il parle de la « valeur » d'une espérance de gain.
+
+</Section>
+
+<Section kind="methods">
+
+1. Dresse la **loi de probabilité** : valeurs $x_{i}$ et probabilités $p_{i}$ (leur somme vaut $1$).
+2. Calcule $E(X) = \sum x_{i}p_{i}$.
+3. Pour la variance, calcule $E(X^{2}) = \sum x_{i}^{2}p_{i}$ puis $V(X) = E(X^{2}) - E(X)^{2}$.
+4. Un jeu est **équitable** si $E(X) = 0$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Jeux et paris** : savoir si un jeu est équitable.
+- **Assurance** : fixer une prime d'après le coût moyen d'un sinistre.
+- **Finance** : rendement espéré et risque (variance).
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Faire la moyenne simple des valeurs sans tenir compte de leurs **probabilités**.
+- Oublier que la somme des probabilités doit valoir $1$.
+- Confondre $E(X^{2})$ et $E(X)^{2}$.
+- Oublier le **carré** de $a$ dans $V(aX + b) = a^{2}V(X)$.
+
+</Callout>
+
+</Section>

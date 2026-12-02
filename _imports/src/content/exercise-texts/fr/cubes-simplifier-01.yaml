@@ -1,0 +1,9 @@
+title: Simplifier un quotient
+statement: |
+  On pose $f(x) = \dfrac{x^{3} - 8}{x - 2}$ pour $x \neq 2$. Calcule $f(3)$.
+hints:
+  - 'Factorise $x^{3} - 8$ avec $a^{3} - b^{3}$.'
+solution: |
+  $x^{3} - 8 = (x - 2)(x^{2} + 2x + 4)$, donc $f(x) = x^{2} + 2x + 4$ et $f(3) = 9 + 6 + 4 = 19$.
+
+  Vérification : $\dfrac{27 - 8}{1} = 19$.

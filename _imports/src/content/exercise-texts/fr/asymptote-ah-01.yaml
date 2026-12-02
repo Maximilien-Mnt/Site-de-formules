@@ -1,0 +1,7 @@
+title: Asymptote horizontale
+statement: |
+  La courbe de $f(x) = \dfrac{2x + 1}{x - 3}$ admet une asymptote horizontale d'équation $y = b$. Quelle est la valeur de $b$ ?
+hints:
+  - 'Factorise par $x$ au numérateur et au dénominateur quand $x \to +\infty$.'
+solution: |
+  $f(x) = \dfrac{x\left(2 + \frac{1}{x}\right)}{x\left(1 - \frac{3}{x}\right)} \to 2$ quand $x \to \pm\infty$. Donc $b = 2$.

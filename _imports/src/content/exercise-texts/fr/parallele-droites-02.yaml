@@ -1,0 +1,12 @@
+title: Quelles droites sont parallèles ?
+statement: |
+  Quelle droite est parallèle à $y = 3x + 1$ ?
+choices:
+  a: '$y = 3x - 4$'
+  b: '$y = -3x + 1$'
+  c: '$y = \dfrac{1}{3}x + 1$'
+  d: '$y = -\dfrac{1}{3}x + 1$'
+hints:
+  - 'Deux droites parallèles ont la même pente.'
+solution: |
+  La pente de $y = 3x + 1$ est $3$ : seule la droite a a la même pente. La droite d est perpendiculaire.

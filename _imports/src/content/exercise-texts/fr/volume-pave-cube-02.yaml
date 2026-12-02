@@ -1,0 +1,14 @@
+title: Un cube en litres
+statement: |
+  Un cube a une arête de $3$ dm. Combien de litres peut-il contenir ?
+choices:
+  a: '$9$ L'
+  b: '$27$ L'
+  c: '$81$ L'
+  d: '$12$ L'
+hints:
+  - 'Calcule le volume en dm³, puis rappelle-toi que $1\ \text{dm}^{3} = 1\ \text{L}$.'
+solution: |
+  $V = 3 \times 3 \times 3 = 27$ dm³, soit $27$ L.
+
+  La réponse a est $3 \times 3$ (l'aire d'une face), et la réponse d est $3 \times 4$ : aucune n'est un volume.

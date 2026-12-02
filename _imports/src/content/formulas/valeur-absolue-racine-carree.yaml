@@ -1,0 +1,20 @@
+subject: math
+domain: algebra
+topics: [absolute-value, square-roots]
+level: 4
+difficulty: 2
+latex: '\sqrt{a^{2}} = \lvert a \rvert = \begin{cases} a & \text{si } a \geq 0 \\ -a & \text{si } a < 0 \end{cases}'
+variants:
+  - id: product
+    latex: '\lvert a\,b \rvert = \lvert a \rvert\,\lvert b \rvert'
+  - id: triangle-inequality
+    latex: '\lvert a + b \rvert \leq \lvert a \rvert + \lvert b \rvert'
+  - id: distance
+    latex: '\lvert a - b \rvert = \text{distance entre } a \text{ et } b'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+prerequisites: [racine-carree-regles]
+related: [module-complexe, distance-plan]
+confusedWith: []
+status: draft

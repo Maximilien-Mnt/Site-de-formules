@@ -1,0 +1,12 @@
+title: Quand appliquer la règle ?
+statement: |
+  Dans quel cas la règle de l'Hôpital est-elle applicable ?
+choices:
+  a: '$\displaystyle\lim_{x \to 0}\frac{x + 1}{x + 2}$'
+  b: '$\displaystyle\lim_{x \to 0}\frac{e^{x} - 1}{x}$'
+  c: '$\displaystyle\lim_{x \to 0}\frac{\cos x}{x + 1}$'
+  d: '$\displaystyle\lim_{x \to 1}\frac{x^{2}}{x + 1}$'
+hints:
+  - 'Il faut une forme indéterminée $\dfrac{0}{0}$ ou $\dfrac{\infty}{\infty}$.'
+solution: |
+  En $0$, $e^{x} - 1 \to 0$ et $x \to 0$ : forme $\dfrac{0}{0}$, la règle s'applique (limite $= 1$). Les autres quotients ont une limite directe ($\dfrac{1}{2}$, $1$, $\dfrac{1}{2}$).

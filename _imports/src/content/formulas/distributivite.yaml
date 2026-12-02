@@ -1,0 +1,20 @@
+subject: math
+domain: arithmetic
+topics: [distributivity, properties, multiplication]
+level: 2
+difficulty: 2
+originYear: -300 # approximatif : version géométrique dans les Éléments d'Euclide, livre II
+latex: 'k \times (a + b) = k \times a + k \times b'
+variants:
+  - id: subtraction
+    latex: 'k \times (a - b) = k \times a - k \times b'
+  - id: factoring
+    latex: 'k \times a + k \times b = k \times (a + b)'
+variables:
+  - { symbol: 'k' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+prerequisites: [associativite]
+related: [double-distributivite, identites-remarquables]
+confusedWith: []
+status: draft

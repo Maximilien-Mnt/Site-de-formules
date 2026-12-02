@@ -1,0 +1,12 @@
+title: Quelle fonction est paire ?
+statement: |
+  Laquelle de ces fonctions est paire ?
+choices:
+  a: '$f(x) = x^{2} + 1$'
+  b: '$f(x) = x^{3} + x$'
+  c: '$f(x) = x + 1$'
+  d: '$f(x) = x^{3}$'
+hints:
+  - 'Calcule $f(-x)$ pour chacune.'
+solution: |
+  $f(-x) = (-x)^{2} + 1 = x^{2} + 1 = f(x)$ : la fonction a est paire. Les fonctions b et d sont impaires, et c n'est ni l'un ni l'autre ($f(-x) = -x + 1$).

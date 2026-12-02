@@ -1,0 +1,10 @@
+title: L'angle manquant
+statement: |
+  Un triangle a deux angles de $50^\circ$ et de $65^\circ$.
+  Combien mesure le troisième angle, en degrés ?
+hints:
+  - 'La somme des trois angles vaut $180^\circ$.'
+solution: |
+  $180 - (50 + 65) = 180 - 115 = 65$.
+
+  Le troisième angle mesure $65^\circ$.

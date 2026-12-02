@@ -1,0 +1,11 @@
+subject: math
+domain: algebra
+level: 3
+difficulty: 2
+formulas: [racine-carree-regles]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 5
+  tolerance: 0
+status: draft

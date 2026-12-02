@@ -1,0 +1,8 @@
+title: Football et basket
+statement: |
+  Dans une classe de $30$ élèves, $18$ jouent au football, $12$ jouent au basket et $5$ jouent aux deux.
+  Combien d'élèves pratiquent au moins un de ces deux sports ?
+hints:
+  - 'Les $5$ élèves qui pratiquent les deux sports sont comptés deux fois.'
+solution: |
+  $18 + 12 - 5 = 25$ élèves pratiquent au moins un des deux sports.

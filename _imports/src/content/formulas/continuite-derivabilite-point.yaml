@@ -1,0 +1,16 @@
+subject: math
+domain: calculus
+topics: [limits, continuity, derivative]
+level: 5
+difficulty: 3
+latex: 'f \text{ continue en } a \iff \lim_{x \to a^{-}} f(x) = \lim_{x \to a^{+}} f(x) = f(a)'
+variants:
+  - id: differentiable
+    latex: 'f \text{ dérivable en } a \iff f^{\prime}_{g}(a) = f^{\prime}_{d}(a) \quad (\text{nombres finis})'
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'a' }
+prerequisites: [nombre-derive, limites-usuelles]
+related: [asymptotes-verticale-horizontale, valeur-absolue-racine-carree]
+confusedWith: []
+status: draft

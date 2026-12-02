@@ -1,0 +1,51 @@
+---
+title: Produit et quotient de nombres complexes en forme trigonométrique
+summary: Multiplier deux complexes, c'est multiplier leurs modules et additionner leurs arguments. Les diviser, c'est diviser les modules et soustraire les arguments.
+aliases: [produit de complexes, quotient de complexes, cis, rotation et homothétie, multiplication dans le plan complexe]
+keywords: [produit, quotient, module, argument, cis, rotation]
+variableNames:
+  'z_{1}': Le premier nombre complexe
+  'z_{2}': Le second nombre complexe (non nul pour le quotient)
+  '\rho_{1}': Le module de z1
+  '\rho_{2}': Le module de z2
+  '\theta_{1}': L'argument de z1
+  '\theta_{2}': L'argument de z2
+variantLabels:
+  exponential: Forme exponentielle
+---
+
+<Section kind="intuition">
+
+Multiplier par $z_{2}$, c'est **tourner** de $\theta_{2}$ et **agrandir** de $\rho_{2}$. Les angles s'additionnent, les longueurs se multiplient : c'est comme $e^{a}e^{b} = e^{a+b}$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+z_{1}z_{2} = \rho_{1}\rho_{2}\operatorname{cis}(\theta_{1} + \theta_{2}) \qquad \frac{z_{1}}{z_{2}} = \frac{\rho_{1}}{\rho_{2}}\operatorname{cis}(\theta_{1} - \theta_{2})
+$$
+
+**Exemple.** $z_{1} = 2\operatorname{cis}\dfrac{\pi}{6}$ et $z_{2} = 3\operatorname{cis}\dfrac{\pi}{3}$ : $z_{1}z_{2} = 6\operatorname{cis}\dfrac{\pi}{2} = 6i$ et $\dfrac{z_{1}}{z_{2}} = \dfrac{2}{3}\operatorname{cis}\left(-\dfrac{\pi}{6}\right)$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Écris chaque nombre sous forme trigonométrique ou exponentielle.
+2. Multiplie ou divise les modules.
+3. Additionne ou soustrais les arguments (à $2\pi$ près).
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Additionner les modules au lieu de les multiplier.
+- Multiplier les arguments (c'est vrai pour les **puissances**, pas pour le produit de deux nombres).
+- Oublier de simplifier l'angle modulo $2\pi$.
+
+</Callout>
+
+</Section>

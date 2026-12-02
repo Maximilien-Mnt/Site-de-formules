@@ -1,0 +1,18 @@
+order: 4
+levels: [6, 7]
+status: draft
+steps:
+  - id: suites-series
+    formulas: [serie-geometrique]
+  - id: limites-continuite
+    formulas: [regle-hopital]
+  - id: derivees
+    formulas: [derivees-trigo-inverses]
+  - id: matrices-determinants
+    formulas: [inverse-matrice-adjointe, produit-matriciel]
+  - id: geometrie-espace
+    formulas: [distance-point-droite-espace, distance-deux-droites-gauches]
+  - id: calcul-integral
+    formulas: [primitives-complementaires]
+  - id: analyse-avancee
+    formulas: [taylor, integrale-gaussienne]

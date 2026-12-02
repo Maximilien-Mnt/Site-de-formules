@@ -1,0 +1,14 @@
+title: Des x des deux côtés
+statement: |
+  Quelle est la solution de $5x + 3 = 2x + 15$ ?
+choices:
+  a: '$x = 4$'
+  b: '$x = 6$'
+  c: '$x = 2$'
+  d: '$x = -4$'
+hints:
+  - 'Retire $2x$ et $3$ des deux côtés.'
+solution: |
+  $5x + 3 = 2x + 15 \iff 3x = 12 \iff x = 4$.
+
+  Vérification : $5 \times 4 + 3 = 23$ et $2 \times 4 + 15 = 23$.

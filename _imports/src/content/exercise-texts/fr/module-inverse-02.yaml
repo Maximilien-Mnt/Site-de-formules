@@ -1,0 +1,14 @@
+title: Inverse de 1 + i
+statement: |
+  Quelle est la forme algébrique de $\dfrac{1}{1 + i}$ ?
+choices:
+  a: '$\dfrac{1 - i}{2}$'
+  b: '$1 - i$'
+  c: '$\dfrac{1 + i}{2}$'
+  d: '$-\dfrac{1 - i}{2}$'
+hints:
+  - 'Multiplie en haut et en bas par le conjugué $1 - i$.'
+solution: |
+  $\dfrac{1}{1 + i} = \dfrac{1 - i}{(1 + i)(1 - i)} = \dfrac{1 - i}{1 + 1} = \dfrac{1 - i}{2}$.
+
+  Vérification : $(1 + i) \times \dfrac{1 - i}{2} = \dfrac{1 + 1}{2} = 1$.

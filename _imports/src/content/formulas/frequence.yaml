@@ -1,0 +1,17 @@
+subject: math
+domain: statistics
+topics: [frequency, data, percentages]
+level: 3
+difficulty: 1
+latex: 'f = \dfrac{n}{N}'
+variants:
+  - id: percentage
+    latex: 'f = \dfrac{n}{N} \times 100\,\%'
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'n' }
+  - { symbol: 'N' }
+prerequisites: [pourcentage]
+related: [moyenne-arithmetique, probabilite-equiprobable]
+confusedWith: []
+status: draft

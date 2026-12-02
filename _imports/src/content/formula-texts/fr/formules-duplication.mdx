@@ -1,0 +1,59 @@
+---
+title: Formules de duplication
+summary: Elles donnent le cosinus et le sinus de l'angle double 2a à partir de a. Elles servent aussi à linéariser des carrés de cosinus et de sinus.
+aliases: [angle double, duplication, linéarisation, cos 2a, sin 2a]
+keywords: [angle double, cosinus, sinus, carré, linéariser]
+variableNames:
+  a: Un angle
+variantLabels:
+  sine: Sinus de l'angle double
+  linearization: Linéarisation
+---
+
+<Section kind="intuition">
+
+Les formules de duplication sont les formules d'addition dans le cas particulier $b = a$ : on additionne un angle avec lui-même.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\cos 2a = \cos^{2} a - \sin^{2} a = 2\cos^{2} a - 1 = 1 - 2\sin^{2} a \qquad \sin 2a = 2\sin a \cos a
+$$
+
+**Exemple.** Si $\cos a = 0{,}6$, alors $\cos 2a = 2 \times 0{,}6^{2} - 1 = -0{,}28$.
+
+**Linéarisation.** En isolant les carrés : $\cos^{2} a = \dfrac{1 + \cos 2a}{2}$ et $\sin^{2} a = \dfrac{1 - \cos 2a}{2}$. On s'en sert pour calculer des primitives de $\cos^{2}$ ou $\sin^{2}$.
+
+**Autre exemple.** Si $\sin a = 0{,}6$ et $\cos a = 0{,}8$ : $\sin 2a = 2 \times 0{,}6 \times 0{,}8 = 0{,}96$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère si tu cherches $\cos 2a$ ou $\sin 2a$.
+2. Choisis la forme de $\cos 2a$ qui utilise la donnée que tu connais ($\cos a$ seul, $\sin a$ seul, ou les deux).
+3. Pour une **primitive**, utilise la linéarisation.
+
+</Section>
+
+<Section kind="applications">
+
+- **Calcul intégral** : $\displaystyle\int \cos^{2} x\,dx$ après linéarisation.
+- **Valeurs exactes** : $\cos\dfrac{\pi}{8}$ en partant de $\cos\dfrac{\pi}{4}$.
+- **Physique** : puissance moyenne d'un signal sinusoïdal.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Écrire $\sin 2a = 2\sin a$ (il manque $\cos a$).
+- Écrire $\cos 2a = 2\cos a$ : le cosinus de l'angle double n'est pas le double du cosinus.
+- Se tromper entre les trois formes de $\cos 2a$ : elles sont égales, mais choisis celle qui correspond à tes données.
+
+</Callout>
+
+</Section>

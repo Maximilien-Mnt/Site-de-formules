@@ -1,0 +1,49 @@
+---
+title: Événements indépendants
+summary: Deux événements sont indépendants si P(A ∩ B) = P(A) × P(B), c'est-à-dire si savoir que B est réalisé ne change pas la probabilité de A. Ne pas confondre avec incompatibles.
+aliases: [indépendance, événements indépendants, incompatibles, produit de probabilités]
+keywords: [indépendants, incompatibles, probabilité, intersection, conditionnelle]
+variableNames:
+  A: Un premier événement
+  B: Un second événement
+variantLabels:
+  incompatible: Événements incompatibles
+---
+
+<Section kind="intuition">
+
+Deux lancers successifs d'une pièce sont **indépendants** : le premier résultat ne change pas les chances du second. Deux événements **incompatibles**, eux, ne peuvent pas arriver ensemble ; ils sont même très dépendants (si l'un arrive, l'autre n'arrive pas).
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+A \text{ et } B \text{ indépendants} \iff P(A \cap B) = P(A) \times P(B) \iff P_{B}(A) = P(A)
+$$
+
+**Exemple.** Dé : $A$ = « pair » ($\tfrac{1}{2}$), $B$ = « au moins 5 » ($\tfrac{1}{3}$), $A \cap B = \{6\}$ : $P(A \cap B) = \tfrac{1}{6} = \tfrac{1}{2} \times \tfrac{1}{3}$. Les événements sont **indépendants**, bien qu'ils aient une issue commune.
+
+Si $P(A) = 0{,}3$ et $P(B) = 0{,}5$ sont indépendants : $P(A \cap B) = 0{,}15$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule $P(A)$, $P(B)$ et $P(A \cap B)$.
+2. Compare $P(A \cap B)$ avec $P(A)P(B)$.
+3. Indépendants si égalité.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Confondre **indépendants** et **incompatibles** (deux événements incompatibles de probabilités non nulles ne sont jamais indépendants).
+- Supposer l'indépendance sans la vérifier (tirages sans remise).
+- Multiplier les probabilités sans que l'indépendance soit établie.
+
+</Callout>
+
+</Section>

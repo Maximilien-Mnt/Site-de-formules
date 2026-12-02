@@ -1,0 +1,7 @@
+title: Distance entre deux droites gauches
+statement: |
+  $d_{1}$ passe par $(0\,;\,0\,;\,0)$ avec $\vec{u}_{1}(1\,;\,0\,;\,0)$ et $d_{2}$ passe par $(0\,;\,0\,;\,5)$ avec $\vec{u}_{2}(0\,;\,1\,;\,0)$. Calcule la distance entre $d_{1}$ et $d_{2}$.
+hints:
+  - 'Calcule $\vec{u}_{1} \wedge \vec{u}_{2}$ puis son produit scalaire avec $\overrightarrow{A_{1}A_{2}}$.'
+solution: |
+  $\vec{u}_{1} \wedge \vec{u}_{2} = (0, 0, 1)$ et $\overrightarrow{A_{1}A_{2}} = (0, 0, 5)$. Le produit scalaire vaut $5$ et la norme du produit vectoriel $1$ : la distance est $5$.

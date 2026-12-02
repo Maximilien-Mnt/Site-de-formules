@@ -1,0 +1,48 @@
+---
+title: Distance d'un point à une droite de l'espace
+summary: La distance du point P à la droite passant par A et dirigée par u est la norme du produit vectoriel de AP et u, divisée par la norme de u.
+aliases: [distance point droite espace, distance à une droite 3D, produit vectoriel et distance]
+keywords: [distance, droite, espace, produit vectoriel, parallélogramme]
+variableNames:
+  A: Un point de la droite
+  P: Le point dont on cherche la distance
+  '\vec{u}': Un vecteur directeur de la droite
+---
+
+<Section kind="intuition">
+
+L'aire du parallélogramme construit sur $\overrightarrow{AP}$ et $\vec{u}$ vaut $\lVert \overrightarrow{AP} \wedge \vec{u} \rVert$ ; c'est aussi « base $\lVert \vec{u} \rVert$ $\times$ hauteur ». La hauteur est donc la distance de $P$ à la droite.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\operatorname{dist}(P, d) = \frac{\lVert \overrightarrow{AP} \wedge \vec{u} \rVert}{\lVert \vec{u} \rVert}
+$$
+
+**Exemple.** Droite par $O$ dirigée par $\vec{u}(0, 0, 1)$ et $P(3, 4, 5)$ : $\overrightarrow{OP} \wedge \vec{u} = (4, -3, 0)$, de norme $5$, et $\lVert \vec{u} \rVert = 1$ : la distance vaut $5$.
+
+Si $P$ est sur la droite, le produit vectoriel est nul : distance $0$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Choisis un point $A$ de la droite et un vecteur directeur $\vec{u}$.
+2. Calcule $\overrightarrow{AP}$, puis $\overrightarrow{AP} \wedge \vec{u}$.
+3. Divise la norme du produit vectoriel par $\lVert \vec{u} \rVert$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Utiliser le produit scalaire à la place du produit vectoriel.
+- Oublier de diviser par $\lVert \vec{u} \rVert$ quand $\vec{u}$ n'est pas unitaire.
+- Se tromper dans le produit vectoriel (signes).
+
+</Callout>
+
+</Section>

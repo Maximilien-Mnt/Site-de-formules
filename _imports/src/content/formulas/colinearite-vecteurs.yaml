@@ -1,0 +1,18 @@
+subject: math
+domain: geometry
+topics: [vectors, lines]
+level: 4
+difficulty: 2
+latex: 'x\,y^{\prime} - x^{\prime}\,y = 0'
+variants:
+  - id: proportional
+    latex: '\vec{u} = k\,\vec{v} \quad (k \in \mathbb{R})'
+variables:
+  - { symbol: 'x' }
+  - { symbol: 'y' }
+  - { symbol: 'x^{\prime}' }
+  - { symbol: 'y^{\prime}' }
+prerequisites: []
+related: [equation-droite-cartesienne, determinant-inverse-2x2, produit-scalaire]
+confusedWith: [produit-scalaire]
+status: draft

@@ -1,0 +1,38 @@
+order: 3
+levels: [5, 5]
+status: draft
+steps:
+  - id: perimetres-aires-volumes
+    formulas: [volume-tetraedre]
+  - id: identites-developpements
+    formulas: [binome-newton]
+  - id: suites-series
+    formulas: [limite-suite-geometrique]
+  - id: geometrie-analytique-plan
+    formulas: [aire-triangle-coordonnees, distance-point-droite]
+  - id: trigonometrie-plane
+    formulas: [formules-angle-moitie, formules-simpson, formules-triplication]
+  - id: limites-continuite
+    formulas: [asymptotes-verticale-horizontale, asymptote-oblique, continuite-derivabilite-point, limites-usuelles]
+  - id: derivees
+    formulas: [derivees-exp-ln-trigo, derivee-composee, derivees-base-a]
+  - id: matrices-determinants
+    formulas: [determinant-inverse-2x2, determinant-3x3-sarrus, regle-de-cramer]
+  - id: geometrie-espace
+    formulas: [distance-point-plan, equations-droite-espace, equations-plan-espace, produit-scalaire-norme-espace, produit-vectoriel]
+  - id: exponentielles-logarithmes
+    formulas: [exponentielle-proprietes, logarithme-proprietes, logarithmes-base-a, limites-definissant-e]
+  - id: probabilites
+    formulas: [theoreme-de-bayes]
+  - id: denombrement
+    formulas: [combinaisons-avec-repetition]
+  - id: statistiques-lois
+    formulas: [fonction-repartition, regle-trois-sigmas, esperance-variance-discrete, intervalle-fluctuation, loi-binomiale, loi-uniforme-exponentielle, lois-continues-densite]
+  - id: nombres-complexes
+    formulas: [forme-polaire-conversion, module-complexe, euler-formule, forme-trigonometrique-moivre, produit-quotient-complexes, racines-nieme-unite]
+  - id: calcul-integral
+    formulas: [primitives-usuelles, aire-volume-integrales, integration-quasi-immediate, theoreme-fondamental-analyse, valeur-moyenne, integration-par-parties]
+  - id: analyse-avancee
+    formulas: [equation-differentielle-ordre-1]
+  - id: arithmetique-nombres
+    formulas: [congruences, identite-bezout]

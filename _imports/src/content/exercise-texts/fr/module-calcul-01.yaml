@@ -1,0 +1,7 @@
+title: Le module de 3 + 4i
+statement: |
+  Calcule le module du nombre complexe $z = 3 + 4i$.
+hints:
+  - 'C''est la distance de $O$ au point $(3\,;\,4)$.'
+solution: |
+  $\lvert z \rvert = \sqrt{3^{2} + 4^{2}} = \sqrt{25} = 5$.

@@ -1,0 +1,12 @@
+title: La formule de sin(a + b)
+statement: |
+  Quelle égalité est correcte pour tous les angles $a$ et $b$ ?
+choices:
+  a: '$\sin(a + b) = \sin a \cos b + \cos a \sin b$'
+  b: '$\sin(a + b) = \sin a + \sin b$'
+  c: '$\sin(a + b) = \sin a \sin b + \cos a \cos b$'
+  d: '$\sin(a + b) = \cos a \cos b - \sin a \sin b$'
+hints:
+  - 'Teste avec $a = b = \dfrac{\pi}{2}$ : $\sin(\pi) = 0$.'
+solution: |
+  Avec $a = b = \dfrac{\pi}{2}$ : $\sin(\pi) = 0$. La formule **a** donne $1 \times 0 + 0 \times 1 = 0$. La formule b donne $2$, la formule c donne $1$, la formule d donne $\cos(\pi) = -1$ : elles sont fausses.

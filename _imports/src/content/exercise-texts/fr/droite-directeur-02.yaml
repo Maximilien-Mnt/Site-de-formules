@@ -1,0 +1,14 @@
+title: Un vecteur directeur
+statement: |
+  Quel est un vecteur directeur de la droite d'équation $2x - 5y + 1 = 0$ ?
+choices:
+  a: '$(2\,;\,-5)$'
+  b: '$(5\,;\,2)$'
+  c: '$(-2\,;\,5)$'
+  d: '$(2\,;\,5)$'
+hints:
+  - 'Un vecteur directeur est $(-b\,;\,a)$.'
+solution: |
+  Ici $a = 2$ et $b = -5$, donc $\vec{u}(-b\,;\,a) = (5\,;\,2)$.
+
+  Le vecteur $(2\,;\,-5)$ (réponse a) est un vecteur **normal** : il est perpendiculaire à la droite.

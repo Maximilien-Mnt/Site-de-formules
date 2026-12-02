@@ -1,0 +1,4 @@
+order: 22
+domain: arithmetic
+formulas: [fractions-equivalentes, operations-fractions, produit-en-croix, vitesse-moyenne]
+status: draft

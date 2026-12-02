@@ -1,0 +1,73 @@
+---
+title: Produit scalaire
+summary: Le produit scalaire de deux vecteurs est un nombre. Il vaut ‖u‖·‖v‖·cos θ, ou xx' + yy' avec les coordonnées, et il est nul si les vecteurs sont orthogonaux.
+aliases: [produit scalaire, orthogonalité, angle entre deux vecteurs, vecteurs perpendiculaires, dot product]
+keywords: [vecteurs, angle, orthogonaux, norme, coordonnées]
+variableNames:
+  '\vec{u}': Un premier vecteur
+  '\vec{v}': Un second vecteur
+  '\theta': L'angle entre les deux vecteurs
+  x: L'abscisse de u
+  y: L'ordonnée de u
+  'x^{\prime}': L'abscisse de v
+  'y^{\prime}': L'ordonnée de v
+variantLabels:
+  orthogonality: Orthogonalité
+  angle: Angle entre deux vecteurs
+---
+
+<Section kind="intuition">
+
+Le produit scalaire mesure **à quel point deux vecteurs vont dans la même direction**. Il est positif s'ils pointent plutôt dans le même sens, nul s'ils sont perpendiculaires, négatif s'ils vont plutôt en sens opposés.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour deux vecteurs $\vec{u}(x\,;\,y)$ et $\vec{v}(x'\,;\,y')$, d'angle $\theta$ :
+
+$$
+\vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert \times \lVert\vec{v}\rVert \times \cos\theta = x\,x' + y\,y'
+$$
+
+**Exemple.** $\vec{u}(4\,;\,3)$ et $\vec{v}(2\,;\,5)$ : $\vec{u} \cdot \vec{v} = 4 \times 2 + 3 \times 5 = 23$.
+
+**Orthogonalité.** $\vec{u} \cdot \vec{v} = 0$ si et seulement si $\vec{u}$ et $\vec{v}$ sont perpendiculaires. Par exemple, $\vec{u}(2\,;\,3)$ et $\vec{v}(-3\,;\,2)$ : $-6 + 6 = 0$.
+
+**Angle.** $\cos\theta = \dfrac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\,\lVert\vec{v}\rVert}$. Pour $\vec{u}(1\,;\,0)$ et $\vec{v}(1\,;\,1)$ : $\cos\theta = \dfrac{1}{\sqrt{2}}$, donc $\theta = 45^\circ$.
+
+</Section>
+
+<Section kind="history">
+
+Des idées proches se trouvent chez Hermann Grassmann (1844) et William Rowan Hamilton, avec les quaternions. La forme moderne du produit scalaire est mise au point par Josiah Willard Gibbs et Oliver Heaviside dans les années 1880.
+
+</Section>
+
+<Section kind="methods">
+
+1. Avec les **coordonnées** : multiplie les abscisses, multiplie les ordonnées, additionne.
+2. Pour **prouver une perpendiculaire** : calcule le produit scalaire et vérifie qu'il vaut $0$.
+3. Pour un **angle** : calcule le produit scalaire et les normes, puis utilise $\cos^{-1}$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Géométrie** : prouver qu'un triangle est rectangle.
+- **Physique** : le **travail** d'une force est $W = \vec{F} \cdot \vec{d}$.
+- **Informatique** : éclairage en 3D, similarité entre vecteurs (apprentissage automatique).
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Confondre produit scalaire (un **nombre**) et vecteur : le résultat n'est pas un vecteur.
+- Confondre **orthogonalité** ($xx' + yy' = 0$) et **colinéarité** ($xy' - x'y = 0$).
+- Oublier les normes dans la formule de l'angle.
+
+</Callout>
+
+</Section>

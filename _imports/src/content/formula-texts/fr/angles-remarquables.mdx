@@ -1,0 +1,71 @@
+---
+title: Valeurs remarquables du sinus et du cosinus
+summary: Les angles de 0, 30, 45, 60 et 90 degrés ont des sinus, cosinus et tangentes exactes à connaître sans calculatrice.
+aliases: [angles remarquables, valeurs exactes, table de trigonométrie, sinus de 30 degrés, cosinus de 60 degrés, racine de 3 sur 2]
+keywords: [sinus, cosinus, tangente, valeurs exactes, cercle trigonométrique]
+variableNames:
+  '\theta': Un angle remarquable (0, π/6, π/4, π/3 ou π/2)
+variantLabels:
+  cosine: Valeurs du cosinus
+  tangent: Valeurs de la tangente
+---
+
+<Section kind="intuition">
+
+Dans un **triangle équilatéral** de côté $2$, la hauteur le coupe en deux triangles rectangles d'angles $30^\circ$ et $60^\circ$. Dans un **carré** de côté $1$, la diagonale le coupe en deux triangles rectangles isocèles d'angles $45^\circ$. Ces deux figures donnent toutes les valeurs exactes.
+
+</Section>
+
+<Section kind="explanation">
+
+| $\theta$ | $0$ | $\dfrac{\pi}{6}$ | $\dfrac{\pi}{4}$ | $\dfrac{\pi}{3}$ | $\dfrac{\pi}{2}$ |
+|---|---|---|---|---|---|
+| en degrés | $0^\circ$ | $30^\circ$ | $45^\circ$ | $60^\circ$ | $90^\circ$ |
+| $\sin\theta$ | $0$ | $\dfrac{1}{2}$ | $\dfrac{\sqrt{2}}{2}$ | $\dfrac{\sqrt{3}}{2}$ | $1$ |
+| $\cos\theta$ | $1$ | $\dfrac{\sqrt{3}}{2}$ | $\dfrac{\sqrt{2}}{2}$ | $\dfrac{1}{2}$ | $0$ |
+
+**Astuce pour retenir.** Les sinus sont $\dfrac{\sqrt{0}}{2}, \dfrac{\sqrt{1}}{2}, \dfrac{\sqrt{2}}{2}, \dfrac{\sqrt{3}}{2}, \dfrac{\sqrt{4}}{2}$ ; les cosinus se lisent dans l'ordre inverse.
+
+La tangente se déduit de $\tan\theta = \dfrac{\sin\theta}{\cos\theta}$ : $\tan\dfrac{\pi}{4} = 1$ et $\tan\dfrac{\pi}{3} = \sqrt{3}$.
+
+</Section>
+
+<Section kind="proof">
+
+Dans le triangle équilatéral $ABC$ de côté $2$, la hauteur issue de $A$ mesure $\sqrt{2^{2} - 1^{2}} = \sqrt{3}$ (Pythagore). Dans le triangle rectangle obtenu, l'angle en $B$ vaut $60^\circ$ : $\cos 60^\circ = \dfrac{1}{2}$ et $\sin 60^\circ = \dfrac{\sqrt{3}}{2}$. L'angle en $A$ vaut $30^\circ$ : $\sin 30^\circ = \dfrac{1}{2}$. Dans le carré de côté $1$, la diagonale vaut $\sqrt{2}$ et $\sin 45^\circ = \dfrac{1}{\sqrt{2}} = \dfrac{\sqrt{2}}{2}$. ∎
+
+</Section>
+
+<Section kind="history">
+
+Les Grecs savaient calculer ces valeurs avec le triangle équilatéral et le carré. Ptolémée (IIe siècle) en inclut les équivalents dans la table de « cordes » de l'*Almageste*.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère l'angle (convertis les degrés en radians si besoin).
+2. Lis la valeur dans le tableau, ou reconstruis-la avec le triangle équilatéral ou le carré.
+3. Garde la valeur **exacte** avec les racines tant que possible.
+
+</Section>
+
+<Section kind="applications">
+
+- **Calculs exacts** sans calculatrice (géométrie, trigonométrie).
+- **Équations trigonométriques** : $\cos x = \dfrac{1}{2}$ donne $x = \pm\dfrac{\pi}{3}$ à $2\pi$ près.
+- **Physique** : composantes d'une force sur un plan incliné de $30^\circ$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Inverser sinus et cosinus de $\dfrac{\pi}{6}$ et $\dfrac{\pi}{3}$.
+- Écrire $\sin 30^\circ = \dfrac{\sqrt{3}}{2}$ : c'est $\dfrac{1}{2}$.
+- Oublier que $\sin$ et $\cos$ sont toujours compris entre $-1$ et $1$.
+
+</Callout>
+
+</Section>

@@ -1,0 +1,4 @@
+order: 12
+domain: calculus
+formulas: [limites-usuelles, regle-hopital, limites-definissant-e, limite-suite-geometrique]
+status: draft

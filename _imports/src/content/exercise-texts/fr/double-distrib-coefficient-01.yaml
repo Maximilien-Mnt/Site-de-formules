@@ -1,0 +1,9 @@
+title: Le coefficient de x
+statement: |
+  On développe et on réduit $(x + 2)(x + 3)$. Quel est le coefficient de $x$ ?
+hints:
+  - 'Écris les quatre produits : $x \times x$, $x \times 3$, $2 \times x$, $2 \times 3$.'
+solution: |
+  $(x + 2)(x + 3) = x^{2} + 3x + 2x + 6 = x^{2} + 5x + 6$.
+
+  Le coefficient de $x$ est $5$.

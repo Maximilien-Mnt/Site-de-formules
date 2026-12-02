@@ -1,0 +1,8 @@
+title: Aire d'un parallélogramme
+statement: |
+  Un parallélogramme a une base de $8$ cm et une hauteur de $5$ cm.
+  Calcule son aire, en cm².
+hints:
+  - 'Multiplie la base par la hauteur.'
+solution: |
+  $A = b \times h = 8 \times 5 = 40$ cm².

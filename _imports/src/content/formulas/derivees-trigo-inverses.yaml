@@ -1,0 +1,13 @@
+subject: math
+domain: calculus
+topics: [derivative, trigonometry]
+level: 6
+difficulty: 3
+latex: '(\arcsin x)^{\prime} = \dfrac{1}{\sqrt{1 - x^{2}}} \qquad (\arccos x)^{\prime} = -\dfrac{1}{\sqrt{1 - x^{2}}} \qquad (\arctan x)^{\prime} = \dfrac{1}{1 + x^{2}}'
+variants: []
+variables:
+  - { symbol: 'x' }
+prerequisites: [derivees-exp-ln-trigo, derivee-composee]
+related: [primitives-complementaires]
+confusedWith: []
+status: draft

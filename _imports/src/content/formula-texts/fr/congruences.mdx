@@ -1,0 +1,72 @@
+---
+title: Congruences modulo n
+summary: Deux entiers sont congrus modulo n s'ils ont le même reste dans la division par n. On peut additionner, multiplier et élever à une puissance des congruences.
+aliases: [modulo, congruence, arithmétique modulaire, reste, dernier chiffre, jours de la semaine]
+keywords: [modulo, reste, congruence, périodicité, chiffre des unités]
+variableNames:
+  a: Un entier
+  b: Un entier congru à a
+  n: Le modulo (un entier supérieur ou égal à 2)
+  c: Un autre entier
+  d: Un autre entier congru à c
+  k: Un exposant entier positif
+variantLabels:
+  compatibility: Compatibilité avec l'addition et le produit
+  power: Puissances
+---
+
+<Section kind="intuition">
+
+Sur une horloge de 12 heures, 15 h et 3 h indiquent la même heure : $15$ et $3$ sont **congrus modulo 12**. On ne garde que le reste de la division par $n$, et on peut calculer avec ces restes comme avec les nombres.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+a \equiv b \pmod{n} \iff n \text{ divise } (a - b) \iff a \text{ et } b \text{ ont le même reste dans la division par } n
+$$
+
+**Exemples.** $17 \equiv 2 \pmod{5}$ car $17 - 2 = 15$ est un multiple de $5$.
+
+**Calculs.** Si $a \equiv b$ et $c \equiv d \pmod{n}$, alors $a + c \equiv b + d$ et $ac \equiv bd \pmod{n}$, et $a^{k} \equiv b^{k} \pmod{n}$.
+
+**Dernier chiffre de $7^{100}$.** Modulo $10$, les puissances de $7$ cyclent : $7, 9, 3, 1, 7, \dots$ (période $4$). Comme $100 = 4 \times 25$, $7^{100} \equiv 1 \pmod{10}$ : le dernier chiffre est $1$.
+
+**Autre exemple.** $2^{3} = 8 \equiv 1 \pmod{7}$, donc $2^{10} = 2^{9} \times 2 \equiv 1 \times 2 = 2 \pmod{7}$.
+
+</Section>
+
+<Section kind="history">
+
+Carl Friedrich Gauss introduit la notation $\equiv$ et la théorie systématique des congruences dans ses *Disquisitiones arithmeticae* (1801), qu'il écrit à l'âge de 24 ans.
+
+</Section>
+
+<Section kind="methods">
+
+1. Remplace chaque nombre par son **reste** modulo $n$.
+2. Calcule avec les restes (additions, produits, puissances) en réduisant à chaque étape.
+3. Pour une grande puissance, cherche la **période** des puissances modulo $n$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Calendriers** : jour de la semaine (modulo $7$), heures (modulo $12$ ou $24$).
+- **Chiffres de contrôle** : numéros de sécurité sociale, ISBN, IBAN.
+- **Cryptographie** : RSA repose sur des calculs modulo un grand entier.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Écrire $a \equiv b$ sans préciser le **modulo**.
+- Diviser une congruence par un nombre non premier avec $n$ : ce n'est pas toujours permis.
+- Oublier de réduire les restes : on obtient des nombres inutilement grands.
+
+</Callout>
+
+</Section>

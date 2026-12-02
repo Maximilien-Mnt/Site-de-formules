@@ -1,0 +1,12 @@
+title: Deux lignes égales
+statement: |
+  Une matrice $3 \times 3$ a deux lignes identiques. Que vaut son déterminant ?
+choices:
+  a: '$0$'
+  b: '$1$'
+  c: 'Cela dépend des autres coefficients.'
+  d: 'Il n''est pas défini.'
+hints:
+  - 'Pense à $\det\begin{pmatrix} a & b \\ a & b \end{pmatrix}$.'
+solution: |
+  Si deux lignes sont proportionnelles, le déterminant est nul : tous les termes se compensent deux à deux dans la formule de Sarrus.

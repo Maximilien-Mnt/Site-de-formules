@@ -1,0 +1,11 @@
+subject: math
+domain: algebra
+level: 5
+difficulty: 1
+formulas: [module-complexe]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 5
+  tolerance: 0
+status: draft

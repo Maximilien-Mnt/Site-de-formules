@@ -1,0 +1,14 @@
+title: Développer (2x − 1)(x + 4)
+statement: |
+  Quel est le développement réduit de $(2x - 1)(x + 4)$ ?
+choices:
+  a: '$2x^{2} + 7x - 4$'
+  b: '$2x^{2} + 9x - 4$'
+  c: '$2x^{2} + 8x - 4$'
+  d: '$2x^{2} - 7x - 4$'
+hints:
+  - 'Écris les 4 produits avec leurs signes : $2x \times x$, $2x \times 4$, $(-1) \times x$, $(-1) \times 4$.'
+solution: |
+  $(2x - 1)(x + 4) = 2x^{2} + 8x - x - 4 = 2x^{2} + 7x - 4$.
+
+  La réponse b se trompe sur le signe de $-x$ ; la réponse c oublie le terme $-x$.

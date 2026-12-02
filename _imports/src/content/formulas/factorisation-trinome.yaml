@@ -1,0 +1,20 @@
+subject: math
+domain: algebra
+topics: [quadratic-equations, factorisation, roots]
+level: 4
+difficulty: 2
+latex: 'a x^{2} + b x + c = a\,(x - x_{1})(x - x_{2})'
+variants:
+  - id: double-root
+    latex: 'a x^{2} + b x + c = a\,(x - x_{0})^{2} \quad (\Delta = 0)'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'x_{1}' }
+  - { symbol: 'x_{2}' }
+  - { symbol: 'x_{0}' }
+prerequisites: [discriminant-trinome]
+related: [viete-somme-produit, forme-canonique-trinome, signe-binome-trinome]
+confusedWith: []
+status: draft

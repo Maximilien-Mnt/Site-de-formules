@@ -1,0 +1,12 @@
+title: Des droites parallèles
+statement: |
+  Pourquoi la formule ne s'applique-t-elle pas à deux droites parallèles ?
+choices:
+  a: 'Parce que $\vec{u}_{1} \wedge \vec{u}_{2} = \vec{0}$ : le dénominateur est nul.'
+  b: 'Parce que leur distance est infinie.'
+  c: 'Parce que le produit scalaire est toujours nul.'
+  d: 'Elle s''applique sans problème.'
+hints:
+  - 'Que vaut le produit vectoriel de deux vecteurs colinéaires ?'
+solution: |
+  Pour des droites parallèles, les vecteurs directeurs sont colinéaires et leur produit vectoriel est nul : on diviserait par $0$. On utilise alors la distance d'un point à une droite.

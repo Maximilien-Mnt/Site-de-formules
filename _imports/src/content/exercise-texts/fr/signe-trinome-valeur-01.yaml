@@ -1,0 +1,7 @@
+title: Un trinôme négatif entre ses racines
+statement: |
+  Calcule $f(2{,}5)$ pour $f(x) = x^{2} - 5x + 6$ (les racines sont $2$ et $3$).
+hints:
+  - '$2{,}5^{2} = 6{,}25$.'
+solution: |
+  $f(2{,}5) = 6{,}25 - 12{,}5 + 6 = -0{,}25 < 0$ : le trinôme est bien négatif entre ses racines.

@@ -1,0 +1,6 @@
+order: 1
+domain: arithmetic
+icon: calculator
+levels: [1, 3]
+formulas: [commutativite, associativite, relation-addition-soustraction, distributivite, division-euclidienne, notation-scientifique]
+status: draft

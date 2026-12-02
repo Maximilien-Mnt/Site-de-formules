@@ -1,0 +1,12 @@
+title: Une limite en e^2
+statement: |
+  Quelle est la limite de $\left(1 + \dfrac{2}{n}\right)^{n}$ quand $n \to +\infty$ ?
+choices:
+  a: '$e^{2}$'
+  b: '$e$'
+  c: '$2e$'
+  d: '$1$'
+hints:
+  - 'Utilise $\left(1 + \dfrac{t}{n}\right)^{n} \to e^{t}$ avec $t = 2$.'
+solution: |
+  Avec $t = 2$ : la limite vaut $e^{2} \approx 7{,}389$.

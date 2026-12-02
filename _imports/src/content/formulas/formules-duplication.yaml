@@ -1,0 +1,17 @@
+subject: math
+domain: trigonometry
+topics: [trigonometry, sine, cosine]
+level: 4
+difficulty: 3
+latex: '\cos 2a = \cos^{2} a - \sin^{2} a = 2\cos^{2} a - 1 = 1 - 2\sin^{2} a'
+variants:
+  - id: sine
+    latex: '\sin 2a = 2\sin a \cos a'
+  - id: linearization
+    latex: '\cos^{2} a = \dfrac{1 + \cos 2a}{2} \quad \sin^{2} a = \dfrac{1 - \cos 2a}{2}'
+variables:
+  - { symbol: 'a' }
+prerequisites: [formules-addition-trigo]
+related: [angles-remarquables, euler-formule]
+confusedWith: []
+status: draft

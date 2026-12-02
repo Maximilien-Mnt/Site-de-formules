@@ -1,0 +1,7 @@
+title: Le discriminant réduit
+statement: |
+  Pour l'équation $x^{2} + 4x - 5 = 0$, calcule le discriminant réduit $\Delta'$.
+hints:
+  - 'Ici $b = 4$, donc $b'' = 2$.'
+solution: |
+  $\Delta' = 2^{2} - 1 \times (-5) = 4 + 5 = 9$.

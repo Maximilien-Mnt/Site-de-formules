@@ -1,0 +1,16 @@
+subject: math
+domain: arithmetic
+topics: [scientific-notation, powers]
+level: 3
+difficulty: 2
+originYear: -250 # approximatif : L'Arénaire d'Archimède (nommer de très grands nombres)
+latex: 'x = a \times 10^{n} \quad (1 \leq a < 10,\ n \in \mathbb{Z})'
+variants: []
+variables:
+  - { symbol: 'x' }
+  - { symbol: 'a' }
+  - { symbol: 'n' }
+prerequisites: [regles-puissances]
+related: []
+confusedWith: []
+status: draft

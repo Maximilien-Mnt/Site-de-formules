@@ -1,0 +1,4 @@
+order: 16
+domain: discrete
+formulas: [arrangements-permutations, coefficient-binomial, combinaisons-avec-repetition, inclusion-exclusion]
+status: draft

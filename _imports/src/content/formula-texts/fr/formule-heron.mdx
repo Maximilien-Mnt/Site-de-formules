@@ -1,0 +1,68 @@
+---
+title: Formule de Héron
+summary: L'aire d'un triangle se calcule avec ses trois côtés seulement, grâce à son demi-périmètre p, sans connaître sa hauteur.
+aliases: [formule de Héron, aire avec trois côtés, demi-périmètre, triangle connu par ses côtés]
+keywords: [aire, triangle, trois côtés, demi-périmètre, racine carrée]
+variableNames:
+  A: L'aire du triangle
+  a: La longueur du premier côté
+  b: La longueur du deuxième côté
+  c: La longueur du troisième côté
+  p: Le demi-périmètre du triangle
+variantLabels:
+  semi-perimeter: Demi-périmètre
+---
+
+<Section kind="intuition">
+
+Quand on ne connaît que les trois côtés d'un triangle, on ne peut pas lire sa hauteur. Pourtant, **les trois côtés déterminent entièrement le triangle**, donc son aire. La formule de Héron donne cette aire directement.
+
+</Section>
+
+<Section kind="explanation">
+
+On note $p$ le demi-périmètre : $p = \dfrac{a + b + c}{2}$. Alors :
+
+$$
+A = \sqrt{p\,(p - a)\,(p - b)\,(p - c)}
+$$
+
+**Exemple.** Triangle de côtés $13$, $14$ et $15$ : $p = 21$ et $A = \sqrt{21 \times 8 \times 7 \times 6} = \sqrt{7\,056} = 84$.
+
+**Autre exemple.** Triangle $5$, $12$, $13$ (rectangle) : $p = 15$ et $A = \sqrt{15 \times 10 \times 3 \times 2} = \sqrt{900} = 30$, ce qui correspond à $\dfrac{5 \times 12}{2}$.
+
+</Section>
+
+<Section kind="history">
+
+La formule porte le nom de Héron d'Alexandrie (Ier siècle), qui la démontre dans son traité *Metrica*. Selon des auteurs médiévaux, elle était peut-être connue plus tôt d'Archimède.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule le demi-périmètre $p$.
+2. Calcule $p - a$, $p - b$ et $p - c$ (ils doivent être positifs : c'est l'inégalité triangulaire).
+3. Multiplie les quatre nombres puis prends la racine carrée.
+
+</Section>
+
+<Section kind="applications">
+
+- **Topographie** : aire d'une parcelle triangulaire mesurée seulement au ruban.
+- **Maillages 3D** : aire d'un triangle à partir des longueurs de ses arêtes.
+- **Contrôle** : vérifier un résultat obtenu avec « base × hauteur ».
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Utiliser le **périmètre** à la place du **demi-périmètre**.
+- Oublier la racine carrée.
+- Un facteur $p - a$ négatif ou nul signifie que le triangle n'existe pas (le plus grand côté dépasse la somme des deux autres).
+
+</Callout>
+
+</Section>

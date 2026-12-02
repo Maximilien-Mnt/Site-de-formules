@@ -1,0 +1,63 @@
+---
+title: Coordonnées du milieu d'un segment
+summary: Les coordonnées du milieu de [AB] sont les moyennes des abscisses et des ordonnées de A et de B.
+aliases: [milieu, milieu d'un segment, centre d'un segment, moyenne des coordonnées]
+keywords: [milieu, coordonnées, moyenne, segment, repère]
+variableNames:
+  'x_{M}': L'abscisse du milieu M
+  'y_{M}': L'ordonnée du milieu M
+  'x_{A}': L'abscisse de A
+  'y_{A}': L'ordonnée de A
+  'x_{B}': L'abscisse de B
+  'y_{B}': L'ordonnée de B
+variantLabels:
+  vector: Avec les vecteurs
+---
+
+<Section kind="intuition">
+
+Le milieu de deux points est « à mi-chemin » : pour chaque coordonnée, c'est la **moyenne** des deux valeurs. Sur une droite graduée, le milieu de $2$ et de $8$ est $5$, car $\dfrac{2 + 8}{2} = 5$.
+
+</Section>
+
+<Section kind="explanation">
+
+Dans un repère, si $A(x_{A}\,;\,y_{A})$ et $B(x_{B}\,;\,y_{B})$, le milieu $M$ de $[AB]$ a pour coordonnées :
+
+$$
+M\left(\frac{x_{A} + x_{B}}{2}\ ;\ \frac{y_{A} + y_{B}}{2}\right)
+$$
+
+**Exemple.** $A(2\,;\,-1)$ et $B(8\,;\,5)$ : $M\left(\dfrac{2 + 8}{2}\,;\,\dfrac{-1 + 5}{2}\right) = M(5\,;\,2)$.
+
+**Retrouver une extrémité.** Si $M(3\,;\,2)$ est le milieu de $[AB]$ et $A(1\,;\,-2)$, alors $x_{B} = 2 \times 3 - 1 = 5$ et $y_{B} = 2 \times 2 - (-2) = 6$ : $B(5\,;\,6)$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Additionne les abscisses et divise par $2$.
+2. Additionne les ordonnées et divise par $2$.
+3. Pour retrouver une extrémité, résous $x_{M} = \dfrac{x_{A} + x_{B}}{2}$ pour l'inconnue.
+
+</Section>
+
+<Section kind="applications">
+
+- **Géométrie** : prouver qu'un quadrilatère est un parallélogramme (diagonales de même milieu).
+- **Équation du cercle** : le centre d'un cercle de diamètre $[AB]$ est le milieu de $[AB]$.
+- **Informatique graphique** : point central entre deux positions.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier de diviser par $2$.
+- Mélanger abscisses et ordonnées.
+- Se tromper de signe quand une coordonnée est négative.
+
+</Callout>
+
+</Section>

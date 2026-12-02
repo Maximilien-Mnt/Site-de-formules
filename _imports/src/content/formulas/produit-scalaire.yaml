@@ -1,0 +1,23 @@
+subject: math
+domain: geometry
+topics: [vectors, dot-product]
+level: 4
+difficulty: 3
+latex: '\vec{u} \cdot \vec{v} = \lVert\vec{u}\rVert \times \lVert\vec{v}\rVert \times \cos\theta = x\,x^{\prime} + y\,y^{\prime}'
+variants:
+  - id: orthogonality
+    latex: '\vec{u} \cdot \vec{v} = 0 \iff \vec{u} \perp \vec{v}'
+  - id: angle
+    latex: '\cos\theta = \dfrac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\,\lVert\vec{v}\rVert}'
+variables:
+  - { symbol: '\vec{u}' }
+  - { symbol: '\vec{v}' }
+  - { symbol: '\theta' }
+  - { symbol: 'x' }
+  - { symbol: 'y' }
+  - { symbol: 'x^{\prime}' }
+  - { symbol: 'y^{\prime}' }
+prerequisites: [distance-plan, trigonometrie-triangle-rectangle]
+related: [loi-des-cosinus, colinearite-vecteurs]
+confusedWith: [colinearite-vecteurs]
+status: draft

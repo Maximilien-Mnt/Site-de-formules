@@ -1,0 +1,75 @@
+---
+title: Associativité de l'addition et de la multiplication
+summary: Quand on additionne (ou multiplie) trois nombres, on peut regrouper les deux de son choix en premier sans changer le résultat.
+aliases: [associativité, regrouper les nombres, calcul réfléchi, parenthèses]
+keywords: [parenthèses, regrouper, calcul mental, addition, multiplication]
+variableNames:
+  a: Un premier nombre
+  b: Un deuxième nombre
+  c: Un troisième nombre
+variantLabels:
+  addition: Pour l'addition
+  multiplication: Pour la multiplication
+---
+
+<Section kind="intuition">
+
+Tu as 3 sacs de billes : 4, 6 et 7 billes. Tu peux d'abord réunir les deux premiers sacs ($4 + 6 = 10$), puis ajouter le troisième, ou réunir les deux derniers d'abord. Dans les deux cas, tu as $17$ billes.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour tous les nombres $a$, $b$ et $c$ :
+
+$$
+(a + b) + c = a + (b + c) \qquad\text{et}\qquad (a \times b) \times c = a \times (b \times c)
+$$
+
+Les parenthèses indiquent ce qu'on calcule en premier. Avec l'addition et la multiplication, **leur place n'a pas d'importance**.
+
+**Exemple.** $36 + 47 + 14 = (36 + 14) + 47 = 50 + 47 = 97$.
+
+**Autre exemple.** $4 \times 13 \times 25 = (4 \times 25) \times 13 = 100 \times 13 = 1\,300$.
+
+<Callout type="note" title="Attention">
+
+La soustraction et la division ne sont **pas** associatives : $(10 - 5) - 2 = 3$ mais $10 - (5 - 2) = 7$.
+
+</Callout>
+
+</Section>
+
+<Section kind="history">
+
+Les calculateurs utilisent cette propriété depuis toujours, sans la nommer. Selon les historiens, le mot « associatif » est introduit par William Rowan Hamilton vers 1843, quand il étudie les quaternions, des nombres pour lesquels la multiplication n'est pas commutative mais reste associative.
+
+</Section>
+
+<Section kind="methods">
+
+1. Cherche dans ton calcul deux nombres qui font un compte rond (10, 100, 1 000) ou qui sont faciles à multiplier.
+2. Mets-les entre parenthèses (ou calcule-les en premier).
+3. Termine avec le troisième nombre.
+
+</Section>
+
+<Section kind="applications">
+
+- **Calcul mental** : $8 + 15 + 5 = 8 + (15 + 5) = 28$.
+- **Programmation** : l'ordre des regroupements peut changer la vitesse d'un calcul.
+- **Algèbre** : on écrit $a + b + c$ sans parenthèses, grâce à cette propriété.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Confondre **associativité** (on regroupe autrement) et **commutativité** (on change l'ordre).
+- Appliquer cette règle à la soustraction ou à la division.
+- Mélanger addition et multiplication sans respecter la priorité : $2 + 3 \times 4 = 14$, pas $20$.
+
+</Callout>
+
+</Section>

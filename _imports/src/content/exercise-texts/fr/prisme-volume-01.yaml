@@ -1,0 +1,8 @@
+title: Volume d'un prisme
+statement: |
+  Un prisme droit a pour base un triangle rectangle de côtés de l'angle droit $3$ cm et $4$ cm, et pour hauteur $10$ cm.
+  Calcule son volume, en cm³.
+hints:
+  - 'L''aire de la base est $\dfrac{3 \times 4}{2}$.'
+solution: |
+  $A_{\text{base}} = \dfrac{3 \times 4}{2} = 6$ cm², donc $V = 6 \times 10 = 60$ cm³.

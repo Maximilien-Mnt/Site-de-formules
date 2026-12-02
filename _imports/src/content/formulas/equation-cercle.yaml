@@ -1,0 +1,19 @@
+subject: math
+domain: geometry
+topics: [circle, coordinates]
+level: 4
+difficulty: 2
+latex: '(x - a)^{2} + (y - b)^{2} = r^{2}'
+variants:
+  - id: origin
+    latex: 'x^{2} + y^{2} = r^{2}'
+variables:
+  - { symbol: 'x' }
+  - { symbol: 'y' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'r' }
+prerequisites: [distance-plan]
+related: [identites-remarquables, milieu-segment]
+confusedWith: []
+status: draft

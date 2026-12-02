@@ -1,0 +1,7 @@
+title: De 60° aux radians
+statement: |
+  Convertis $60^\circ$ en radians. Donne une valeur approchée au dix-millième.
+hints:
+  - 'Multiplie par $\dfrac{\pi}{180}$.'
+solution: |
+  $60 \times \dfrac{\pi}{180} = \dfrac{\pi}{3} \approx 1{,}0472$ rad.

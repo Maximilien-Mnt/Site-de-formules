@@ -1,0 +1,46 @@
+---
+title: Asymptotes verticale et horizontale
+summary: Une asymptote verticale x = a existe quand f(x) tend vers l'infini en a. Une asymptote horizontale y = b existe quand f(x) tend vers b en l'infini.
+aliases: [asymptote verticale, asymptote horizontale, AV, AH, droite asymptote]
+keywords: [asymptote, limite, infini, courbe, valeur interdite]
+variableNames:
+  f: La fonction étudiée
+  a: L'abscisse de l'asymptote verticale (souvent une valeur interdite)
+  b: L'ordonnée de l'asymptote horizontale
+  x: La variable
+---
+
+<Section kind="intuition">
+
+Une asymptote est une droite dont la courbe **s'approche sans jamais la toucher** (ou en s'en rapprochant de plus en plus). Elle est verticale quand la courbe « monte » vers l'infini près d'une valeur de $x$, horizontale quand la courbe se stabilise loin à droite ou à gauche.
+
+</Section>
+
+<Section kind="explanation">
+
+- **AV** $x = a$ : $\displaystyle\lim_{x \to a} f(x) = \pm\infty$ (à gauche ou à droite).
+- **AH** $y = b$ : $\displaystyle\lim_{x \to +\infty} f(x) = b$ ou $\displaystyle\lim_{x \to -\infty} f(x) = b$.
+
+**Exemple.** $f(x) = \dfrac{2x + 1}{x - 3}$ : $x = 3$ annule le dénominateur et $\displaystyle\lim_{x \to 3^{\pm}} f(x) = \pm\infty$ (AV $x = 3$) ; en $\pm\infty$, $f(x) \to 2$ (AH $y = 2$).
+
+</Section>
+
+<Section kind="methods">
+
+1. Cherche les **valeurs interdites** (dénominateurs nuls) pour les AV.
+2. Calcule les limites en $\pm\infty$ pour les AH.
+3. Étudie séparément à gauche et à droite si besoin.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Croire que toute valeur interdite est une asymptote : il faut que la limite soit **infinie** (sinon, c'est un trou).
+- Oublier d'étudier $+\infty$ **et** $-\infty$.
+- Confondre AV (équation $x = a$) et AH (équation $y = b$).
+
+</Callout>
+
+</Section>

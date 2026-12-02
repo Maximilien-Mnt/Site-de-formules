@@ -1,0 +1,52 @@
+---
+title: Aire entre deux courbes et volume de révolution
+summary: L'aire entre deux courbes est l'intégrale de la valeur absolue de leur écart. Le volume de révolution autour de Ox est π fois l'intégrale du carré de f.
+aliases: [aire entre deux courbes, volume de révolution, solide de révolution, méthode des disques, aire par intégrale]
+keywords: [aire, volume, intégrale, révolution, disques, courbes]
+variableNames:
+  A: L'aire de la région entre les deux courbes
+  V: Le volume du solide obtenu en tournant autour de Ox
+  f: La fonction qui définit la courbe (ou la courbe supérieure)
+  g: La seconde courbe
+  a: La borne de gauche
+  b: La borne de droite
+variantLabels:
+  area-between-curves: Aire entre deux courbes
+  volume-of-revolution: Volume de révolution
+---
+
+<Section kind="intuition">
+
+L'aire entre deux courbes est la somme de rectangles très fins, de hauteur $\lvert f(x) - g(x) \rvert$. Pour un solide de révolution, on coupe en **disques** minces : chacun a pour rayon $f(x)$ et donc pour aire $\pi f(x)^{2}$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+A = \int_{a}^{b} \lvert f(x) - g(x) \rvert\,dx \qquad V = \pi\int_{a}^{b}\bigl(f(x)\bigr)^{2}dx
+$$
+
+**Exemples.** Entre $y = x$ et $y = x^{2}$ sur $[0\,;\,1]$ : $A = \displaystyle\int_{0}^{1}(x - x^{2})dx = \dfrac{1}{2} - \dfrac{1}{3} = \dfrac{1}{6}$. En faisant tourner $y = x$ sur $[0\,;\,1]$ : $V = \pi\displaystyle\int_{0}^{1}x^{2}dx = \dfrac{\pi}{3}$ (c'est un cône de rayon et de hauteur $1$).
+
+</Section>
+
+<Section kind="methods">
+
+1. Trace les courbes et repère les bornes (points d'intersection).
+2. Détermine quelle courbe est au-dessus : $\lvert f - g \rvert = f - g$ si $f \geq g$.
+3. Intègre. Pour le volume, élève $f$ **au carré** et multiplie par $\pi$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier la valeur absolue quand les courbes se croisent sur l'intervalle (il faut découper).
+- Oublier le carré dans le volume de révolution.
+- Oublier le facteur $\pi$.
+
+</Callout>
+
+</Section>

@@ -1,0 +1,12 @@
+subject: math
+domain: arithmetic
+level: 3
+difficulty: 1
+formulas: [evolution-pourcentage, pourcentage]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 60
+  tolerance: 0
+  unit: €
+status: draft

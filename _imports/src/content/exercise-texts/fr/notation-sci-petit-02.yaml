@@ -1,0 +1,14 @@
+title: Un petit nombre
+statement: |
+  Quelle est l'écriture scientifique de $0{,}00032$ ?
+choices:
+  a: '$3{,}2 \times 10^{-4}$'
+  b: '$3{,}2 \times 10^{-3}$'
+  c: '$32 \times 10^{-5}$'
+  d: '$0{,}32 \times 10^{-3}$'
+hints:
+  - 'Place la virgule après le premier chiffre non nul et compte les rangs.'
+solution: |
+  Il faut décaler la virgule de $4$ rangs vers la droite pour obtenir $3{,}2$ : $0{,}00032 = 3{,}2 \times 10^{-4}$.
+
+  Les réponses c et d sont égales au nombre, mais ne respectent pas la règle $1 \leq a < 10$ ; la réponse b se trompe d'un rang.

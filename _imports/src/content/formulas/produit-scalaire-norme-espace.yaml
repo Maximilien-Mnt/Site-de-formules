@@ -1,0 +1,21 @@
+subject: math
+domain: geometry
+topics: [vectors, dot-product, coordinates]
+level: 5
+difficulty: 3
+latex: '\vec{u} \cdot \vec{v} = x_{u}x_{v} + y_{u}y_{v} + z_{u}z_{v} = \lVert\vec{u}\rVert\,\lVert\vec{v}\rVert\cos\theta'
+variants:
+  - id: norm
+    latex: '\lVert\vec{u}\rVert = \sqrt{x_{u}^{2} + y_{u}^{2} + z_{u}^{2}}'
+  - id: distance
+    latex: 'AB = \sqrt{(x_{B} - x_{A})^{2} + (y_{B} - y_{A})^{2} + (z_{B} - z_{A})^{2}}'
+  - id: angle
+    latex: '\theta = \arccos\left(\dfrac{\vec{u} \cdot \vec{v}}{\lVert\vec{u}\rVert\,\lVert\vec{v}\rVert}\right)'
+variables:
+  - { symbol: '\vec{u}' }
+  - { symbol: '\vec{v}' }
+  - { symbol: '\theta' }
+prerequisites: [produit-scalaire, vecteur-coordonnees-norme]
+related: [produit-vectoriel, equations-plan-espace]
+confusedWith: []
+status: draft

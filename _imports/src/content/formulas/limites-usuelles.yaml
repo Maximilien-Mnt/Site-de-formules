@@ -1,0 +1,20 @@
+subject: math
+domain: calculus
+topics: [limits, exponential, logarithm]
+level: 5
+difficulty: 3
+latex: '\lim_{x \to +\infty} \dfrac{e^{x}}{x^{n}} = +\infty \qquad \lim_{x \to +\infty} \dfrac{\ln x}{x^{n}} = 0 \quad (n \geq 1)'
+variants:
+  - id: sine
+    latex: '\lim_{x \to 0} \dfrac{\sin x}{x} = 1'
+  - id: exponential-zero
+    latex: '\lim_{x \to 0} \dfrac{e^{x} - 1}{x} = 1'
+  - id: x-log-x
+    latex: '\lim_{x \to 0^{+}} x \ln x = 0'
+variables:
+  - { symbol: 'x' }
+  - { symbol: 'n' }
+prerequisites: [exponentielle-proprietes, logarithme-proprietes]
+related: [taylor, nombre-derive]
+confusedWith: []
+status: draft

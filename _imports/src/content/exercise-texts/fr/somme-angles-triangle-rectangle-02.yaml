@@ -1,0 +1,14 @@
+title: Dans un triangle rectangle
+statement: |
+  Un triangle rectangle a un angle aigu de $35^\circ$. Combien mesure l'autre angle aigu ?
+choices:
+  a: '$55^\circ$'
+  b: '$145^\circ$'
+  c: '$35^\circ$'
+  d: '$90^\circ$'
+hints:
+  - 'Les deux angles aigus d''un triangle rectangle ont pour somme $90^\circ$.'
+solution: |
+  Les trois angles ont pour somme $180^\circ$ et l'angle droit vaut $90^\circ$, donc les deux angles aigus ont pour somme $90^\circ$.
+
+  $90 - 35 = 55$ : l'autre angle mesure $55^\circ$.

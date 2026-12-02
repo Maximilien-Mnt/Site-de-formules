@@ -1,0 +1,12 @@
+title: Sinus avec t = 1/2
+statement: |
+  Si $t = \tan\dfrac{x}{2} = \dfrac{1}{2}$, que vaut $\sin x$ ?
+choices:
+  a: '$\dfrac{4}{5}$'
+  b: '$\dfrac{3}{5}$'
+  c: '$1$'
+  d: '$\dfrac{1}{2}$'
+hints:
+  - '$\sin x = \dfrac{2t}{1 + t^{2}}$.'
+solution: |
+  $\sin x = \dfrac{2 \times \frac{1}{2}}{1 + \frac{1}{4}} = \dfrac{1}{5/4} = \dfrac{4}{5}$. La réponse b est $\cos x$.

@@ -1,0 +1,7 @@
+title: Une vitesse moyenne
+statement: |
+  Une voiture parcourt $150$ km en $2$ h. Quelle est sa vitesse moyenne, en km/h ?
+hints:
+  - 'Divise la distance par la durée.'
+solution: |
+  $v = \dfrac{d}{t} = \dfrac{150}{2} = 75$ km/h.

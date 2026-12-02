@@ -1,0 +1,14 @@
+title: La dérivée du cosinus
+statement: |
+  Quelle est la dérivée de $f(x) = \cos x$ ?
+choices:
+  a: '$\sin x$'
+  b: '$\cos x$'
+  c: '$-\sin x$'
+  d: '$-\cos x$'
+hints:
+  - 'Visualise la courbe du cosinus : elle descend juste après $x = 0$.'
+solution: |
+  $(\cos x)' = -\sin x$.
+
+  Vérification : en $x = 0$, la courbe du cosinus est au maximum et sa pente est nulle ($-\sin 0 = 0$), puis elle descend ($-\sin x < 0$ pour $x$ petit positif).

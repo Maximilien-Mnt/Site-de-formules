@@ -1,0 +1,7 @@
+title: Où la droite coupe-t-elle l'axe Ox ?
+statement: |
+  Quelle est l'abscisse du point où la droite $y = 2x - 6$ coupe l'axe des abscisses ?
+hints:
+  - 'Pose $y = 0$.'
+solution: |
+  $2x - 6 = 0$ donne $x = 3$ : la droite coupe $Ox$ en $(3\,;\,0)$.

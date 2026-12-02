@@ -1,0 +1,14 @@
+title: L'angle d'un pentagone régulier
+statement: |
+  Combien mesure chaque angle d'un pentagone régulier ?
+choices:
+  a: '$72^\circ$'
+  b: '$108^\circ$'
+  c: '$120^\circ$'
+  d: '$540^\circ$'
+hints:
+  - 'Calcule d''abord la somme des angles, puis divise par le nombre d''angles.'
+solution: |
+  Somme : $(5 - 2) \times 180 = 540^\circ$. Chaque angle vaut $\dfrac{540}{5} = 108^\circ$.
+
+  La réponse d est la somme des angles, pas un angle ; la réponse a est l'angle au centre ($360 \div 5$).

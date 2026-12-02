@@ -1,0 +1,11 @@
+subject: math
+domain: trigonometry
+level: 5
+difficulty: 3
+formulas: [formules-simpson]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 1.2247
+  tolerance: 0.001
+status: draft

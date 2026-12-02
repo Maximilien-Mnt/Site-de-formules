@@ -1,0 +1,52 @@
+---
+title: Formules de l'angle moitié
+summary: Avec t = tan(x/2), on exprime cos x, sin x et tan x comme des fractions rationnelles en t. On a aussi tan²(x/2) = (1 − cos x)/(1 + cos x).
+aliases: [angle moitié, réduction à l'angle demi, substitution de Weierstrass, tangente de l'angle moitié]
+keywords: [angle moitié, tan x/2, substitution, trigonométrie, fraction rationnelle]
+variableNames:
+  x: Un angle
+  t: La tangente de l'angle moitié
+variantLabels:
+  tan-half-squared: tan²(x/2)
+  cot-half-squared: cot²(x/2)
+---
+
+<Section kind="intuition">
+
+En posant $t = \tan\dfrac{x}{2}$, toutes les fonctions trigonométriques de $x$ deviennent des **fractions rationnelles** de $t$ : c'est utile pour intégrer ou résoudre des équations trigonométriques.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\cos x = \frac{1 - t^{2}}{1 + t^{2}} \qquad \sin x = \frac{2t}{1 + t^{2}} \qquad \tan x = \frac{2t}{1 - t^{2}} \qquad \left(t = \tan\frac{x}{2}\right)
+$$
+
+$$
+\tan^{2}\frac{x}{2} = \frac{1 - \cos x}{1 + \cos x} \qquad \cot^{2}\frac{x}{2} = \frac{1 + \cos x}{1 - \cos x}
+$$
+
+**Exemples.** $x = 60^\circ$ : $\tan^{2} 30^\circ = \dfrac{1 - 1/2}{1 + 1/2} = \dfrac{1}{3}$. Si $t = \dfrac{1}{2}$ : $\sin x = \dfrac{1}{5/4} = \dfrac{4}{5}$ et $\cos x = \dfrac{3/4}{5/4} = \dfrac{3}{5}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Pose $t = \tan\dfrac{x}{2}$ (valable si $x \neq \pi + 2k\pi$).
+2. Remplace $\cos x$, $\sin x$, $\tan x$ par leurs expressions en $t$.
+3. Résous (ou intègre) la fraction rationnelle obtenue.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier de traiter à part les valeurs où $\tan\dfrac{x}{2}$ n'existe pas ($x = \pi$).
+- Confondre $\tan\dfrac{x}{2}$ avec $\dfrac{\tan x}{2}$.
+- Inverser le numérateur et le dénominateur dans $\tan^{2}\dfrac{x}{2}$.
+
+</Callout>
+
+</Section>

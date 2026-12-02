@@ -1,0 +1,55 @@
+---
+title: Factorisation d'un trinôme du second degré
+summary: Si le trinôme ax² + bx + c a deux racines x1 et x2, il se factorise en a(x − x1)(x − x2). Avec une racine double, en a(x − x0)².
+aliases: [factoriser un trinôme, forme factorisée, racines d'un trinôme, second degré]
+keywords: [factorisation, racines, second degré, trinôme]
+variableNames:
+  a: Le coefficient de x² (non nul)
+  b: Le coefficient de x
+  c: Le terme constant
+  'x_{1}': Une racine
+  'x_{2}': L'autre racine
+  'x_{0}': La racine double
+variantLabels:
+  double-root: Racine double
+---
+
+<Section kind="intuition">
+
+Si $x_{1}$ est une racine, alors $(x - x_{1})$ divise le trinôme. La forme factorisée fait apparaître les racines : le produit est nul exactement quand $x = x_{1}$ ou $x = x_{2}$.
+
+</Section>
+
+<Section kind="explanation">
+
+Si $\Delta > 0$, avec les racines $x_{1}$ et $x_{2}$ :
+
+$$
+a x^{2} + b x + c = a\,(x - x_{1})(x - x_{2})
+$$
+
+Si $\Delta = 0$ : $a(x - x_{0})^{2}$. Si $\Delta < 0$, pas de factorisation dans les réels.
+
+**Exemple.** $2x^{2} - 8x + 6$ : racines $1$ et $3$, donc $2(x - 1)(x - 3)$. En $x = 5$ : $2 \times 4 \times 2 = 16$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule $\Delta$ et les racines.
+2. Écris $a(x - x_{1})(x - x_{2})$ **sans oublier $a$**.
+3. Vérifie en redéveloppant ou avec une valeur.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier le coefficient $a$ devant les parenthèses.
+- Se tromper de signe : la racine $-2$ donne le facteur $(x + 2)$.
+- Factoriser quand $\Delta < 0$.
+
+</Callout>
+
+</Section>

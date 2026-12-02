@@ -1,0 +1,71 @@
+---
+title: Intervalle de fluctuation et intervalle de confiance
+summary: Pour un échantillon de taille n, la fréquence observée reste dans [p − 1/√n ; p + 1/√n] dans environ 95 % des cas. On inverse ce raisonnement pour estimer p.
+aliases: [intervalle de fluctuation, intervalle de confiance, sondage, marge d'erreur, échantillonnage]
+keywords: [fréquence, échantillon, 95 %, marge d'erreur, sondage]
+variableNames:
+  I: L'intervalle de fluctuation
+  IC: L'intervalle de confiance
+  p: La proportion théorique dans la population
+  f: La fréquence observée dans l'échantillon
+  n: La taille de l'échantillon
+variantLabels:
+  confidence: Intervalle de confiance
+  precise: Intervalle de fluctuation plus précis
+---
+
+<Section kind="intuition">
+
+Si une pièce est équilibrée ($p = 0{,}5$) et que tu la lances 100 fois, tu n'obtiens presque jamais exactement 50 « pile ». Mais le nombre de « pile » reste **proche** de 50. L'intervalle de fluctuation donne la zone où, dans environ 95 % des cas, la fréquence observée va se situer.
+
+</Section>
+
+<Section kind="explanation">
+
+Si la proportion dans la population est $p$ et qu'on prélève un échantillon de taille $n$, la fréquence observée $f$ appartient, dans environ **95 %** des cas, à :
+
+$$
+I = \left[\,p - \frac{1}{\sqrt{n}}\ ;\ p + \frac{1}{\sqrt{n}}\,\right] \qquad (n \geq 25 \text{ et } 0{,}2 \leq p \leq 0{,}8)
+$$
+
+**Exemple.** $n = 100$ et $p = 0{,}5$ : $I = [0{,}4\,;\,0{,}6]$.
+
+**Intervalle de confiance** (on ignore $p$ mais on connaît $f$) : $IC = \left[f - \dfrac{1}{\sqrt{n}}\,;\,f + \dfrac{1}{\sqrt{n}}\right]$. Pour $f = 0{,}52$ et $n = 400$ : $IC = [0{,}47\,;\,0{,}57]$.
+
+**Précision.** La largeur de l'intervalle est $\dfrac{2}{\sqrt{n}}$ : pour la **diviser par 2**, il faut **multiplier $n$ par 4**.
+
+</Section>
+
+<Section kind="history">
+
+Jacques Bernoulli établit en 1713 la loi des grands nombres, qui explique pourquoi la fréquence se stabilise. La notion moderne d'intervalle de confiance est introduite par le statisticien Jerzy Neyman en 1937.
+
+</Section>
+
+<Section kind="methods">
+
+1. **Prise de décision** (on connaît $p$) : calcule $I$, puis regarde si la fréquence observée $f$ est dedans. Si oui, rien d'anormal ; sinon, l'écart est inhabituel.
+2. **Estimation** (on connaît $f$) : calcule $IC$ pour encadrer $p$.
+3. Vérifie les conditions : $n \geq 25$ et $p$ ni trop proche de $0$ ni de $1$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Sondages** : marge d'erreur d'un résultat d'enquête.
+- **Médecine** : efficacité d'un traitement observée sur un échantillon.
+- **Contrôle qualité** : détecter un lot anormalement défectueux.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Confondre l'intervalle de **fluctuation** (autour de $p$) et l'intervalle de **confiance** (autour de $f$).
+- Croire que « 95 % » veut dire que $p$ est à 95 % dans l'intervalle de confiance observé : c'est la **méthode** qui réussit dans 95 % des échantillons.
+- Utiliser la formule quand $n$ est trop petit ou $p$ trop proche de $0$ ou $1$.
+
+</Callout>
+
+</Section>

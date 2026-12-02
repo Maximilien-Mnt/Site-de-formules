@@ -1,0 +1,7 @@
+title: La racine de (−7)²
+statement: |
+  Calcule $\sqrt{(-7)^{2}}$.
+hints:
+  - 'Calcule d''abord $(-7)^{2}$.'
+solution: |
+  $\sqrt{(-7)^{2}} = \sqrt{49} = 7 = \lvert -7 \rvert$.

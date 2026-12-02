@@ -1,0 +1,7 @@
+title: Une droite par deux points
+statement: |
+  La droite $(AB)$ passe par $A(1\,;\,2)$ et $B(3\,;\,8)$. Quelle est l'ordonnée du point de cette droite d'abscisse $5$ ?
+hints:
+  - 'Calcule la pente $\dfrac{8 - 2}{3 - 1}$.'
+solution: |
+  Pente $3$ : $y - 2 = 3(x - 1)$, donc $y = 3x - 1$. En $x = 5$ : $y = 14$.

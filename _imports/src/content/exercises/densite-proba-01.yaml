@@ -1,0 +1,11 @@
+subject: math
+domain: probability
+level: 5
+difficulty: 3
+formulas: [lois-continues-densite]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 0.75
+  tolerance: 0
+status: draft

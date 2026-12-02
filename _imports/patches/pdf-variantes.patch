@@ -1,0 +1,108 @@
+--- a/src/content/formulas/loi-binomiale.yaml
++++ b/src/content/formulas/loi-binomiale.yaml
+@@ -10,11 +10,14 @@
+     latex: 'E(X) = np'
+   - id: variance
+     latex: 'V(X) = np\,(1 - p)'
++  - id: standard-deviation
++    latex: '\sigma(X) = \sqrt{n\,p\,(1 - p)}'
+ variables:
+   - { symbol: 'X' }
+   - { symbol: 'n' }
+   - { symbol: 'k' }
+   - { symbol: 'p' }
++  - { symbol: '\sigma' }
+ prerequisites: [coefficient-binomial, probabilite-equiprobable]
+ related: [variance-ecart-type, binome-newton, probabilite-conditionnelle]
+ confusedWith: []
+--- a/src/content/formula-texts/fr/loi-binomiale.mdx
++++ b/src/content/formula-texts/fr/loi-binomiale.mdx
+@@ -8,9 +8,11 @@
+   n: Le nombre de répétitions
+   k: Le nombre de succès qui nous intéresse (0 ≤ k ≤ n)
+   p: La probabilité de succès à chaque répétition
++  '\sigma': L'écart type de X
+ variantLabels:
+   expectation: Espérance
+   variance: Variance
++  standard-deviation: Écart type
+ ---
+ 
+ <Section kind="intuition">
+--- a/src/content/formulas/suite-arithmetique.yaml
++++ b/src/content/formulas/suite-arithmetique.yaml
+@@ -10,6 +10,8 @@
+     latex: 'u_{n} = u_{p} + (n - p) \times r'
+   - id: sum
+     latex: 'S = (n + 1) \times \dfrac{u_{0} + u_{n}}{2}'
++  - id: sum-count
++    latex: 'S = \dfrac{N\,(u_{\text{premier}} + u_{\text{dernier}})}{2}'
+ variables:
+   - { symbol: 'u_{n}' }
+   - { symbol: 'u_{0}' }
+@@ -17,6 +19,9 @@
+   - { symbol: 'r' }
+   - { symbol: 'n' }
+   - { symbol: 'S' }
++  - { symbol: 'N' }
++  - { symbol: 'u_{\text{premier}}' }
++  - { symbol: 'u_{\text{dernier}}' }
+ prerequisites: [fonction-affine]
+ related: [somme-premiers-entiers, suite-geometrique]
+ confusedWith: [suite-geometrique]
+--- a/src/content/formula-texts/fr/suite-arithmetique.mdx
++++ b/src/content/formula-texts/fr/suite-arithmetique.mdx
+@@ -10,9 +10,13 @@
+   r: La raison (le nombre ajouté à chaque étape)
+   n: Le rang du terme
+   S: La somme des termes de u0 à un
++  N: Le nombre de termes de la somme
++  'u_{\text{premier}}': Le premier terme de la somme
++  'u_{\text{dernier}}': Le dernier terme de la somme
+ variantLabels:
+   general: Depuis un terme de rang p
+   sum: Somme des n + 1 premiers termes
++  sum-count: Somme avec le nombre de termes
+ ---
+ 
+ <Section kind="intuition">
+--- a/src/content/formulas/suite-geometrique.yaml
++++ b/src/content/formulas/suite-geometrique.yaml
+@@ -8,12 +8,20 @@
+ variants:
+   - id: sum
+     latex: 'S = u_{0} \times \dfrac{1 - q^{n+1}}{1 - q} \quad (q \neq 1)'
++  - id: general-term
++    latex: 'u_{m} = u_{p} \times q^{m - p}'
++  - id: sum-terms
++    latex: 'S_{n} = u_{1} \times \dfrac{1 - q^{n}}{1 - q} \quad (n \text{ termes à partir de } u_{1})'
+ variables:
+   - { symbol: 'u_{n}' }
+   - { symbol: 'u_{0}' }
+   - { symbol: 'q' }
+   - { symbol: 'n' }
+   - { symbol: 'S' }
++  - { symbol: 'u_{m}' }
++  - { symbol: 'u_{p}' }
++  - { symbol: 'u_{1}' }
++  - { symbol: 'S_{n}' }
+ prerequisites: [regles-puissances]
+ related: [suite-arithmetique, serie-geometrique, exponentielle-proprietes]
+ confusedWith: [suite-arithmetique]
+--- a/src/content/formula-texts/fr/suite-geometrique.mdx
++++ b/src/content/formula-texts/fr/suite-geometrique.mdx
+@@ -9,8 +9,14 @@
+   q: La raison (le nombre par lequel on multiplie)
+   n: Le rang du terme
+   S: La somme des termes de u0 à un
++  'u_{m}': Le terme de rang m
++  'u_{p}': Le terme de rang p
++  'u_{1}': Le premier terme
++  'S_{n}': La somme de n termes consécutifs
+ variantLabels:
+   sum: Somme des n + 1 premiers termes
++  general-term: Entre deux termes quelconques
++  sum-terms: Somme de n termes
+ ---
+ 
+ <Section kind="intuition">

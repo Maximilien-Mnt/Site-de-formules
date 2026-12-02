@@ -1,0 +1,4 @@
+order: 11
+domain: calculus
+formulas: [theoreme-fondamental-analyse, primitives-usuelles, primitives-complementaires, integration-quasi-immediate, integration-par-parties, valeur-moyenne]
+status: draft

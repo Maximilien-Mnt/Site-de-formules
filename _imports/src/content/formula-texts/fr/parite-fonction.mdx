@@ -1,0 +1,52 @@
+---
+title: Parité d'une fonction
+summary: Une fonction est paire si f(−x) = f(x) (courbe symétrique par rapport à l'axe des ordonnées) et impaire si f(−x) = −f(x) (symétrique par rapport à l'origine).
+aliases: [fonction paire, fonction impaire, symétrie de la courbe, f(-x)]
+keywords: [parité, symétrie, paire, impaire, axe Oy, origine]
+variableNames:
+  f: La fonction étudiée
+  x: Un réel du domaine (le domaine doit être symétrique par rapport à 0)
+variantLabels:
+  even-graph: Interprétation graphique (paire)
+  odd-graph: Interprétation graphique (impaire)
+---
+
+<Section kind="intuition">
+
+Plie la feuille le long de l'axe $Oy$ : si les deux côtés de la courbe se superposent, $f$ est **paire** (comme $x^{2}$). Si la courbe est inchangée après une rotation d'un demi-tour autour de l'origine, $f$ est **impaire** (comme $x^{3}$).
+
+</Section>
+
+<Section kind="explanation">
+
+Pour tout $x$ tel que $-x$ est aussi dans le domaine :
+
+$$
+f(-x) = f(x) \ (\text{paire}) \qquad f(-x) = -f(x) \ (\text{impaire})
+$$
+
+**Exemples.** $x^{2} + 1$ et $\cos x$ sont paires ; $x^{3} + x$ et $\sin x$ sont impaires ; $x + 1$ n'est ni l'une ni l'autre. Si $f$ est impaire et $f(2) = 10$, alors $f(-2) = -10$.
+
+On peut ainsi étudier $f$ sur $[0\,;\,+\infty[$ seulement.
+
+</Section>
+
+<Section kind="methods">
+
+1. Vérifie que le domaine est symétrique par rapport à $0$.
+2. Calcule $f(-x)$ en remplaçant $x$ par $-x$.
+3. Compare avec $f(x)$ et $-f(x)$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Croire qu'une fonction est forcément paire ou impaire : la plupart ne le sont pas.
+- Oublier de vérifier le domaine.
+- Se tromper de signe en calculant $(-x)^{n}$ ($n$ pair donne $+$, $n$ impair donne $-$).
+
+</Callout>
+
+</Section>

@@ -1,0 +1,7 @@
+title: Calculer sin 75° + sin 15°
+statement: |
+  Transforme $\sin 75^\circ + \sin 15^\circ$ en produit puis donne sa valeur approchée au dix-millième.
+hints:
+  - 'Les demi-sommes et demi-différences valent $45^\circ$ et $30^\circ$.'
+solution: |
+  $\sin 75^\circ + \sin 15^\circ = 2\sin 45^\circ\cos 30^\circ = 2 \times 0{,}7071 \times 0{,}8660 \approx 1{,}2247$.

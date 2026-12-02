@@ -1,0 +1,14 @@
+title: Périmètre d'un hexagone régulier
+statement: |
+  Un hexagone régulier a un côté de $5$ cm. Quel est son périmètre ?
+choices:
+  a: '$25$ cm'
+  b: '$30$ cm'
+  c: '$11$ cm'
+  d: '$36$ cm'
+hints:
+  - 'Un hexagone a 6 côtés, tous égaux ici.'
+solution: |
+  $P = 6 \times 5 = 30$ cm.
+
+  La réponse a compte seulement 5 côtés ; la réponse d est $6^{2}$, qui n'a aucun rapport avec le problème.

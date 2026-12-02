@@ -1,0 +1,70 @@
+---
+title: Résoudre une équation du premier degré
+summary: L'équation ax + b = 0, avec a non nul, a pour unique solution x = −b/a. On l'obtient en isolant x par des opérations inverses.
+aliases: [équation du premier degré, équation à une inconnue, isoler x, résoudre une équation, ax+b=0]
+keywords: [équation, inconnue, solution, opération inverse]
+variableNames:
+  a: Le coefficient de x (non nul)
+  b: Le terme constant
+  c: Le second membre
+  x: L'inconnue
+variantLabels:
+  general: Avec un second membre
+---
+
+<Section kind="intuition">
+
+Une équation est une balance en équilibre. On peut faire **la même opération des deux côtés** (ajouter, soustraire, multiplier, diviser par un nombre non nul) sans la déséquilibrer. L'objectif : isoler $x$ d'un côté.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+ax + b = 0 \iff x = -\frac{b}{a} \qquad (a \neq 0)
+$$
+
+Avec un second membre : $ax + b = c \iff x = \dfrac{c - b}{a}$.
+
+**Exemple.** $2x - 7 = 5$ : on ajoute $7$ des deux côtés, $2x = 12$, puis on divise par $2$ : $x = 6$.
+
+**Inconnue des deux côtés.** $5x + 3 = 2x + 15$ : on retire $2x$ et $3$ des deux côtés, $3x = 12$, donc $x = 4$.
+
+Vérification : $5 \times 4 + 3 = 23$ et $2 \times 4 + 15 = 23$.
+
+</Section>
+
+<Section kind="history">
+
+Les scribes égyptiens résolvaient déjà des problèmes équivalents à des équations du premier degré (papyrus Rhind, vers 1650 av. J.-C.) par la « méthode de fausse position ». Le signe $=$ est introduit par Robert Recorde en 1557, qui explique que deux traits parallèles représentent bien l'égalité.
+
+</Section>
+
+<Section kind="methods">
+
+1. Regroupe les termes en $x$ d'un côté et les nombres de l'autre.
+2. Divise par le coefficient de $x$.
+3. **Vérifie** en remplaçant $x$ dans l'équation de départ.
+
+</Section>
+
+<Section kind="applications">
+
+- **Problèmes concrets** : âge, prix, distances, partage.
+- **Fonctions affines** : trouver où $f(x) = 0$.
+- **Programmation** : conversions et calculs de seuils.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Ne faire une opération que d'un côté.
+- Oublier de changer le signe en passant un terme de l'autre côté.
+- Diviser seulement une partie du membre ($\dfrac{12x}{2}$ avec $12x + 3$ qui devient $6x + 3$).
+- Si $a = 0$ : l'équation n'a pas de solution ou en a une infinité.
+
+</Callout>
+
+</Section>

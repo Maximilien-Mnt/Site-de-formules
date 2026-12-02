@@ -1,0 +1,32 @@
+subject: math
+domain: trigonometry
+topics: [trigonometry, sine, cosine]
+level: 5
+difficulty: 3
+latex: '\sin p + \sin q = 2\sin\dfrac{p + q}{2}\cos\dfrac{p - q}{2}'
+variants:
+  - id: sin-difference
+    latex: '\sin p - \sin q = 2\cos\dfrac{p + q}{2}\sin\dfrac{p - q}{2}'
+  - id: cos-sum
+    latex: '\cos p + \cos q = 2\cos\dfrac{p + q}{2}\cos\dfrac{p - q}{2}'
+  - id: cos-difference
+    latex: '\cos p - \cos q = -2\sin\dfrac{p + q}{2}\sin\dfrac{p - q}{2}'
+  - id: tan-sum
+    latex: '\tan p + \tan q = \dfrac{\sin(p + q)}{\cos p \cos q}'
+  - id: tan-difference
+    latex: '\tan p - \tan q = \dfrac{\sin(p - q)}{\cos p \cos q}'
+  - id: product-sin-cos
+    latex: '\sin x \cos y = \dfrac{1}{2}\bigl(\sin(x + y) + \sin(x - y)\bigr)'
+  - id: product-cos-cos
+    latex: '\cos x \cos y = \dfrac{1}{2}\bigl(\cos(x + y) + \cos(x - y)\bigr)'
+  - id: product-sin-sin
+    latex: '\sin x \sin y = -\dfrac{1}{2}\bigl(\cos(x + y) - \cos(x - y)\bigr)'
+variables:
+  - { symbol: 'p' }
+  - { symbol: 'q' }
+  - { symbol: 'x' }
+  - { symbol: 'y' }
+prerequisites: [formules-addition-trigo]
+related: [formules-duplication, formules-triplication]
+confusedWith: []
+status: draft

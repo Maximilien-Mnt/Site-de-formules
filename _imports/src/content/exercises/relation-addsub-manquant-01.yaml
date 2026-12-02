@@ -1,0 +1,11 @@
+subject: math
+domain: arithmetic
+level: 1
+difficulty: 1
+formulas: [relation-addition-soustraction]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 58
+  tolerance: 0
+status: draft

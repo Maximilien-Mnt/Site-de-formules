@@ -1,0 +1,9 @@
+title: Le prix de 5 kg
+statement: |
+  $3$ kg de pommes coûtent $7{,}50$ €. Combien coûtent $5$ kg de pommes, au même prix au kilo ?
+hints:
+  - 'Écris $\dfrac{3}{7{,}5} = \dfrac{5}{x}$.'
+solution: |
+  $x = \dfrac{7{,}5 \times 5}{3} = \dfrac{37{,}5}{3} = 12{,}5$ €.
+
+  Vérification : le prix au kilo est $7{,}5 \div 3 = 2{,}5$ € et $2{,}5 \times 5 = 12{,}5$ €.

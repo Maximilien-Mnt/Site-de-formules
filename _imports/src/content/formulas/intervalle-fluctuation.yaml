@@ -1,0 +1,21 @@
+subject: math
+domain: statistics
+topics: [confidence-intervals, sampling, frequency]
+level: 5
+difficulty: 3
+latex: 'I = \left[\,p - \dfrac{1}{\sqrt{n}}\ ;\ p + \dfrac{1}{\sqrt{n}}\,\right]'
+variants:
+  - id: confidence
+    latex: 'IC = \left[\,f - \dfrac{1}{\sqrt{n}}\ ;\ f + \dfrac{1}{\sqrt{n}}\,\right]'
+  - id: precise
+    latex: 'I = \left[\,p - 1{,}96\sqrt{\dfrac{p(1 - p)}{n}}\ ;\ p + 1{,}96\sqrt{\dfrac{p(1 - p)}{n}}\,\right]'
+variables:
+  - { symbol: 'I' }
+  - { symbol: 'IC' }
+  - { symbol: 'p' }
+  - { symbol: 'f' }
+  - { symbol: 'n' }
+prerequisites: [loi-binomiale, frequence]
+related: [integrale-gaussienne, variance-ecart-type]
+confusedWith: []
+status: draft

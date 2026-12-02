@@ -1,0 +1,4 @@
+order: 24
+domain: calculus
+formulas: [suite-geometrique, exponentielle-proprietes, evolution-pourcentage, limites-definissant-e, equation-differentielle-ordre-1]
+status: draft

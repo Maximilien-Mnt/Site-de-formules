@@ -1,0 +1,12 @@
+title: L'équation de l'asymptote
+statement: |
+  Soit $f(x) = x + 3 + \dfrac{1}{x}$. Quelle est l'asymptote oblique de sa courbe en $+\infty$ ?
+choices:
+  a: '$y = x + 3$'
+  b: '$y = x$'
+  c: '$y = 3$'
+  d: '$y = x + 4$'
+hints:
+  - 'Calcule $f(x) - x$ et passe à la limite.'
+solution: |
+  $a = \lim \dfrac{f(x)}{x} = 1$ et $b = \lim\bigl(f(x) - x\bigr) = \lim\left(3 + \dfrac{1}{x}\right) = 3$. L'asymptote est $y = x + 3$.

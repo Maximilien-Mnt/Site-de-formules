@@ -1,0 +1,12 @@
+title: Changement de base
+statement: |
+  Avec la calculatrice, comment calcule-t-on $\log_{2} 3$ ?
+choices:
+  a: '$\dfrac{\ln 3}{\ln 2}$'
+  b: '$\dfrac{\ln 2}{\ln 3}$'
+  c: '$\ln 3 - \ln 2$'
+  d: '$\ln 3 \times \ln 2$'
+hints:
+  - '$\log_{a} b = \dfrac{\log_{c} b}{\log_{c} a}$ avec $c = e$.'
+solution: |
+  $\log_{2} 3 = \dfrac{\ln 3}{\ln 2} \approx 1{,}585$. La réponse b est l'inverse ; la réponse c est le logarithme d'un quotient.

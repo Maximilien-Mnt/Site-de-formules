@@ -1,0 +1,7 @@
+order: 22
+pdfSection: 25
+domain: statistics
+icon: chart-line
+levels: [3, 5]
+formulas: [frequence, moyenne-arithmetique, variance-ecart-type, esperance-variance-discrete, fonction-repartition, loi-binomiale, lois-continues-densite, loi-uniforme-exponentielle, regle-trois-sigmas, intervalle-fluctuation]
+status: draft

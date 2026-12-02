@@ -1,0 +1,21 @@
+subject: math
+domain: geometry
+topics: [lines, coordinates]
+level: 4
+difficulty: 2
+latex: 'a\,x + b\,y + c = 0 \quad ((a\,;\,b) \neq (0\,;\,0))'
+variants:
+  - id: direction
+    latex: '\vec{u}(-b\,;\,a) \text{ est un vecteur directeur}'
+  - id: slope-form
+    latex: 'y = -\dfrac{a}{b}\,x - \dfrac{c}{b} \quad (b \neq 0)'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'x' }
+  - { symbol: 'y' }
+prerequisites: [fonction-affine]
+related: [colinearite-vecteurs, distance-point-droite]
+confusedWith: []
+status: draft

@@ -1,0 +1,7 @@
+title: L'abscisse d'un milieu
+statement: |
+  Soit $A(2\,;\,-1)$ et $B(8\,;\,5)$. Quelle est l'abscisse du milieu de $[AB]$ ?
+hints:
+  - 'Fais la moyenne des deux abscisses.'
+solution: |
+  $x_{M} = \dfrac{2 + 8}{2} = 5$.

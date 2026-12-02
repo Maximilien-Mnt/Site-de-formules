@@ -1,0 +1,7 @@
+title: Valeur moyenne de x²
+statement: |
+  Calcule la valeur moyenne de la fonction $f(x) = x^{2}$ sur l'intervalle $[0\,;\,3]$.
+hints:
+  - 'Calcule d''abord $\displaystyle\int_{0}^{3} x^{2}\,dx$.'
+solution: |
+  $\displaystyle\int_{0}^{3} x^{2}\,dx = 9$, donc $\mu = \dfrac{1}{3 - 0} \times 9 = 3$.

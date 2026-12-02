@@ -1,0 +1,31 @@
+subject: math
+domain: geometry
+topics: [solids, area, cylinder, cone, cube]
+level: 3
+difficulty: 2
+latex: 'A_{\text{lat}} = 2h\,(L + \ell) \qquad A_{\text{tot}} = 2\,(L\ell + Lh + \ell h)'
+variants:
+  - id: cube
+    latex: 'A_{\text{lat}} = 4c^{2} \qquad A_{\text{tot}} = 6c^{2}'
+  - id: cylinder-lateral
+    latex: 'A_{\text{lat}} = 2\pi r h'
+  - id: cylinder-total
+    latex: 'A_{\text{tot}} = 2\pi r h + 2\pi r^{2}'
+  - id: cone-lateral
+    latex: 'A_{\text{lat}} = \pi r g'
+  - id: cone-total
+    latex: 'A_{\text{tot}} = \pi r g + \pi r^{2}'
+variables:
+  - { symbol: 'A_{\text{lat}}' }
+  - { symbol: 'A_{\text{tot}}' }
+  - { symbol: 'L' }
+  - { symbol: '\ell' }
+  - { symbol: 'h' }
+  - { symbol: 'c' }
+  - { symbol: 'r' }
+  - { symbol: 'g' }
+  - { symbol: '\pi' }
+prerequisites: [aire-rectangle, aire-disque, volume-pave]
+related: [volume-cylindre, volume-cone-pyramide, volume-sphere]
+confusedWith: []
+status: draft

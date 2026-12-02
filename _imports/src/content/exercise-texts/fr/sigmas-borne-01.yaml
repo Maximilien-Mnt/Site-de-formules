@@ -1,0 +1,7 @@
+title: Un intervalle à 95 %
+statement: |
+  Une grandeur suit une loi normale de moyenne $100$ et d'écart type $15$. Quelle est la borne supérieure de l'intervalle qui contient environ $95\,\%$ des valeurs ?
+hints:
+  - '$95\,\%$ correspond à $\mu \pm 2\sigma$.'
+solution: |
+  $\mu + 2\sigma = 100 + 30 = 130$ (l'intervalle est $[70\,;\,130]$).

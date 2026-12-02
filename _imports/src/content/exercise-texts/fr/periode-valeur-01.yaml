@@ -1,0 +1,7 @@
+title: Une valeur d'une fonction périodique
+statement: |
+  La fonction $f$ est périodique de période $4$ et $f(1) = 3$. Que vaut $f(9)$ ?
+hints:
+  - 'Écris $9 = 1 + 2 \times 4$.'
+solution: |
+  $f(9) = f(1 + 2 \times 4) = f(1) = 3$.

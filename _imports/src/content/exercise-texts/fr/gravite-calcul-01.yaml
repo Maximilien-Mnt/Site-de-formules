@@ -1,0 +1,7 @@
+title: L'ordonnée de G
+statement: |
+  Soit $A(0\,;\,0)$, $B(6\,;\,0)$ et $C(3\,;\,9)$. Quelle est l'ordonnée du centre de gravité du triangle $ABC$ ?
+hints:
+  - 'Fais la moyenne des trois ordonnées.'
+solution: |
+  $y_{G} = \dfrac{0 + 0 + 9}{3} = 3$.

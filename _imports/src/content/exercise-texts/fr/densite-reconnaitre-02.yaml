@@ -1,0 +1,12 @@
+title: Laquelle est une densité ?
+statement: |
+  Parmi ces fonctions (nulles en dehors de $[0\,;\,1]$), laquelle est une densité de probabilité ?
+choices:
+  a: '$f(t) = 2t$'
+  b: '$f(t) = t$'
+  c: '$f(t) = 2t - 1$'
+  d: '$f(t) = 3t$'
+hints:
+  - 'L''intégrale sur $[0\,;\,1]$ doit valoir $1$, et $f$ doit être positive.'
+solution: |
+  $\displaystyle\int_{0}^{1} 2t\,dt = 1$ ✓. Pour b, l'intégrale vaut $\dfrac{1}{2}$ ; pour c, $f$ est négative pour $t < \dfrac{1}{2}$ ; pour d, l'intégrale vaut $\dfrac{3}{2}$.

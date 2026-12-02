@@ -1,0 +1,14 @@
+title: Valeur moyenne de 2x sur [1 ; 3]
+statement: |
+  Quelle est la valeur moyenne de $f(x) = 2x$ sur $[1\,;\,3]$ ?
+choices:
+  a: '$4$'
+  b: '$2$'
+  c: '$6$'
+  d: '$8$'
+hints:
+  - 'Une primitive de $2x$ est $x^{2}$.'
+solution: |
+  $\displaystyle\int_{1}^{3} 2x\,dx = \bigl[x^{2}\bigr]_{1}^{3} = 9 - 1 = 8$, donc $\mu = \dfrac{8}{3 - 1} = 4$.
+
+  La réponse d est l'intégrale (sans diviser par $b - a$).

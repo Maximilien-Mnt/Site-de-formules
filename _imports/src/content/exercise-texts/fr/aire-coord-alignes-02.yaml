@@ -1,0 +1,12 @@
+title: Des points alignés
+statement: |
+  Les points $A$, $B$, $C$ sont alignés. Que vaut l'aire calculée avec la formule du déterminant ?
+choices:
+  a: '$0$'
+  b: '$1$'
+  c: 'Elle dépend des longueurs.'
+  d: 'Elle n''est pas définie.'
+hints:
+  - 'Alignés signifie $\overrightarrow{AB}$ et $\overrightarrow{AC}$ colinéaires.'
+solution: |
+  Des vecteurs colinéaires ont un déterminant nul : l'aire vaut $0$ (le triangle est « plat »).

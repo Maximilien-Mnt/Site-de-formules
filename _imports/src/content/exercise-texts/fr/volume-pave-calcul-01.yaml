@@ -1,0 +1,8 @@
+title: Volume d'un pavé
+statement: |
+  Un pavé droit mesure $5$ cm de long, $4$ cm de large et $3$ cm de haut.
+  Calcule son volume, en cm³.
+hints:
+  - 'Multiplie les trois dimensions.'
+solution: |
+  $V = 5 \times 4 \times 3 = 60$ cm³.

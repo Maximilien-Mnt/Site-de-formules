@@ -1,0 +1,9 @@
+title: Compléter une égalité de fractions
+statement: |
+  Trouve le nombre qui manque : $\dfrac{3}{4} = \dfrac{?}{20}$.
+hints:
+  - 'Par quel nombre faut-il multiplier $4$ pour obtenir $20$ ?'
+solution: |
+  $4 \times 5 = 20$, donc on multiplie aussi le numérateur par $5$ : $3 \times 5 = 15$.
+
+  $\dfrac{3}{4} = \dfrac{15}{20}$.

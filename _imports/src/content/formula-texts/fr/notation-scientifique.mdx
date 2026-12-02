@@ -1,0 +1,64 @@
+---
+title: Notation scientifique
+summary: Un nombre positif s'écrit a × 10^n avec a compris entre 1 (inclus) et 10 (exclu) et n entier relatif. Elle permet de comparer des ordres de grandeur.
+aliases: [écriture scientifique, puissance de 10, ordre de grandeur, très grands nombres, très petits nombres]
+keywords: [puissance de 10, ordre de grandeur, exposant, très grand, très petit]
+variableNames:
+  x: Le nombre positif écrit
+  a: Un nombre décimal avec un seul chiffre avant la virgule (entre 1 et 10)
+  n: Un entier relatif (l'exposant de 10)
+---
+
+<Section kind="intuition">
+
+La distance Terre-Soleil, environ $150\,000\,000$ km, ou la taille d'un virus, environ $0{,}0000001$ m : trop de zéros ! La notation scientifique les écrit avec **un seul chiffre avant la virgule** et une puissance de $10$ qui indique l'ordre de grandeur.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+x = a \times 10^{n} \qquad\text{avec}\qquad 1 \leq a < 10 \text{ et } n \in \mathbb{Z}
+$$
+
+**Grand nombre.** $45\,000\,000 = 4{,}5 \times 10^{7}$ (on décale la virgule de $7$ rangs vers la gauche).
+
+**Petit nombre.** $0{,}00032 = 3{,}2 \times 10^{-4}$ (on décale la virgule de $4$ rangs vers la droite : l'exposant est négatif).
+
+**Comparer.** On compare d'abord les exposants : $2{,}5 \times 10^{6} > 9{,}9 \times 10^{5}$.
+
+</Section>
+
+<Section kind="history">
+
+Dans *L'Arénaire* (vers 250 av. J.-C.), Archimède invente un système pour nommer des nombres immenses : il veut montrer qu'on peut dénombrer les grains de sable qui rempliraient l'Univers, tel qu'il se le représente. L'écriture moderne avec des exposants se développe à partir du XVIIe siècle.
+
+</Section>
+
+<Section kind="methods">
+
+1. Place la virgule après le **premier chiffre non nul**.
+2. Compte le nombre de rangs dont tu l'as décalée : c'est $|n|$.
+3. $n$ est **positif** pour un grand nombre, **négatif** pour un nombre inférieur à $1$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Astronomie** : distances de milliards de kilomètres.
+- **Physique et chimie** : masse d'un atome, taille d'une cellule.
+- **Informatique** : tailles de mémoire, puissance de calcul.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Écrire $32 \times 10^{-5}$ ou $0{,}32 \times 10^{-3}$ : le facteur $a$ doit être compris entre $1$ et $10$.
+- Se tromper de **signe** d'exposant pour un nombre plus petit que $1$.
+- Se tromper dans le décalage de virgule (un rang de trop ou de moins).
+
+</Callout>
+
+</Section>

@@ -1,0 +1,12 @@
+title: L'argument de −1 + i
+statement: |
+  Quel est un argument de $z = -1 + i$ ?
+choices:
+  a: '$\dfrac{3\pi}{4}$'
+  b: '$-\dfrac{\pi}{4}$'
+  c: '$\dfrac{\pi}{4}$'
+  d: '$-\dfrac{3\pi}{4}$'
+hints:
+  - '$\rho = \sqrt{2}$, $\cos\theta = -\dfrac{1}{\sqrt{2}}$ et $\sin\theta = \dfrac{1}{\sqrt{2}}$.'
+solution: |
+  $\cos\theta < 0$ et $\sin\theta > 0$ : le point est dans le deuxième quadrant, donc $\theta = \dfrac{3\pi}{4}$. La réponse b ($\arctan(-1)$) oublie le quadrant.

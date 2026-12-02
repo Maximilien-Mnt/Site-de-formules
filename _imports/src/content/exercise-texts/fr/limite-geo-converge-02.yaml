@@ -1,0 +1,14 @@
+title: Quelle suite converge ?
+statement: |
+  Laquelle de ces suites converge ?
+choices:
+  a: '$u_{n} = 0{,}9^{n}$'
+  b: '$u_{n} = 1{,}1^{n}$'
+  c: '$u_{n} = (-1{,}5)^{n}$'
+  d: '$u_{n} = 2^{n}$'
+hints:
+  - 'Regarde si la raison est strictement comprise entre $-1$ et $1$.'
+solution: |
+  $0{,}9^{n} \to 0$ car $-1 < 0{,}9 < 1$ : la suite converge.
+
+  $1{,}1^{n}$ et $2^{n}$ tendent vers $+\infty$ ; $(-1{,}5)^{n}$ diverge en alternant de signe.

@@ -1,0 +1,16 @@
+subject: math
+domain: calculus
+topics: [limits, derivative]
+level: 6
+difficulty: 3
+originYear: 1696 # approximatif : Analyse des infiniment petits (l'Hôpital, d'après Jean Bernoulli)
+latex: '\lim_{x \to a}\dfrac{f(x)}{g(x)} = \lim_{x \to a}\dfrac{f^{\prime}(x)}{g^{\prime}(x)} \quad \text{si } \dfrac{0}{0} \text{ ou } \dfrac{\infty}{\infty}'
+variants: []
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'g' }
+  - { symbol: 'a' }
+prerequisites: [nombre-derive, limites-usuelles]
+related: [taylor, derivee-produit-quotient]
+confusedWith: []
+status: draft

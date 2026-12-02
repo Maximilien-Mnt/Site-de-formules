@@ -1,0 +1,23 @@
+subject: math
+domain: calculus
+topics: [antiderivative, integral, trigonometry]
+level: 6
+difficulty: 3
+latex: '\int a^{x}\,dx = \dfrac{a^{x}}{\ln a} + C \quad (a > 0,\ a \neq 1)'
+variants:
+  - id: sec-squared
+    latex: '\int \dfrac{dx}{\cos^{2} x} = \tan x + C'
+  - id: csc-squared
+    latex: '\int \dfrac{dx}{\sin^{2} x} = -\cot x + C'
+  - id: arcsine
+    latex: '\int \dfrac{dx}{\sqrt{1 - x^{2}}} = \arcsin x + C'
+  - id: arctangent
+    latex: '\int \dfrac{dx}{1 + x^{2}} = \arctan x + C'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'x' }
+  - { symbol: 'C' }
+prerequisites: [primitives-usuelles, derivees-trigo-inverses]
+related: [derivees-base-a, integration-quasi-immediate]
+confusedWith: []
+status: draft

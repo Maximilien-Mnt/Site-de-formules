@@ -1,0 +1,7 @@
+order: 16
+pdfSection: 19
+domain: calculus
+icon: spline
+levels: [4, 6]
+formulas: [nombre-derive, derivees-usuelles, derivee-produit-quotient, derivee-composee, derivees-exp-ln-trigo, derivees-base-a, derivees-trigo-inverses]
+status: draft

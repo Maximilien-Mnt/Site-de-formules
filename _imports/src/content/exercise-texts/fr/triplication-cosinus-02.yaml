@@ -1,0 +1,12 @@
+title: La formule de cos 3x
+statement: |
+  Quelle égalité est vraie pour tout $x$ ?
+choices:
+  a: '$\cos 3x = 4\cos^{3} x - 3\cos x$'
+  b: '$\cos 3x = 3\cos x - 4\cos^{3} x$'
+  c: '$\cos 3x = 3\cos x$'
+  d: '$\cos 3x = \cos^{3} x - 3\sin x$'
+hints:
+  - 'Teste avec $x = 0$ : $\cos 0 = 1$.'
+solution: |
+  Avec $x = 0$, $\cos 0 = 1$ : la formule a donne $4 - 3 = 1$ ✓. La formule b donne $3 - 4 = -1$ : fausse (c'est celle du sinus).

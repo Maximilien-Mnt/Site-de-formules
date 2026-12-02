@@ -1,0 +1,20 @@
+subject: math
+domain: calculus
+topics: [integral, antiderivative, chain-rule]
+level: 5
+difficulty: 3
+latex: '\int f^{\prime}(x)\,\bigl(f(x)\bigr)^{n}\,dx = \dfrac{\bigl(f(x)\bigr)^{n+1}}{n+1} + C \quad (n \neq -1)'
+variants:
+  - id: logarithm
+    latex: '\int \dfrac{f^{\prime}(x)}{f(x)}\,dx = \ln\lvert f(x) \rvert + C'
+  - id: exponential
+    latex: '\int f^{\prime}(x)\,e^{f(x)}\,dx = e^{f(x)} + C'
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'n' }
+  - { symbol: 'x' }
+  - { symbol: 'C' }
+prerequisites: [primitives-usuelles, derivee-composee]
+related: [integration-par-parties, primitives-complementaires]
+confusedWith: []
+status: draft

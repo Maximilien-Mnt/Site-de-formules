@@ -1,0 +1,25 @@
+subject: math
+domain: calculus
+topics: [derivative, chain-rule]
+level: 5
+difficulty: 3
+latex: '(g \circ f)^{\prime}(x) = f^{\prime}(x) \times g^{\prime}\bigl(f(x)\bigr)'
+variants:
+  - id: power
+    latex: '(u^{n})^{\prime} = n\,u^{\prime}\,u^{n-1}'
+  - id: exponential
+    latex: '(e^{u})^{\prime} = u^{\prime}\,e^{u}'
+  - id: logarithm
+    latex: '(\ln u)^{\prime} = \dfrac{u^{\prime}}{u} \quad (u > 0)'
+  - id: sqrt
+    latex: '(\sqrt{u})^{\prime} = \dfrac{u^{\prime}}{2\sqrt{u}} \quad (u > 0)'
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'g' }
+  - { symbol: 'u' }
+  - { symbol: 'n' }
+  - { symbol: 'x' }
+prerequisites: [derivees-usuelles, nombre-derive]
+related: [derivee-produit-quotient, derivees-exp-ln-trigo]
+confusedWith: []
+status: draft

@@ -1,0 +1,7 @@
+title: Trouver v
+statement: |
+  On sait que $252\,u + 105\,v = 21$ avec $u = -2$. Quelle est la valeur de $v$ ?
+hints:
+  - 'Remplace $u$ : $252 \times (-2) + 105\,v = 21$.'
+solution: |
+  $-504 + 105\,v = 21$ donc $105\,v = 525$ et $v = 5$.

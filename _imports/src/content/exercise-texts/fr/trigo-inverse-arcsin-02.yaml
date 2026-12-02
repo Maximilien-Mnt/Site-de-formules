@@ -1,0 +1,12 @@
+title: Dériver arcsin
+statement: |
+  Quelle est la dérivée de $f(x) = \arcsin x$ sur $]-1\,;\,1[$ ?
+choices:
+  a: '$\dfrac{1}{\sqrt{1 - x^{2}}}$'
+  b: '$-\dfrac{1}{\sqrt{1 - x^{2}}}$'
+  c: '$\dfrac{1}{1 + x^{2}}$'
+  d: '$\dfrac{1}{\sin x}$'
+hints:
+  - 'La dérivée de $\arccos$ est l''opposée de celle de $\arcsin$.'
+solution: |
+  $(\arcsin x)' = \dfrac{1}{\sqrt{1 - x^{2}}}$. La réponse b est celle de $\arccos$, et la réponse c celle de $\arctan$.

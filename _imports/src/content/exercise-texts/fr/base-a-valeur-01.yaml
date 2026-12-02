@@ -1,0 +1,7 @@
+title: Dériver 2^x
+statement: |
+  Soit $f(x) = 2^{x}$. Calcule $f'(3)$, arrondi au millième.
+hints:
+  - '$f''(x) = 2^{x}\ln 2$, avec $\ln 2 \approx 0{,}6931$.'
+solution: |
+  $f'(3) = 2^{3}\ln 2 = 8 \times 0{,}6931 \approx 5{,}545$.

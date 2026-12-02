@@ -1,0 +1,12 @@
+title: Lire le centre
+statement: |
+  Un cercle a pour équation $(x + 3)^{2} + (y - 4)^{2} = 16$. Quel est son centre ?
+choices:
+  a: '$(3\,;\,-4)$'
+  b: '$(-3\,;\,4)$'
+  c: '$(3\,;\,4)$'
+  d: '$(-3\,;\,-4)$'
+hints:
+  - 'Écris $(x + 3)$ sous la forme $(x - a)$.'
+solution: |
+  $x + 3 = x - (-3)$ donc $a = -3$, et $y - 4$ donne $b = 4$. Le centre est $(-3\,;\,4)$.

@@ -1,0 +1,55 @@
+---
+title: Règle de Cramer
+summary: Un système linéaire de matrice A dont le déterminant n'est pas nul a une solution unique, donnée par xi = det(Ai) / det(A).
+aliases: [système cramérien, résolution de système, méthode des déterminants, système linéaire]
+keywords: [système, déterminant, Cramer, solution unique, matrice]
+variableNames:
+  'x_{i}': La i-ième inconnue
+  A: La matrice des coefficients
+  'A_{i}': La matrice A où la colonne i est remplacée par la colonne des seconds membres
+variantLabels:
+  system-2x2: Système 2×2
+---
+
+<Section kind="intuition">
+
+Chaque inconnue est un **rapport de deux déterminants** : celui de la matrice où l'on a remplacé la colonne de cette inconnue par les seconds membres, sur celui de la matrice de départ.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour $A\vec{x} = \vec{b}$ avec $\det A \neq 0$ :
+
+$$
+x_{i} = \frac{\det A_{i}}{\det A}
+$$
+
+**Système $2 \times 2$** $\begin{cases} ax + by = e \\ cx + dy = f \end{cases}$ : $x = \dfrac{ed - bf}{ad - bc}$ et $y = \dfrac{af - ec}{ad - bc}$.
+
+**Exemple.** $2x + y = 5$ et $x + 3y = 10$ : $\det A = 5$, $x = \dfrac{15 - 10}{5} = 1$ et $y = \dfrac{20 - 5}{5} = 3$.
+
+Si $\det A = 0$, il n'y a pas de solution unique (aucune ou une infinité).
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule $\det A$ (non nul).
+2. Pour chaque inconnue, remplace la colonne correspondante par les seconds membres et calcule le déterminant.
+3. Divise.
+4. Vérifie dans les équations.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Appliquer la règle quand $\det A = 0$.
+- Remplacer la mauvaise colonne.
+- Se tromper dans l'ordre du produit en croix au numérateur.
+
+</Callout>
+
+</Section>

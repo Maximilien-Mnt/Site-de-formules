@@ -1,0 +1,12 @@
+title: Une croissance comparée
+statement: |
+  Quelle est la limite de $x\,e^{-x}$ quand $x$ tend vers $+\infty$ ?
+choices:
+  a: '$0$'
+  b: '$1$'
+  c: '$+\infty$'
+  d: '$-\infty$'
+hints:
+  - 'Écris $x\,e^{-x} = \dfrac{x}{e^{x}}$.'
+solution: |
+  $x\,e^{-x} = \dfrac{x}{e^{x}}$. L'exponentielle l'emporte sur $x$, donc $\dfrac{x}{e^{x}} \to 0$.

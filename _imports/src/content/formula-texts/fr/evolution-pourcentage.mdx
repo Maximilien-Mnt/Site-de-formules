@@ -1,0 +1,70 @@
+---
+title: Évolution en pourcentage
+summary: Augmenter une valeur de t % revient à la multiplier par 1 + t/100. Diminuer de t %, c'est la multiplier par 1 − t/100.
+aliases: [hausse, baisse, coefficient multiplicateur, taux d'évolution, soldes, évolutions successives]
+keywords: [augmentation, réduction, coefficient, soldes, taux]
+variableNames:
+  'V_{f}': La valeur finale
+  'V_{i}': La valeur initiale
+  t: Le taux d'évolution en pourcentage (négatif pour une baisse)
+  CM: Le coefficient multiplicateur
+variantLabels:
+  rate: Retrouver le taux d'évolution
+  multiplier: Coefficient multiplicateur
+---
+
+<Section kind="intuition">
+
+Un article à 80 € est soldé à $-25\,\%$. Au lieu de calculer 25 % de 80 puis de soustraire, on peut dire : il reste $100 - 25 = 75\,\%$ du prix. Le nouveau prix est donc $80 \times 0{,}75$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+V_{f} = V_{i} \times \left(1 + \frac{t}{100}\right)
+$$
+
+Le nombre $CM = 1 + \dfrac{t}{100}$ s'appelle le **coefficient multiplicateur**. Hausse de $10\,\%$ : $CM = 1{,}1$. Baisse de $25\,\%$ : $CM = 0{,}75$.
+
+**Exemple.** $80 \times 0{,}75 = 60$ €.
+
+**Retrouver le taux.** De 50 à 60 : $t = \dfrac{60 - 50}{50} \times 100 = 20$, soit $+20\,\%$.
+
+**Évolutions successives.** On **multiplie** les coefficients : $+10\,\%$ puis $-10\,\%$ donne $1{,}1 \times 0{,}9 = 0{,}99$, soit $-1\,\%$ au total.
+
+</Section>
+
+<Section kind="history">
+
+Les tablettes mésopotamiennes contiennent déjà des problèmes d'intérêts sur des prêts. Les calculs d'évolutions successives sont à l'origine de la notion d'intérêts composés.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule le coefficient multiplicateur : $1 + \dfrac{t}{100}$ (avec $t$ négatif pour une baisse).
+2. Multiplie la valeur initiale par ce coefficient.
+3. Pour plusieurs évolutions de suite, multiplie les coefficients, puis reconvertis en pourcentage.
+
+</Section>
+
+<Section kind="applications">
+
+- **Soldes, TVA, remises** : calculer un prix final.
+- **Inflation, population** : évolutions successives.
+- **Finance** : intérêts composés (suites géométriques).
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- **Additionner** deux pourcentages d'évolutions successives (la hausse de 10 % puis la baisse de 10 % ne ramènent pas à la valeur initiale).
+- Utiliser $0{,}25$ pour une baisse de $25\,\%$ au lieu de $0{,}75$.
+- Calculer le taux par rapport à la valeur finale au lieu de la valeur initiale.
+
+</Callout>
+
+</Section>

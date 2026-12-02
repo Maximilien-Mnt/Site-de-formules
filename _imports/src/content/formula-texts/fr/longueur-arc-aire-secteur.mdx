@@ -1,0 +1,66 @@
+---
+title: Longueur d'un arc et aire d'un secteur
+summary: Pour un angle θ en radians au centre d'un cercle de rayon r, l'arc mesure rθ et le secteur a pour aire r²θ/2.
+aliases: [longueur d'un arc de cercle, aire d'un secteur circulaire, part de camembert, secteur angulaire]
+keywords: [arc, secteur, rayon, angle, radians, portion de disque]
+variableNames:
+  L: La longueur de l'arc
+  A: L'aire du secteur
+  r: Le rayon du cercle
+  '\theta': L'angle au centre en radians
+  '\alpha': L'angle au centre en degrés
+  '\pi': Le nombre pi, environ 3,14159
+variantLabels:
+  degrees-length: Longueur avec un angle en degrés
+  degrees-area: Aire avec un angle en degrés
+---
+
+<Section kind="intuition">
+
+Un secteur est une part de disque, comme une part de camembert. Il en représente la **fraction** $\dfrac{\theta}{2\pi}$ (ou $\dfrac{\alpha}{360}$) : sa longueur d'arc et son aire sont la même fraction de la circonférence et de l'aire totale.
+
+</Section>
+
+<Section kind="explanation">
+
+Avec $\theta$ en radians :
+
+$$
+L = r\,\theta \qquad\text{et}\qquad A = \frac{1}{2}\,r^{2}\,\theta
+$$
+
+En effet, $L = \dfrac{\theta}{2\pi} \times 2\pi r = r\theta$ et $A = \dfrac{\theta}{2\pi} \times \pi r^{2} = \dfrac{1}{2}r^{2}\theta$.
+
+**Exemple.** $r = 5$ et $\theta = \dfrac{\pi}{3}$ : $L = \dfrac{5\pi}{3} \approx 5{,}24$ et $A = \dfrac{25\pi}{6} \approx 13{,}09$.
+
+**Avec des degrés.** Pour $\alpha = 90^\circ$ et $r = 4$ : $A = \dfrac{90}{360} \times \pi \times 16 = 4\pi \approx 12{,}57$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Convertis l'angle en radians si besoin ($\theta = \alpha \times \dfrac{\pi}{180}$).
+2. Calcule $L = r\theta$ ou $A = \dfrac{1}{2}r^{2}\theta$.
+3. Vérifie avec la fraction du cercle entier.
+
+</Section>
+
+<Section kind="applications">
+
+- **Diagrammes circulaires** : angle d'une part en fonction d'un pourcentage.
+- **Mécanique** : distance parcourue par un point d'une roue qui tourne.
+- **Navigation** : longueur d'un arc sur la Terre (méridien).
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Utiliser un angle en **degrés** dans $L = r\theta$ (il faut des radians).
+- Oublier le facteur $\dfrac{1}{2}$ dans l'aire.
+- Confondre la longueur de l'arc (une longueur) et l'aire du secteur (une surface).
+
+</Callout>
+
+</Section>

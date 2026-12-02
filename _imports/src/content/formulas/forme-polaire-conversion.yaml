@@ -1,0 +1,21 @@
+subject: math
+domain: algebra
+topics: [complex-numbers, modulus]
+level: 5
+difficulty: 2
+latex: 'z = a + b\,i = \rho\,(\cos\theta + i\sin\theta) \quad \rho = \sqrt{a^{2} + b^{2}} \quad \cos\theta = \dfrac{a}{\rho} \quad \sin\theta = \dfrac{b}{\rho}'
+variants:
+  - id: exponential
+    latex: 'z = \rho\,e^{i\theta}'
+  - id: tangent
+    latex: '\tan\theta = \dfrac{b}{a} \quad (a \neq 0)'
+variables:
+  - { symbol: 'z' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: '\rho' }
+  - { symbol: '\theta' }
+prerequisites: [module-complexe, euler-formule]
+related: [forme-trigonometrique-moivre, produit-quotient-complexes]
+confusedWith: []
+status: draft

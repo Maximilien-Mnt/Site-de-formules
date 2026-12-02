@@ -1,0 +1,14 @@
+title: Distance de l'origine
+statement: |
+  Quelle est la distance de l'origine $O$ à la droite d'équation $x + y - 2 = 0$ ?
+choices:
+  a: '$\sqrt{2}$'
+  b: '$2$'
+  c: '$1$'
+  d: '$2\sqrt{2}$'
+hints:
+  - 'Pour $O(0\,;\,0)$, $a x_{0} + b y_{0} + c = c$.'
+solution: |
+  $d = \dfrac{\lvert -2 \rvert}{\sqrt{1^{2} + 1^{2}}} = \dfrac{2}{\sqrt{2}} = \sqrt{2}$.
+
+  La réponse b oublie de diviser par $\sqrt{a^{2} + b^{2}}$.

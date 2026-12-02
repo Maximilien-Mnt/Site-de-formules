@@ -1,0 +1,7 @@
+title: Calculer 8^(2/3)
+statement: |
+  Calcule $8^{2/3}$.
+hints:
+  - 'Calcule d''abord la racine cubique de $8$.'
+solution: |
+  $8^{2/3} = \bigl(\sqrt[3]{8}\bigr)^{2} = 2^{2} = 4$.

@@ -1,0 +1,12 @@
+title: Un point sur la droite
+statement: |
+  Si $P$ est sur la droite, que vaut $\overrightarrow{AP} \wedge \vec{u}$ ?
+choices:
+  a: 'Le vecteur nul.'
+  b: 'Un vecteur de norme $1$.'
+  c: 'Le vecteur $\vec{u}$.'
+  d: 'Un vecteur non nul orthogonal à $\vec{u}$.'
+hints:
+  - 'Si $P$ est sur la droite, $\overrightarrow{AP}$ et $\vec{u}$ sont colinéaires.'
+solution: |
+  $\overrightarrow{AP}$ et $\vec{u}$ sont colinéaires : leur produit vectoriel est nul, donc la distance est $0$.

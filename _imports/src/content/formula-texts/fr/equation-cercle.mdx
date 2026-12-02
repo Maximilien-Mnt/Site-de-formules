@@ -1,0 +1,70 @@
+---
+title: Équation d'un cercle
+summary: Le cercle de centre (a ; b) et de rayon r est l'ensemble des points (x ; y) tels que (x − a)² + (y − b)² = r².
+aliases: [équation de cercle, cercle dans un repère, centre et rayon, cercle trigonométrique]
+keywords: [cercle, centre, rayon, coordonnées, équation]
+variableNames:
+  x: L'abscisse d'un point du cercle
+  y: L'ordonnée d'un point du cercle
+  a: L'abscisse du centre
+  b: L'ordonnée du centre
+  r: Le rayon (positif)
+variantLabels:
+  origin: Centre à l'origine
+---
+
+<Section kind="intuition">
+
+Un cercle est l'ensemble des points situés à la **même distance** $r$ d'un point fixe, le centre. En traduisant cette distance avec la formule de la distance, on obtient une équation en $x$ et $y$.
+
+</Section>
+
+<Section kind="explanation">
+
+Soit $\Omega(a\,;\,b)$ le centre et $M(x\,;\,y)$ un point. $\Omega M = r$ équivaut à $\Omega M^{2} = r^{2}$, c'est-à-dire :
+
+$$
+(x - a)^{2} + (y - b)^{2} = r^{2}
+$$
+
+**Exemple.** Centre $(2\,;\,-1)$ et rayon $3$ : $(x - 2)^{2} + (y + 1)^{2} = 9$. Le point $(5\,;\,-1)$ est sur le cercle car $3^{2} + 0^{2} = 9$.
+
+**Cercle centré à l'origine** : $x^{2} + y^{2} = r^{2}$ (le cercle trigonométrique a $r = 1$).
+
+**Identifier un cercle** à partir d'une équation développée : $x^{2} + y^{2} - 4x + 2y - 4 = 0$. On complète les carrés : $(x - 2)^{2} + (y + 1)^{2} = 9$, donc centre $(2\,;\,-1)$ et rayon $3$.
+
+</Section>
+
+<Section kind="history">
+
+L'équation du cercle est l'un des premiers exemples de courbe étudiée par la géométrie analytique de René Descartes (*La Géométrie*, 1637) et de Pierre de Fermat, qui relient l'algèbre et la géométrie.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère le centre $(a\,;\,b)$ : attention, dans $(x + 3)^{2}$ on a $a = -3$.
+2. Repère $r^{2}$ au second membre, puis prends la racine carrée.
+3. Pour une équation développée, regroupe les termes en $x$ et en $y$ et **complète les carrés**.
+
+</Section>
+
+<Section kind="applications">
+
+- **Cercle trigonométrique** : $x^{2} + y^{2} = 1$.
+- **Géométrie** : intersection d'une droite et d'un cercle, tangentes.
+- **Jeux vidéo** : zones d'effet circulaires, collisions.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Se tromper de signe pour le centre : $(x + 3)^{2}$ correspond à $a = -3$.
+- Prendre $r^{2}$ pour le rayon : dans $(x-2)^{2} + (y+1)^{2} = 25$, le rayon est $5$.
+- Oublier que $r^{2}$ doit être strictement positif.
+
+</Callout>
+
+</Section>

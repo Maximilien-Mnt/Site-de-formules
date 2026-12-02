@@ -1,0 +1,11 @@
+subject: math
+domain: algebra
+level: 3
+difficulty: 1
+formulas: [intersections-axes]
+kind: numeric
+estimatedMinutes: 1
+answer:
+  value: 3
+  tolerance: 0
+status: draft

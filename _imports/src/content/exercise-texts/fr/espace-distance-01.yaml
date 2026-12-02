@@ -1,0 +1,7 @@
+title: Une distance dans l'espace
+statement: |
+  Dans un repère orthonormé de l'espace, calcule $AB$ pour $A(1\,;\,2\,;\,3)$ et $B(3\,;\,6\,;\,7)$.
+hints:
+  - 'Calcule les trois différences : $2$, $4$, $4$.'
+solution: |
+  $AB = \sqrt{2^{2} + 4^{2} + 4^{2}} = \sqrt{36} = 6$.

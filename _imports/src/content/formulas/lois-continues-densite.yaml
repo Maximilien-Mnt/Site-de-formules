@@ -1,0 +1,23 @@
+subject: math
+domain: probability
+topics: [continuous-distributions, integral, random-variables]
+level: 5
+difficulty: 3
+latex: '\int_{-\infty}^{+\infty} f(t)\,dt = 1 \quad (f \geq 0) \qquad P(a \leq X \leq b) = \int_{a}^{b} f(t)\,dt'
+variants:
+  - id: distribution-function
+    latex: 'F(x) = P(X \leq x) = \int_{-\infty}^{x} f(t)\,dt'
+  - id: expectation
+    latex: 'E(X) = \int_{-\infty}^{+\infty} t\,f(t)\,dt'
+  - id: variance
+    latex: 'V(X) = \int_{-\infty}^{+\infty} \bigl(t - E(X)\bigr)^{2} f(t)\,dt'
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'X' }
+  - { symbol: 't' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+prerequisites: [theoreme-fondamental-analyse, fonction-repartition]
+related: [loi-uniforme-exponentielle, integrale-gaussienne, esperance-variance-discrete]
+confusedWith: []
+status: draft

@@ -1,0 +1,14 @@
+title: Résoudre y' = −3y
+statement: |
+  Quelles sont les solutions de l'équation différentielle $y' = -3y$ ?
+choices:
+  a: '$y(x) = C\,e^{-3x}$'
+  b: '$y(x) = C\,e^{3x}$'
+  c: '$y(x) = -3x + C$'
+  d: '$y(x) = C\,e^{x} - 3$'
+hints:
+  - 'La solution de $y'' = ay$ est $y = Ce^{ax}$.'
+solution: |
+  Ici $a = -3$ et $b = 0$ : $y(x) = Ce^{-3x}$.
+
+  Vérification : $y' = -3Ce^{-3x} = -3y$.

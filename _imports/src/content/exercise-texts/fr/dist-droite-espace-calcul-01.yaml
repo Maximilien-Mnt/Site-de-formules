@@ -1,0 +1,7 @@
+title: Distance à l'axe Oz
+statement: |
+  Calcule la distance du point $P(3\,;\,4\,;\,5)$ à la droite passant par l'origine $O$ et dirigée par $\vec{u}(0\,;\,0\,;\,1)$.
+hints:
+  - 'Calcule $\overrightarrow{OP} \wedge \vec{u}$.'
+solution: |
+  $\overrightarrow{OP} \wedge \vec{u} = (4 \times 1 - 5 \times 0\,;\,5 \times 0 - 3 \times 1\,;\,0) = (4\,;\,-3\,;\,0)$, de norme $5$. Comme $\lVert \vec{u} \rVert = 1$, la distance vaut $5$.

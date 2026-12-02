@@ -1,0 +1,15 @@
+title: Anglais et allemand
+statement: |
+  Dans un groupe de $40$ élèves, chacun apprend au moins une langue parmi l'anglais et l'allemand. $25$ apprennent l'anglais et $20$ apprennent l'allemand.
+  Combien apprennent les deux langues ?
+choices:
+  a: '$5$'
+  b: '$45$'
+  c: '$15$'
+  d: '$20$'
+hints:
+  - 'Utilise $\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert$ avec $\lvert A \cup B \rvert = 40$.'
+solution: |
+  $40 = 25 + 20 - \lvert A \cap B \rvert$ donc $\lvert A \cap B \rvert = 45 - 40 = 5$.
+
+  La réponse b est la somme $25 + 20$, qui compte deux fois les élèves des deux groupes.

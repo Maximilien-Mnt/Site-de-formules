@@ -1,0 +1,9 @@
+title: Le reste de 2^10 modulo 7
+statement: |
+  Quel est le reste de la division de $2^{10}$ par $7$ ?
+hints:
+  - 'Calcule $2^{3} = 8$ et son reste modulo $7$.'
+solution: |
+  $2^{3} = 8 \equiv 1 \pmod{7}$, donc $2^{10} = (2^{3})^{3} \times 2 \equiv 1 \times 2 = 2 \pmod{7}$.
+
+  Vérification : $2^{10} = 1\,024 = 7 \times 146 + 2$.

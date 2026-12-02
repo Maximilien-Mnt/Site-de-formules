@@ -1,0 +1,48 @@
+---
+title: Formules d'addition de la tangente
+summary: tan(x + y) = (tan x + tan y) / (1 − tan x tan y), et de même pour la différence. Avec y = x, on trouve tan 2x = 2 tan x / (1 − tan² x).
+aliases: [tan(a+b), tangente d'une somme, tangente de l'angle double, addition tangente]
+keywords: [tangente, addition, angle double, somme d'angles]
+variableNames:
+  x: Un premier angle
+  y: Un second angle
+variantLabels:
+  difference: Différence
+  double: Angle double
+---
+
+<Section kind="intuition">
+
+On obtient ces formules en divisant $\sin(x + y)$ par $\cos(x + y)$ puis en divisant haut et bas par $\cos x \cos y$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\tan(x + y) = \frac{\tan x + \tan y}{1 - \tan x \tan y} \qquad \tan(x - y) = \frac{\tan x - \tan y}{1 + \tan x \tan y} \qquad \tan 2x = \frac{2\tan x}{1 - \tan^{2} x}
+$$
+
+**Exemples.** $\tan 75^\circ = \tan(45^\circ + 30^\circ) = \dfrac{1 + \frac{\sqrt{3}}{3}}{1 - \frac{\sqrt{3}}{3}} = 2 + \sqrt{3} \approx 3{,}732$. Si $\tan x = \dfrac{1}{2}$ : $\tan 2x = \dfrac{1}{1 - 1/4} = \dfrac{4}{3}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Vérifie que les tangentes existent et que le dénominateur ne s'annule pas.
+2. Remplace les valeurs de $\tan x$ et $\tan y$.
+3. Simplifie (rationalise si besoin).
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Écrire $\tan(x + y) = \tan x + \tan y$ : c'est faux.
+- Se tromper de signe au dénominateur : $1 - \tan x\tan y$ pour la somme.
+- Appliquer la formule quand $\tan x\tan y = 1$ (le dénominateur s'annule : $x + y = \dfrac{\pi}{2}$).
+
+</Callout>
+
+</Section>

@@ -1,0 +1,9 @@
+title: Un prix soldé
+statement: |
+  Un article coûte $80$ €. Il est soldé à $-25\,\%$. Quel est son nouveau prix, en € ?
+hints:
+  - 'Le coefficient multiplicateur est $1 - \dfrac{25}{100} = 0{,}75$.'
+solution: |
+  $80 \times 0{,}75 = 60$ €.
+
+  Vérification : $25\,\%$ de $80$ font $20$, et $80 - 20 = 60$.

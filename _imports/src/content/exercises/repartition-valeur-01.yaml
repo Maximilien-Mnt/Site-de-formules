@@ -1,0 +1,11 @@
+subject: math
+domain: probability
+level: 5
+difficulty: 1
+formulas: [fonction-repartition]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 0.7
+  tolerance: 0
+status: draft

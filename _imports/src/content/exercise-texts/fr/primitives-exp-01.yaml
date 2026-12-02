@@ -1,0 +1,7 @@
+title: Intégrale de eˣ
+statement: |
+  Calcule $\displaystyle\int_{0}^{1} e^{x}\,dx$, arrondie au millième.
+hints:
+  - 'Une primitive de $e^{x}$ est $e^{x}$.'
+solution: |
+  $\displaystyle\int_{0}^{1} e^{x}\,dx = \bigl[e^{x}\bigr]_{0}^{1} = e - 1 \approx 1{,}718$.

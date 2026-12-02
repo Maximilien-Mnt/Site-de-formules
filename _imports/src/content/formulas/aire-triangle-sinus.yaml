@@ -1,0 +1,18 @@
+subject: math
+domain: geometry
+topics: [triangles, area, sine]
+level: 4
+difficulty: 3
+latex: 'A = \dfrac{1}{2}\,a\,b\,\sin C'
+variants:
+  - id: other-angle
+    latex: 'A = \dfrac{1}{2}\,b\,c\,\sin A'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'C' }
+prerequisites: [aire-triangle, trigonometrie-triangle-rectangle]
+related: [loi-des-sinus, formule-heron]
+confusedWith: []
+status: draft

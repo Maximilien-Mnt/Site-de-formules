@@ -1,0 +1,53 @@
+---
+title: Passer de la forme algébrique à la forme trigonométrique
+summary: Pour z = a + bi, le module est ρ = √(a² + b²) et l'argument θ vérifie cos θ = a/ρ et sin θ = b/ρ. On écrit alors z = ρ(cos θ + i sin θ) = ρ e^(iθ).
+aliases: [forme trigonométrique, forme exponentielle, argument d'un complexe, cis, coordonnées polaires]
+keywords: [module, argument, forme polaire, cis, conversion]
+variableNames:
+  z: Un nombre complexe non nul
+  a: La partie réelle
+  b: La partie imaginaire
+  '\rho': Le module de z
+  '\theta': L'argument de z (en radians)
+variantLabels:
+  exponential: Forme exponentielle
+  tangent: Relation avec la tangente
+---
+
+<Section kind="intuition">
+
+Un nombre complexe est un point du plan. On peut le repérer par ses **coordonnées cartésiennes** $(a\,;\,b)$ ou par ses **coordonnées polaires** : la distance $\rho$ à l'origine et l'angle $\theta$ avec l'axe des abscisses.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\rho = \sqrt{a^{2} + b^{2}} \qquad \cos\theta = \frac{a}{\rho} \qquad \sin\theta = \frac{b}{\rho} \qquad z = \rho(\cos\theta + i\sin\theta) = \rho\,e^{i\theta}
+$$
+
+On note aussi $\operatorname{cis}\theta = \cos\theta + i\sin\theta$.
+
+**Exemples.** $z = 1 + i\sqrt{3}$ : $\rho = 2$, $\cos\theta = \tfrac{1}{2}$, $\sin\theta = \tfrac{\sqrt{3}}{2}$, donc $\theta = \tfrac{\pi}{3}$ et $z = 2e^{i\pi/3}$. Pour $-1 + i$ : $\rho = \sqrt{2}$ et $\theta = \tfrac{3\pi}{4}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule $\rho$.
+2. Calcule $\cos\theta$ et $\sin\theta$ ; **les deux** déterminent $\theta$ (et son quadrant).
+3. Écris $z = \rho\,e^{i\theta}$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Utiliser seulement $\tan\theta = \dfrac{b}{a}$ : on perd le quadrant (il faut le signe de $a$).
+- Oublier que $\theta$ est défini à $2\pi$ près.
+- Oublier de mettre $\theta$ en radians dans $e^{i\theta}$.
+
+</Callout>
+
+</Section>

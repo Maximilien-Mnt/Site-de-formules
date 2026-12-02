@@ -1,0 +1,12 @@
+title: Aire latérale d'un prisme
+statement: |
+  Un prisme droit a une base de périmètre $12$ cm et une hauteur de $5$ cm. Quelle est son aire latérale ?
+choices:
+  a: '$60$ cm²'
+  b: '$17$ cm²'
+  c: '$30$ cm²'
+  d: '$120$ cm²'
+hints:
+  - 'L''aire latérale est un grand rectangle : périmètre $\times$ hauteur.'
+solution: |
+  $A_{\text{lat}} = P_{\text{base}} \times h = 12 \times 5 = 60$ cm².

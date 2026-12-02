@@ -1,0 +1,11 @@
+subject: math
+domain: arithmetic
+level: 3
+difficulty: 2
+formulas: [operations-fractions]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 0.8333
+  tolerance: 0.001
+status: draft

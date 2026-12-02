@@ -1,0 +1,19 @@
+subject: math
+domain: geometry
+topics: [triangles, area]
+level: 4
+difficulty: 3
+latex: 'A = \sqrt{p\,(p - a)\,(p - b)\,(p - c)} \quad\text{avec}\quad p = \dfrac{a + b + c}{2}'
+variants:
+  - id: semi-perimeter
+    latex: 'p = \dfrac{a + b + c}{2}'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+  - { symbol: 'p' }
+prerequisites: [aire-triangle]
+related: [aire-triangle-sinus, loi-des-cosinus]
+confusedWith: []
+status: draft

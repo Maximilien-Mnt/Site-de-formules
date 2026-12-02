@@ -1,0 +1,7 @@
+title: Un point de la droite
+statement: |
+  Une droite passe par $A(1\,;\,2\,;\,3)$ et a pour vecteur directeur $\vec{u}(2\,;\,-1\,;\,4)$. Quelle est la cote $z$ du point obtenu pour $k = 2$ ?
+hints:
+  - '$z = z_{A} + k\,z_{u}$.'
+solution: |
+  $z = 3 + 2 \times 4 = 11$ (le point est $(5\,;\,0\,;\,11)$).

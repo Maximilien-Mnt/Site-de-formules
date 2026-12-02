@@ -1,0 +1,72 @@
+---
+title: Module et conjugué d'un nombre complexe
+summary: Le module du nombre complexe a + ib est la distance de son point à l'origine. Son carré vaut z fois son conjugué, ce qui permet de calculer des inverses.
+aliases: [module d'un nombre complexe, conjugué, inverse d'un complexe, forme algébrique, nombre complexe]
+keywords: [complexe, module, conjugué, inverse, plan complexe]
+variableNames:
+  z: Un nombre complexe a + ib
+  a: La partie réelle de z
+  b: La partie imaginaire de z
+  '\bar{z}': Le conjugué de z (a − ib)
+  'z^{\prime}': Un autre nombre complexe
+variantLabels:
+  inverse: Inverse
+  product: Module d'un produit
+  triangle-inequality: Inégalité triangulaire
+---
+
+<Section kind="intuition">
+
+Un nombre complexe $z = a + ib$ est un point $(a\,;\,b)$ du plan. Son **module** est la distance de ce point à l'origine : c'est la « taille » du nombre. Son **conjugué** est le symétrique du point par rapport à l'axe des abscisses.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour $z = a + ib$, avec $a$ et $b$ réels, on pose $\bar{z} = a - ib$. Alors :
+
+$$
+\lvert z \rvert = \sqrt{a^{2} + b^{2}} \qquad z\,\bar{z} = a^{2} + b^{2} = \lvert z \rvert^{2}
+$$
+
+**Exemple.** $z = 3 + 4i$ : $\lvert z \rvert = \sqrt{9 + 16} = 5$ et $z\bar{z} = (3 + 4i)(3 - 4i) = 9 + 16 = 25$.
+
+**Inverse.** Si $z \neq 0$, $\dfrac{1}{z} = \dfrac{\bar{z}}{\lvert z \rvert^{2}}$. Par exemple $\dfrac{1}{3 + 4i} = \dfrac{3 - 4i}{25}$ et $\dfrac{1}{1 + i} = \dfrac{1 - i}{2}$.
+
+**Propriétés.** $\lvert z\,z' \rvert = \lvert z \rvert\,\lvert z' \rvert$ et $\lvert z + z' \rvert \leq \lvert z \rvert + \lvert z' \rvert$.
+
+</Section>
+
+<Section kind="history">
+
+Caspar Wessel (1799) et Jean-Robert Argand (1806) représentent les nombres complexes par des points d'un plan. Le mot « module » est introduit au début du XIXe siècle, et le plan des nombres complexes est souvent appelé plan d'Argand.
+
+</Section>
+
+<Section kind="methods">
+
+1. **Module** : calcule $\sqrt{a^{2} + b^{2}}$ (comme la distance de $O$ à $M(a\,;\,b)$).
+2. **Quotient** : multiplie numérateur et dénominateur par le **conjugué du dénominateur**, puis développe.
+3. **Vérification** : $z \times \dfrac{1}{z}$ doit valoir $1$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Électricité** : impédance et amplitude d'un signal sinusoïdal.
+- **Géométrie** : distances dans le plan : $AB = \lvert z_{B} - z_{A} \rvert$.
+- **Traitement du signal** : amplitude d'une onde.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier la racine carrée : $\lvert z \rvert = \sqrt{a^{2} + b^{2}}$.
+- Inclure le $i$ dans la partie imaginaire : pour $z = 3 + 4i$, la partie imaginaire est $4$, pas $4i$.
+- Croire que $\lvert z + z' \rvert = \lvert z \rvert + \lvert z' \rvert$ : seule l'inégalité est vraie.
+
+</Callout>
+
+</Section>

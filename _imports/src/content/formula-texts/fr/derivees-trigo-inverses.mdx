@@ -1,0 +1,45 @@
+---
+title: Dérivées des fonctions trigonométriques réciproques
+summary: arcsin et arccos se dérivent en ±1/√(1 − x²) sur ]−1 ; 1[, et arctan en 1/(1 + x²) sur ℝ.
+aliases: [arcsin, arccos, arctan, dérivée de arctan, fonctions réciproques, sin moins un]
+keywords: [arcsin, arccos, arctan, dérivée, fonction réciproque]
+variableNames:
+  x: La variable (dans ]−1 ; 1[ pour arcsin et arccos)
+---
+
+<Section kind="intuition">
+
+La dérivée d'une fonction réciproque se déduit de celle de la fonction : si $y = \sin x$, alors $\dfrac{dx}{dy} = \dfrac{1}{\cos x}$, et $\cos x = \sqrt{1 - \sin^{2} x} = \sqrt{1 - y^{2}}$.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+(\arcsin x)' = \frac{1}{\sqrt{1 - x^{2}}} \quad (\arccos x)' = -\frac{1}{\sqrt{1 - x^{2}}} \quad (\arctan x)' = \frac{1}{1 + x^{2}}
+$$
+
+$\arcsin$ et $\arccos$ sont dérivables sur $]-1\,;\,1[$ (pas en $\pm 1$), $\arctan$ sur $\mathbb{R}$.
+
+**Exemples.** $(\arctan x)'$ en $x = 1$ vaut $\dfrac{1}{2}$ ; $(\arcsin x)'$ en $x = 0$ vaut $1$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Identifie la fonction réciproque et son domaine.
+2. Applique la formule, avec la règle de composition si l'argument n'est pas $x$ : $(\arctan u)' = \dfrac{u'}{1 + u^{2}}$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier le signe moins pour $\arccos$.
+- Confondre $\arcsin x$ et $\dfrac{1}{\sin x}$ (l'inverse du sinus est la cosécante).
+- Dériver en $x = \pm 1$ pour $\arcsin$ : la dérivée n'existe pas.
+
+</Callout>
+
+</Section>

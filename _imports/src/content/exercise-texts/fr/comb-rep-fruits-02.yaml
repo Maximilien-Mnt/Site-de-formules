@@ -1,0 +1,12 @@
+title: Un panier de fruits
+statement: |
+  On compose un panier de $4$ fruits choisis parmi $3$ types (pommes, poires, oranges), avec répétition, sans tenir compte de l'ordre. Combien de paniers différents ?
+choices:
+  a: '$15$'
+  b: '$81$'
+  c: '$12$'
+  d: '$4$'
+hints:
+  - 'Calcule $\dbinom{3 + 4 - 1}{4}$.'
+solution: |
+  $D_{3}^{4} = \dbinom{6}{4} = 15$. La réponse b est $3^{4}$ (l'ordre compterait).

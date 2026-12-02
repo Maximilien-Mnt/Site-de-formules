@@ -1,0 +1,14 @@
+title: Argument d'une puissance
+statement: |
+  Un nombre complexe $z$ a pour argument $\dfrac{\pi}{6}$. Quel est un argument de $z^{3}$ ?
+choices:
+  a: '$\dfrac{\pi}{2}$'
+  b: '$\dfrac{\pi}{18}$'
+  c: '$\dfrac{2\pi}{3}$'
+  d: '$\dfrac{\pi}{6}$'
+hints:
+  - 'L''argument d''une puissance $n$ est $n$ fois l''argument.'
+solution: |
+  $\arg(z^{3}) = 3 \times \dfrac{\pi}{6} = \dfrac{\pi}{2}$.
+
+  La réponse b divise par $3$ au lieu de multiplier.

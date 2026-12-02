@@ -1,0 +1,19 @@
+subject: math
+domain: geometry
+topics: [triangles, area, vectors]
+level: 5
+difficulty: 3
+latex: 'A = \dfrac{1}{2}\,\bigl\lvert \det\bigl(\overrightarrow{AB},\,\overrightarrow{AC}\bigr) \bigr\rvert'
+variants:
+  - id: cross-product
+    latex: 'A = \dfrac{1}{2}\,\bigl\lVert \overrightarrow{AB} \wedge \overrightarrow{AC} \bigr\rVert'
+  - id: shoelace
+    latex: 'A = \dfrac{1}{2}\,\bigl\lvert x_{A}(y_{B} - y_{C}) + x_{B}(y_{C} - y_{A}) + x_{C}(y_{A} - y_{B}) \bigr\rvert'
+variables:
+  - { symbol: 'A' }
+  - { symbol: '\overrightarrow{AB}' }
+  - { symbol: '\overrightarrow{AC}' }
+prerequisites: [determinant-inverse-2x2, vecteur-coordonnees-norme]
+related: [aire-triangle-sinus, formule-heron, colinearite-vecteurs]
+confusedWith: []
+status: draft

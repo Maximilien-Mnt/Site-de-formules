@@ -1,0 +1,14 @@
+subject: math
+domain: algebra
+topics: [functions, graphs]
+level: 3
+difficulty: 1
+latex: 'C_{f} \cap Ox : f(x) = 0 \qquad C_{f} \cap Oy : \bigl(0\,;\,f(0)\bigr)'
+variants: []
+variables:
+  - { symbol: 'f' }
+  - { symbol: 'x' }
+prerequisites: [fonction-affine]
+related: [equation-premier-degre, discriminant-trinome]
+confusedWith: []
+status: draft

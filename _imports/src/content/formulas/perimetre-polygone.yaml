@@ -1,0 +1,22 @@
+subject: math
+domain: geometry
+topics: [polygons, perimeter]
+level: 1
+difficulty: 1
+latex: 'P = a_{1} + a_{2} + \dots + a_{n}'
+variants:
+  - id: triangle
+    latex: 'P = a + b + c'
+  - id: regular
+    latex: 'P = n \times c'
+variables:
+  - { symbol: 'P' }
+  - { symbol: 'a_{1}' }
+  - { symbol: 'n' }
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'c' }
+prerequisites: []
+related: [perimetre-rectangle, perimetre-cercle]
+confusedWith: []
+status: draft

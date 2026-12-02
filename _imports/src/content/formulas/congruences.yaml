@@ -1,0 +1,23 @@
+subject: math
+domain: number-theory
+topics: [congruences, division]
+level: 5
+difficulty: 3
+originYear: 1801 # approximatif : Gauss, Disquisitiones Arithmeticae
+latex: 'a \equiv b \pmod{n} \iff n \mid (a - b)'
+variants:
+  - id: compatibility
+    latex: 'a \equiv b \ \text{et}\ c \equiv d \Rightarrow a + c \equiv b + d \ \text{et}\ a\,c \equiv b\,d \pmod{n}'
+  - id: power
+    latex: 'a \equiv b \pmod{n} \Rightarrow a^{k} \equiv b^{k} \pmod{n}'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+  - { symbol: 'n' }
+  - { symbol: 'c' }
+  - { symbol: 'd' }
+  - { symbol: 'k' }
+prerequisites: [division-euclidienne]
+related: [pgcd-euclide, identite-bezout]
+confusedWith: []
+status: draft

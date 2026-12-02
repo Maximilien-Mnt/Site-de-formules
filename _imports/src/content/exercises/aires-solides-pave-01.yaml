@@ -1,0 +1,12 @@
+subject: math
+domain: geometry
+level: 3
+difficulty: 2
+formulas: [aires-solides]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 94
+  tolerance: 0
+  unit: cm²
+status: draft

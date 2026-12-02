@@ -1,0 +1,74 @@
+---
+title: Équation différentielle y' = ay + b
+summary: Les solutions de y' = ay + b sont les fonctions C·e^(ax) − b/a, où la constante C est fixée par une condition initiale.
+aliases: [équation différentielle, y' = ay + b, croissance exponentielle, refroidissement, condition initiale]
+keywords: [équation différentielle, exponentielle, condition initiale, modèle, constante]
+variableNames:
+  y: La fonction inconnue de x
+  a: Un réel non nul
+  b: Un réel
+  C: Une constante déterminée par la condition initiale
+  x: La variable (souvent le temps)
+variantLabels:
+  homogeneous: Cas b = 0
+  initial-condition: Constante avec y(0)
+---
+
+<Section kind="intuition">
+
+Quand la **vitesse de variation** d'une quantité est proportionnelle à la quantité elle-même ($y' = ay$), on obtient une exponentielle : plus il y en a, plus ça varie vite (ou plus ça diminue vite, si $a < 0$). Le terme $b$ ajoute un apport constant.
+
+</Section>
+
+<Section kind="explanation">
+
+Pour $a \neq 0$, les solutions de $y' = ay + b$ sont les fonctions :
+
+$$
+y(x) = C\,e^{ax} - \frac{b}{a} \qquad (C \in \mathbb{R})
+$$
+
+Avec une **condition initiale** $y(0) = y_{0}$ : $C = y_{0} + \dfrac{b}{a}$.
+
+**Exemple 1.** $y' = 2y$ et $y(0) = 3$ : $y(x) = 3e^{2x}$ et $y(1) = 3e^{2} \approx 22{,}17$.
+
+**Exemple 2.** $y' = -0{,}5y + 1$ et $y(0) = 0$ : $C = 0 + \dfrac{1}{-0{,}5} = -2$, donc $y(x) = -2e^{-0{,}5x} + 2$. La solution tend vers $2$ quand $x \to +\infty$ (le « régime stable »).
+
+**Vérification.** Si $y = Ce^{ax} - \dfrac{b}{a}$, alors $y' = aCe^{ax}$ et $ay + b = aCe^{ax} - b + b = aCe^{ax}$ : l'égalité est bien vérifiée.
+
+</Section>
+
+<Section kind="history">
+
+Isaac Newton étudie le refroidissement d'un corps vers 1701 : sa vitesse de refroidissement est proportionnelle à l'écart de température avec le milieu, ce qui conduit à une équation de ce type. Les équations différentielles sont au cœur du calcul différentiel de Newton et de Leibniz.
+
+</Section>
+
+<Section kind="methods">
+
+1. Mets l'équation sous la forme $y' = ay + b$.
+2. Écris la solution générale $y = Ce^{ax} - \dfrac{b}{a}$.
+3. Utilise la **condition initiale** pour trouver $C$.
+4. Vérifie en dérivant.
+
+</Section>
+
+<Section kind="applications">
+
+- **Refroidissement** (loi de Newton), charge d'un condensateur.
+- **Population** avec apport ou prélèvement constants.
+- **Pharmacocinétique** : concentration d'un médicament dans le sang.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier le terme $-\dfrac{b}{a}$ (la solution constante).
+- Se tromper de signe de $a$ : $a < 0$ donne une décroissance vers $-\dfrac{b}{a}$.
+- Oublier la constante $C$ ou la calculer sans la condition initiale.
+
+</Callout>
+
+</Section>

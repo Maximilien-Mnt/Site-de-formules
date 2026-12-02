@@ -1,0 +1,12 @@
+title: Un écart type autour de la moyenne
+statement: |
+  Pour une loi normale, quel pourcentage des valeurs se situe à moins d'**un** écart type de la moyenne ?
+choices:
+  a: 'Environ $68\,\%$'
+  b: 'Environ $95\,\%$'
+  c: 'Environ $99{,}7\,\%$'
+  d: 'Environ $50\,\%$'
+hints:
+  - 'Les trois pourcentages sont $68$, $95$ et $99{,}7$ pour $1$, $2$ et $3$ écarts types.'
+solution: |
+  À moins de $1\sigma$ : environ $68\,\%$. À moins de $2\sigma$ : $95\,\%$. À moins de $3\sigma$ : $99{,}7\,\%$.

@@ -1,0 +1,19 @@
+subject: math
+domain: trigonometry
+topics: [trigonometry, tangent, sine, cosine]
+level: 4
+difficulty: 2
+latex: '\tan x = \dfrac{\sin x}{\cos x} \qquad \cot x = \dfrac{\cos x}{\sin x} = \dfrac{1}{\tan x}'
+variants:
+  - id: cos-squared
+    latex: '\cos^{2} x = \dfrac{1}{1 + \tan^{2} x}'
+  - id: sin-squared
+    latex: '\sin^{2} x = \dfrac{\tan^{2} x}{1 + \tan^{2} x}'
+  - id: secant-cosecant
+    latex: '\sec x = \dfrac{1}{\cos x} \qquad \operatorname{cosec} x = \dfrac{1}{\sin x}'
+variables:
+  - { symbol: 'x' }
+prerequisites: [identite-trigonometrique, trigonometrie-triangle-rectangle]
+related: [formules-addition-tangente, formules-angle-moitie]
+confusedWith: []
+status: draft

@@ -1,0 +1,8 @@
+title: Aire d'un losange
+statement: |
+  Un losange a des diagonales de $10$ cm et de $6$ cm.
+  Calcule son aire, en cm².
+hints:
+  - 'Multiplie les diagonales puis divise par $2$.'
+solution: |
+  $A = \dfrac{10 \times 6}{2} = 30$ cm².

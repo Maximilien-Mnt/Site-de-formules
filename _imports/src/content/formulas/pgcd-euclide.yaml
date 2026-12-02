@@ -1,0 +1,19 @@
+subject: math
+domain: number-theory
+topics: [gcd, division]
+level: 4
+difficulty: 2
+originYear: -300 # approximatif : Éléments d'Euclide, livre VII
+latex: '\gcd(a,\,b) = \gcd(b,\ a \bmod b)'
+variants:
+  - id: stop
+    latex: '\gcd(a,\,0) = a'
+  - id: lcm
+    latex: '\gcd(a,\,b) \times \operatorname{ppcm}(a,\,b) = a \times b'
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+prerequisites: [division-euclidienne]
+related: [identite-bezout, congruences]
+confusedWith: []
+status: draft

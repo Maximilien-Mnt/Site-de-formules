@@ -1,0 +1,54 @@
+---
+title: Lois continues et densité de probabilité
+summary: Une densité est une fonction positive d'intégrale 1. La probabilité d'un intervalle est l'aire sous la courbe. Espérance et variance sont des intégrales.
+aliases: [densité de probabilité, loi continue, loi à densité, probabilité par intégrale, espérance continue]
+keywords: [densité, intégrale, probabilité, loi continue, espérance, variance]
+variableNames:
+  f: La densité de probabilité
+  X: Une variable aléatoire continue
+  t: La variable d'intégration
+  a: Borne inférieure de l'intervalle
+  b: Borne supérieure de l'intervalle
+variantLabels:
+  distribution-function: Fonction de répartition
+  expectation: Espérance
+  variance: Variance
+---
+
+<Section kind="intuition">
+
+Pour une variable qui prend **toutes** les valeurs d'un intervalle (une durée, une taille), on ne donne pas la probabilité de chaque valeur (elle est nulle) mais celle d'un intervalle : c'est l'**aire** sous la courbe de la densité entre les deux bornes. L'aire totale vaut $1$.
+
+</Section>
+
+<Section kind="explanation">
+
+$f$ est une densité si $f \geq 0$ et $\displaystyle\int_{-\infty}^{+\infty} f(t)\,dt = 1$. Alors :
+
+$$
+P(a \leq X \leq b) = \int_{a}^{b} f(t)\,dt \qquad F(x) = \int_{-\infty}^{x} f(t)\,dt \qquad E(X) = \int t\,f(t)\,dt \qquad V(X) = \int \bigl(t - E(X)\bigr)^{2} f(t)\,dt
+$$
+
+**Exemple.** $f(t) = 2t$ sur $[0\,;\,1]$ (nulle ailleurs) : $\displaystyle\int_{0}^{1} 2t\,dt = 1$. $P(0{,}5 \leq X \leq 1) = 1 - 0{,}25 = 0{,}75$ et $E(X) = \displaystyle\int_{0}^{1} 2t^{2}\,dt = \dfrac{2}{3}$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Vérifie que $f \geq 0$ et que l'aire totale vaut $1$.
+2. Pour une probabilité, intègre $f$ entre les bornes.
+3. Pour $E(X)$ et $V(X)$, intègre $t\,f(t)$ et $(t - E)^{2} f(t)$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Croire que $f(t)$ est une probabilité (elle peut dépasser $1$).
+- Oublier que $P(X = a) = 0$ pour une loi continue.
+- Ne pas vérifier que l'intégrale totale vaut $1$.
+
+</Callout>
+
+</Section>

@@ -1,0 +1,19 @@
+subject: math
+domain: discrete
+topics: [sums, induction]
+level: 4
+difficulty: 3
+originYear: -225 # approximatif : Archimède, Sur les spirales
+latex: '1^{2} + 2^{2} + \dots + n^{2} = \dfrac{n(n + 1)(2n + 1)}{6}'
+variants:
+  - id: sigma
+    latex: '\sum_{k=1}^{n} k^{2} = \dfrac{n(n + 1)(2n + 1)}{6}'
+  - id: cubes
+    latex: '\sum_{k=1}^{n} k^{3} = \left(\dfrac{n(n + 1)}{2}\right)^{2}'
+variables:
+  - { symbol: 'n' }
+  - { symbol: 'k' }
+prerequisites: [somme-premiers-entiers]
+related: [suite-arithmetique]
+confusedWith: []
+status: draft

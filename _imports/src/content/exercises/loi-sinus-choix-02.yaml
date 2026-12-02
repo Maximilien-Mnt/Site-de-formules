@@ -1,0 +1,10 @@
+subject: math
+domain: trigonometry
+level: 4
+difficulty: 3
+formulas: [loi-des-sinus, loi-des-cosinus]
+kind: qcm
+estimatedMinutes: 3
+choices: [a, b, c, d]
+correct: [c]
+status: draft

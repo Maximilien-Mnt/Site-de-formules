@@ -1,0 +1,14 @@
+title: Multiplier deux fractions
+statement: |
+  Que vaut $\dfrac{2}{3} \times \dfrac{3}{4}$ ?
+choices:
+  a: '$\dfrac{1}{2}$'
+  b: '$\dfrac{5}{7}$'
+  c: '$\dfrac{6}{7}$'
+  d: '$\dfrac{8}{9}$'
+hints:
+  - 'Multiplie les numérateurs entre eux, et les dénominateurs entre eux. Simplifie.'
+solution: |
+  $\dfrac{2}{3} \times \dfrac{3}{4} = \dfrac{2 \times 3}{3 \times 4} = \dfrac{6}{12} = \dfrac{1}{2}$.
+
+  Les réponses b et c additionnent au lieu de multiplier.

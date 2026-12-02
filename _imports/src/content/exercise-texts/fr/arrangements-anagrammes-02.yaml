@@ -1,0 +1,14 @@
+title: Anagrammes de MATHS
+statement: |
+  Combien d'anagrammes (avec ou sans sens) peut-on former avec les $5$ lettres distinctes du mot MATHS ?
+choices:
+  a: '$120$'
+  b: '$25$'
+  c: '$5$'
+  d: '$3\,125$'
+hints:
+  - 'Il y a $5$ choix pour la première lettre, puis $4$, etc.'
+solution: |
+  $5! = 5 \times 4 \times 3 \times 2 \times 1 = 120$.
+
+  La réponse d est $5^{5}$ : elle compterait des listes où une lettre pourrait être utilisée plusieurs fois.

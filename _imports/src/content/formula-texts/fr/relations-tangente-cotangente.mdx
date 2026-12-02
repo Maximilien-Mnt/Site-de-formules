@@ -1,0 +1,49 @@
+---
+title: Tangente, cotangente, sécante et cosécante
+summary: tan x = sin x / cos x, cot x = cos x / sin x, et 1 + tan² x = 1 / cos² x. La sécante et la cosécante sont les inverses du cosinus et du sinus.
+aliases: [tangente, cotangente, sécante, cosécante, 1+tan², cotan]
+keywords: [tangente, cotangente, sécante, cosécante, rapports trigonométriques]
+variableNames:
+  x: Un angle (là où les expressions sont définies)
+variantLabels:
+  cos-squared: Cosinus carré avec tan
+  sin-squared: Sinus carré avec tan
+  secant-cosecant: Sécante et cosécante
+---
+
+<Section kind="intuition">
+
+La tangente est la pente : « sinus sur cosinus », c'est la hauteur divisée par la largeur sur le cercle trigonométrique. La cotangente est la pente vue de l'autre côté.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\tan x = \frac{\sin x}{\cos x} \qquad \cot x = \frac{\cos x}{\sin x} = \frac{1}{\tan x} \qquad \cos^{2} x = \frac{1}{1 + \tan^{2} x} \qquad \sin^{2} x = \frac{\tan^{2} x}{1 + \tan^{2} x}
+$$
+
+Sécante et cosécante : $\sec x = \dfrac{1}{\cos x}$ et $\operatorname{cosec} x = \dfrac{1}{\sin x}$.
+
+**Exemple.** Si $\tan x = \dfrac{3}{4}$ et $x$ est aigu : $\cos^{2} x = \dfrac{1}{1 + 9/16} = \dfrac{16}{25}$, donc $\cos x = \dfrac{4}{5} = 0{,}8$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Pour passer de $\tan$ à $\cos$ : utilise $\cos^{2} x = \dfrac{1}{1 + \tan^{2} x}$, puis choisis le signe selon le quadrant.
+2. Vérifie que $\cos x \neq 0$ (pour $\tan$) et $\sin x \neq 0$ (pour $\cot$).
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Oublier le **signe** de $\cos x$ en prenant la racine carrée.
+- Confondre $\cot x$ ($\dfrac{1}{\tan x}$) et $\tan^{-1} x$ ($\arctan x$).
+- Diviser par $\cos x$ quand il s'annule ($x = \dfrac{\pi}{2}$).
+
+</Callout>
+
+</Section>

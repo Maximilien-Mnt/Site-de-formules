@@ -1,0 +1,49 @@
+---
+title: Fonction de répartition d'une variable discrète
+summary: La fonction de répartition F(x) = P(X ≤ x) cumule les probabilités des valeurs inférieures ou égales à x. Elle permet de calculer P(a < X ≤ b) = F(b) − F(a).
+aliases: [fonction de répartition, probabilité cumulée, P(X inférieur ou égal à x), loi cumulée]
+keywords: [répartition, cumul, probabilité, loi discrète, escalier]
+variableNames:
+  F: La fonction de répartition
+  X: Une variable aléatoire discrète
+  x: Un réel
+  'x_{i}': Une valeur prise par X
+variantLabels:
+  interval: Probabilité d'un intervalle
+---
+
+<Section kind="intuition">
+
+La fonction de répartition répond à « quelle est la probabilité d'obtenir **au plus** $x$ ? ». On additionne les probabilités des valeurs jusqu'à $x$ : $F$ ne fait que **monter**, de $0$ à $1$, par paliers.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+F(x) = P(X \leq x) = \sum_{x_{i} \leq x} P(X = x_{i}) \qquad P(a < X \leq b) = F(b) - F(a)
+$$
+
+**Exemple.** $P(X = 1) = 0{,}2$, $P(X = 2) = 0{,}5$, $P(X = 3) = 0{,}3$ : $F(1) = 0{,}2$, $F(2) = 0{,}7$, $F(3) = 1$. Alors $P(1 < X \leq 3) = F(3) - F(1) = 0{,}8$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Range les valeurs par ordre croissant.
+2. Cumule les probabilités pour obtenir $F$.
+3. Pour un intervalle $]a\,;\,b]$, soustrais $F(a)$ à $F(b)$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Confondre $P(X = x)$ et $P(X \leq x)$.
+- Oublier que l'intervalle est ouvert en $a$ et fermé en $b$ : $P(a \leq X \leq b)$ s'écrit autrement.
+- Une fonction de répartition ne peut jamais **décroître**.
+
+</Callout>
+
+</Section>

@@ -1,0 +1,10 @@
+subject: math
+domain: trigonometry
+level: 4
+difficulty: 1
+formulas: [relations-tangente-cotangente]
+kind: qcm
+estimatedMinutes: 1
+choices: [a, b, c, d]
+correct: [a]
+status: draft

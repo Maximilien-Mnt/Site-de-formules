@@ -1,0 +1,49 @@
+---
+title: Continuité et dérivabilité en un point
+summary: f est continue en a si les limites à gauche et à droite existent et valent f(a). Elle est dérivable en a si les dérivées à gauche et à droite sont égales.
+aliases: [continuité, dérivabilité, limite à gauche, limite à droite, fonction définie par morceaux, point anguleux]
+keywords: [continuité, dérivabilité, limite, fonction par morceaux, point anguleux]
+variableNames:
+  f: La fonction étudiée
+  a: Le point étudié
+variantLabels:
+  differentiable: Dérivabilité
+---
+
+<Section kind="intuition">
+
+Une fonction est **continue** si on peut tracer sa courbe « sans lever le crayon ». Elle est **dérivable** si, en plus, la courbe n'a pas de pointe : les tangentes à gauche et à droite coïncident.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+f \text{ continue en } a \iff \lim_{x \to a^{-}} f(x) = \lim_{x \to a^{+}} f(x) = f(a)
+$$
+
+$f$ est dérivable en $a$ si les nombres dérivés à gauche et à droite existent et sont égaux. **Dérivable $\Rightarrow$ continue**, mais pas l'inverse : $\lvert x \rvert$ est continue en $0$ et non dérivable (pointe).
+
+**Exemple.** $f(x) = 3x - 1$ si $x < 2$ et $f(x) = ax - 3$ si $x \geq 2$ : la continuité en $2$ impose $3 \times 2 - 1 = 2a - 3$, donc $a = 4$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calcule la limite à gauche, la limite à droite et $f(a)$.
+2. Compare les trois valeurs : continuité si elles sont égales.
+3. Pour la dérivabilité, compare les pentes des deux morceaux en $a$.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Croire que continue entraîne dérivable.
+- Oublier de comparer avec $f(a)$ (valeur en $a$ elle-même).
+- Dériver chaque morceau sans vérifier d'abord la continuité.
+
+</Callout>
+
+</Section>

@@ -1,0 +1,19 @@
+subject: math
+domain: geometry
+topics: [rhombus, area]
+level: 3
+difficulty: 1
+latex: 'A = \dfrac{D \times d}{2}'
+variants:
+  - id: side-height
+    latex: 'A = c \times h'
+variables:
+  - { symbol: 'A' }
+  - { symbol: 'D' }
+  - { symbol: 'd' }
+  - { symbol: 'c' }
+  - { symbol: 'h' }
+prerequisites: [aire-triangle]
+related: [aire-parallelogramme]
+confusedWith: []
+status: draft

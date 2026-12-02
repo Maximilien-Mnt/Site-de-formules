@@ -1,0 +1,7 @@
+title: Un point de la droite
+statement: |
+  Le point $M(2\,;\,y)$ est sur la droite d'équation $3x + 2y - 12 = 0$. Calcule $y$.
+hints:
+  - 'Remplace $x$ par $2$ dans l''équation.'
+solution: |
+  $3 \times 2 + 2y - 12 = 0$, donc $2y = 6$ et $y = 3$.

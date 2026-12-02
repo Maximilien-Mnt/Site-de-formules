@@ -1,0 +1,15 @@
+title: La somme des fréquences
+statement: |
+  Dans une série statistique, on additionne les fréquences (en écriture décimale) de **toutes** les valeurs.
+  Que trouve-t-on ?
+choices:
+  a: '$1$'
+  b: '$100$'
+  c: '$0$'
+  d: 'Cela dépend de la série.'
+hints:
+  - 'Toutes les valeurs ensemble représentent l''effectif total.'
+solution: |
+  Les effectifs de toutes les valeurs ont pour somme $N$, donc la somme des fréquences est $\dfrac{N}{N} = 1$ : la réponse **a**.
+
+  En pourcentage, on trouverait $100\,\%$.

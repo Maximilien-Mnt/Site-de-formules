@@ -1,0 +1,14 @@
+title: Les racines
+statement: |
+  Quelles sont les solutions de $x^{2} + 4x - 5 = 0$ ?
+choices:
+  a: '$1$ et $-5$'
+  b: '$-1$ et $5$'
+  c: '$5$ et $1$'
+  d: '$-2$ et $3$'
+hints:
+  - 'Utilise $x = \dfrac{-b'' \pm \sqrt{\Delta''}}{a}$ avec $b'' = 2$ et $\Delta'' = 9$.'
+solution: |
+  $x = \dfrac{-2 \pm 3}{1}$ donne $1$ et $-5$.
+
+  Vérification : $1 + (-5) = -4 = -b/a$ et $1 \times (-5) = -5 = c/a$.

@@ -1,0 +1,12 @@
+title: Le cosinus de 45°
+statement: |
+  Quelle est la valeur exacte de $\cos\dfrac{\pi}{4}$ ?
+choices:
+  a: '$\dfrac{1}{2}$'
+  b: '$\dfrac{\sqrt{2}}{2}$'
+  c: '$\dfrac{\sqrt{3}}{2}$'
+  d: '$1$'
+hints:
+  - 'Dans un triangle rectangle isocèle, $\cos 45^\circ = \sin 45^\circ$ et $\cos^{2} + \sin^{2} = 1$.'
+solution: |
+  Comme $\cos 45^\circ = \sin 45^\circ$ et $\cos^{2} 45^\circ + \sin^{2} 45^\circ = 1$, on a $2\cos^{2} 45^\circ = 1$, donc $\cos 45^\circ = \dfrac{1}{\sqrt{2}} = \dfrac{\sqrt{2}}{2}$.

@@ -1,0 +1,48 @@
+---
+title: Règle des trois sigmas (loi normale)
+summary: Pour une loi normale, environ 68 % des valeurs sont à moins d'un écart type de la moyenne, 95 % à moins de deux et 99,7 % à moins de trois.
+aliases: [règle 68-95-99.7, loi normale, trois sigmas, intervalle à 95 %, écart type et moyenne]
+keywords: [loi normale, écart type, 95 %, 68 %, '99,7 %', intervalle]
+variableNames:
+  X: Une variable qui suit la loi normale
+  '\mu': La moyenne de la loi
+  '\sigma': L'écart type de la loi
+---
+
+<Section kind="intuition">
+
+La courbe en cloche de la loi normale est très concentrée autour de sa moyenne : presque toutes les valeurs sont à moins de **trois écarts types** de $\mu$. Cette règle permet d'estimer vite une probabilité sans calcul d'intégrale.
+
+</Section>
+
+<Section kind="explanation">
+
+Si $X$ suit la loi normale de moyenne $\mu$ et d'écart type $\sigma$ :
+
+$$
+P(\mu - \sigma < X < \mu + \sigma) \approx 68\,\% \qquad P(\mu - 2\sigma < X < \mu + 2\sigma) \approx 95\,\% \qquad P(\mu - 3\sigma < X < \mu + 3\sigma) \approx 99{,}7\,\%
+$$
+
+**Exemple.** Un test de QI a pour moyenne $100$ et pour écart type $15$ : environ $95\,\%$ des personnes ont un QI entre $70$ et $130$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Repère $\mu$ et $\sigma$.
+2. Calcule les bornes $\mu \pm k\sigma$ pour $k = 1, 2, 3$.
+3. Lis le pourcentage correspondant.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Appliquer la règle à une loi qui n'est pas normale.
+- Confondre $\sigma$ (écart type) et $\sigma^{2}$ (variance).
+- Prendre $95\,\%$ pour **un** écart type (c'est pour **deux**).
+
+</Callout>
+
+</Section>

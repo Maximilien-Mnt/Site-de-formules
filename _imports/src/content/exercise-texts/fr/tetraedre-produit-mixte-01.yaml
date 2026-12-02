@@ -1,0 +1,7 @@
+title: Volume du tétraèdre unité
+statement: |
+  On donne $A(0\,;\,0\,;\,0)$, $B(1\,;\,0\,;\,0)$, $C(0\,;\,1\,;\,0)$ et $D(0\,;\,0\,;\,1)$. Calcule le volume du tétraèdre $ABCD$ (valeur décimale).
+hints:
+  - 'Le produit mixte $\overrightarrow{AB} \cdot (\overrightarrow{AC} \wedge \overrightarrow{AD})$ vaut $1$.'
+solution: |
+  $\overrightarrow{AC} \wedge \overrightarrow{AD} = (1, 0, 0)$, donc le produit mixte vaut $1$ et $V = \dfrac{1}{6} \approx 0{,}1667$.

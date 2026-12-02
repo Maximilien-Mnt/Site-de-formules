@@ -1,0 +1,7 @@
+title: La somme des carrés de 1 à 10
+statement: |
+  Calcule $1^{2} + 2^{2} + 3^{2} + \dots + 10^{2}$.
+hints:
+  - 'Utilise $\dfrac{n(n+1)(2n+1)}{6}$ avec $n = 10$.'
+solution: |
+  $\dfrac{10 \times 11 \times 21}{6} = \dfrac{2\,310}{6} = 385$.

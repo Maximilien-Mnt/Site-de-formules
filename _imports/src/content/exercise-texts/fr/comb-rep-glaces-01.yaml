@@ -1,0 +1,7 @@
+title: Trois boules de glace
+statement: |
+  Une glace comporte $3$ boules choisies parmi $5$ parfums. On peut prendre plusieurs fois le même parfum et l'ordre n'a pas d'importance. Combien de glaces différentes peut-on composer ?
+hints:
+  - 'Calcule $\dbinom{n + p - 1}{p}$ avec $n = 5$ et $p = 3$.'
+solution: |
+  $D_{5}^{3} = \dbinom{7}{3} = \dfrac{7 \times 6 \times 5}{3 \times 2 \times 1} = 35$.

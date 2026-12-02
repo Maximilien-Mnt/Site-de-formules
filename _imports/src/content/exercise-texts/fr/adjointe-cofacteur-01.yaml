@@ -1,0 +1,7 @@
+title: Un cofacteur
+statement: |
+  Soit $A = \begin{pmatrix} 1 & 2 & 3 \\ 0 & 4 & 5 \\ 1 & 0 & 6 \end{pmatrix}$. Calcule le cofacteur $C_{12}$.
+hints:
+  - 'Supprime la ligne $1$ et la colonne $2$ : il reste $\begin{pmatrix} 0 & 5 \\ 1 & 6 \end{pmatrix}$.'
+solution: |
+  $M_{12} = 0 \times 6 - 5 \times 1 = -5$ et $C_{12} = (-1)^{1+2} M_{12} = -(-5) = 5$.

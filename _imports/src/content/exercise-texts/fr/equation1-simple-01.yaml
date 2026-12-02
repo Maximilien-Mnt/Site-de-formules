@@ -1,0 +1,9 @@
+title: Résoudre 2x − 7 = 5
+statement: |
+  Résous l'équation $2x - 7 = 5$.
+hints:
+  - 'Ajoute $7$ des deux côtés, puis divise par $2$.'
+solution: |
+  $2x - 7 = 5 \iff 2x = 12 \iff x = 6$.
+
+  Vérification : $2 \times 6 - 7 = 5$.

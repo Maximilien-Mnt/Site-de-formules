@@ -1,0 +1,14 @@
+title: Retrouver B
+statement: |
+  $M(3\,;\,2)$ est le milieu de $[AB]$ et $A(1\,;\,-2)$. Quelles sont les coordonnées de $B$ ?
+choices:
+  a: '$B(5\,;\,6)$'
+  b: '$B(2\,;\,0)$'
+  c: '$B(4\,;\,4)$'
+  d: '$B(5\,;\,2)$'
+hints:
+  - 'Résous $3 = \dfrac{1 + x_{B}}{2}$ puis $2 = \dfrac{-2 + y_{B}}{2}$.'
+solution: |
+  $x_{B} = 2 \times 3 - 1 = 5$ et $y_{B} = 2 \times 2 - (-2) = 6$ : $B(5\,;\,6)$.
+
+  Vérification : le milieu de $A(1\,;\,-2)$ et $B(5\,;\,6)$ est bien $\left(\dfrac{6}{2}\,;\,\dfrac{4}{2}\right) = (3\,;\,2)$.

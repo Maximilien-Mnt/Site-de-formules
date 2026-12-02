@@ -1,0 +1,18 @@
+subject: math
+domain: calculus
+topics: [sequences, limits, geometric-sequence]
+level: 5
+difficulty: 2
+latex: 'q^{n} \xrightarrow[n \to +\infty]{} 0 \quad\text{si}\quad -1 < q < 1'
+variants:
+  - id: growth
+    latex: 'q > 1 \Rightarrow q^{n} \xrightarrow[n \to +\infty]{} +\infty'
+  - id: divergence
+    latex: 'q \leq -1 \Rightarrow (q^{n}) \text{ diverge}'
+variables:
+  - { symbol: 'q' }
+  - { symbol: 'n' }
+prerequisites: [suite-geometrique]
+related: [serie-geometrique]
+confusedWith: []
+status: draft

@@ -1,0 +1,11 @@
+subject: math
+domain: trigonometry
+level: 4
+difficulty: 1
+formulas: [conversion-radians-degres]
+kind: numeric
+estimatedMinutes: 2
+answer:
+  value: 1.0472
+  tolerance: 0.001
+status: draft

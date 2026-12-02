@@ -1,0 +1,14 @@
+title: Les racines quatrièmes de l'unité
+statement: |
+  Quelles sont les solutions de l'équation $z^{4} = 1$ dans $\mathbb{C}$ ?
+choices:
+  a: '$1,\ i,\ -1,\ -i$'
+  b: '$1$ et $-1$ seulement'
+  c: '$1,\ 2,\ 3,\ 4$'
+  d: '$i$ et $-i$ seulement'
+hints:
+  - 'Calcule $z_{k} = e^{\,2ik\pi/4} = e^{\,ik\pi/2}$ pour $k = 0, 1, 2, 3$.'
+solution: |
+  $z_{0} = 1$, $z_{1} = e^{i\pi/2} = i$, $z_{2} = e^{i\pi} = -1$, $z_{3} = e^{3i\pi/2} = -i$.
+
+  Il y a bien $4$ solutions, qui sont les sommets d'un carré inscrit dans le cercle unité.

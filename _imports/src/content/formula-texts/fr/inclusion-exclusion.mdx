@@ -1,0 +1,64 @@
+---
+title: Cardinal d'une réunion (principe d'inclusion-exclusion)
+summary: Le nombre d'éléments de A ∪ B est |A| + |B| − |A ∩ B|. On retire l'intersection, qu'on a comptée deux fois.
+aliases: [principe d'inclusion-exclusion, cardinal d'une réunion, ensembles, diagramme de Venn, éléments communs]
+keywords: [ensemble, cardinal, réunion, intersection, Venn]
+variableNames:
+  A: Un premier ensemble
+  B: Un deuxième ensemble
+  C: Un troisième ensemble
+variantLabels:
+  three-sets: Pour trois ensembles
+---
+
+<Section kind="intuition">
+
+Dans une classe, certains élèves jouent au football, d'autres au basket, d'autres aux deux. Si tu additionnes les joueurs de football et les joueurs de basket, ceux qui pratiquent **les deux** sont comptés **deux fois**. Pour compter les élèves qui font au moins un des deux sports, il faut retirer une fois ceux du milieu du diagramme.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\lvert A \cup B \rvert = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert
+$$
+
+**Exemple.** Dans une classe de $30$ élèves, $18$ jouent au football, $12$ au basket et $5$ aux deux : $\lvert A \cup B \rvert = 18 + 12 - 5 = 25$ élèves pratiquent au moins un des deux sports, et $5$ ne pratiquent ni l'un ni l'autre.
+
+**Trois ensembles.** On ajoute les cardinaux, on retire les intersections deux à deux, puis on rajoute l'intersection des trois.
+
+</Section>
+
+<Section kind="history">
+
+Une version générale de ce principe est utilisée par Abraham de Moivre au début du XVIIIe siècle. Il est ensuite énoncé en toute généralité par Daniel da Silva (1854) et par James Joseph Sylvester (1883).
+
+</Section>
+
+<Section kind="methods">
+
+1. Dessine un **diagramme de Venn** avec les ensembles concernés.
+2. Note les cardinaux connus, en commençant par l'**intersection**.
+3. Applique la formule, ou remplis les zones une par une de l'intérieur vers l'extérieur.
+
+</Section>
+
+<Section kind="applications">
+
+- **Dénombrement** : compter les éléments qui ont « l'une ou l'autre » propriété.
+- **Probabilités** : $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
+- **Bases de données** : compter les clients présents dans l'une ou l'autre de deux listes.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Additionner simplement $\lvert A \rvert + \lvert B \rvert$ sans retirer l'intersection.
+- Confondre « au moins un des deux » (réunion) et « les deux » (intersection).
+- Avec trois ensembles, oublier de rajouter l'intersection des trois.
+
+</Callout>
+
+</Section>

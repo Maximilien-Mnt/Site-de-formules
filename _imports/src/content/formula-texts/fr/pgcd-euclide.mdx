@@ -1,0 +1,79 @@
+---
+title: Algorithme d'Euclide (PGCD)
+summary: Le PGCD de a et b est celui de b et du reste de la division de a par b. On répète jusqu'à obtenir un reste nul.
+aliases: [PGCD, plus grand commun diviseur, algorithme d'Euclide, nombres premiers entre eux, simplifier une fraction]
+keywords: [PGCD, diviseur commun, algorithme, reste, premiers entre eux]
+variableNames:
+  a: Un entier naturel
+  b: Un entier naturel non nul
+variantLabels:
+  stop: Arrêt de l'algorithme
+  lcm: Lien avec le PPCM
+---
+
+<Section kind="intuition">
+
+Les diviseurs communs de $a$ et de $b$ sont **les mêmes** que ceux de $b$ et du reste $r$ de la division de $a$ par $b$ (puisque $a = bq + r$). On remplace donc un problème sur de grands nombres par un problème sur des nombres plus petits, jusqu'à arriver à un reste nul.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+\gcd(a,\,b) = \gcd(b,\ r) \qquad\text{où } r \text{ est le reste de la division euclidienne de } a \text{ par } b
+$$
+
+On s'arrête quand le reste est nul : le PGCD est le **dernier reste non nul**.
+
+**Exemple.** $\gcd(252, 105)$ :
+
+- $252 = 2 \times 105 + 42$
+- $105 = 2 \times 42 + 21$
+- $42 = 2 \times 21 + 0$
+
+Le dernier reste non nul est $21$ : $\gcd(252, 105) = 21$.
+
+**Lien avec le PPCM.** $\gcd(a, b) \times \operatorname{ppcm}(a, b) = a \times b$. Deux nombres sont **premiers entre eux** si leur PGCD vaut $1$.
+
+</Section>
+
+<Section kind="proof">
+
+Si $a = bq + r$, tout diviseur commun de $a$ et de $b$ divise $r = a - bq$, donc c'est un diviseur commun de $b$ et de $r$. Réciproquement, tout diviseur commun de $b$ et de $r$ divise $a = bq + r$. Les deux couples ont donc exactement les mêmes diviseurs communs, et le même PGCD. Les restes décroissent strictement, donc l'algorithme se termine. ∎
+
+</Section>
+
+<Section kind="history">
+
+L'algorithme figure dans les *Éléments* d'Euclide (livre VII, propositions 1 et 2, vers 300 av. J.-C.). C'est l'un des plus anciens algorithmes encore utilisés aujourd'hui.
+
+</Section>
+
+<Section kind="methods">
+
+1. Divise le plus grand nombre par le plus petit : écris $a = bq + r$.
+2. Recommence avec $b$ et $r$ (le diviseur devient dividende).
+3. Arrête-toi au reste nul : le PGCD est le dernier reste non nul.
+4. Pour simplifier une fraction, divise numérateur et dénominateur par leur PGCD.
+
+</Section>
+
+<Section kind="applications">
+
+- **Fractions** : mettre sous forme irréductible, trouver un dénominateur commun avec le PPCM.
+- **Cryptographie** : l'algorithme d'Euclide est au cœur de RSA (inverses modulaires).
+- **Engrenages et plannings** : événements qui se répètent avec des périodes différentes.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Prendre le **dernier reste** (nul) au lieu du **dernier reste non nul**.
+- Se tromper dans la division euclidienne (reste plus grand que le diviseur).
+- Confondre PGCD (plus grand diviseur commun) et PPCM (plus petit multiple commun).
+
+</Callout>
+
+</Section>

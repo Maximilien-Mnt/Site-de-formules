@@ -1,0 +1,11 @@
+subject: math
+domain: number-theory
+level: 4
+difficulty: 2
+formulas: [pgcd-euclide, division-euclidienne]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 12
+  tolerance: 0
+status: draft

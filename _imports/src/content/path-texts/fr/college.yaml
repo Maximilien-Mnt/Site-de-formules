@@ -1,0 +1,25 @@
+title: 'Collège (niveaux 1 à 3)'
+summary: 'Les formules du primaire et du collège, thème par thème, de la plus simple à la plus avancée.'
+steps:
+  calcul-de-base:
+    title: 'Calcul de base et propriétés des opérations'
+  fractions-proportionnalite:
+    title: 'Fractions, pourcentages et proportionnalité'
+  perimetres-aires-volumes:
+    title: 'Périmètres, aires et volumes'
+  geometrie-plane-classique:
+    title: 'Géométrie plane : angles, Thalès, arcs'
+  identites-developpements:
+    title: 'Identités remarquables et développements'
+  puissances-racines:
+    title: 'Puissances, racines et valeur absolue'
+  triangle-rectangle-trigo-base:
+    title: 'Triangle rectangle et trigonométrie de base'
+  premier-degre:
+    title: 'Premier degré'
+  etude-de-fonctions:
+    title: 'Étude de fonctions : domaine, axes, parité, périodicité'
+  probabilites:
+    title: 'Probabilités'
+  statistiques-lois:
+    title: 'Statistiques et lois de probabilité'

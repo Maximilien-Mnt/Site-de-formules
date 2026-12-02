@@ -1,0 +1,54 @@
+---
+title: Périodicité d'une fonction
+summary: Une fonction est périodique de période p si f(x + p) = f(x) pour tout x. Son graphe se répète tous les p. cos(ωx) a pour période 2π/ω.
+aliases: [fonction périodique, période, sinus période, graphe qui se répète]
+keywords: [période, répétition, sinus, cosinus, tangente]
+variableNames:
+  f: La fonction étudiée
+  x: Un réel du domaine
+  p: La période (réel strictement positif)
+  '\omega': La pulsation (coefficient devant x)
+variantLabels:
+  trigonometric: Fonctions trigonométriques
+  scaled: Période de cos(ωx)
+---
+
+<Section kind="intuition">
+
+Une fonction périodique **recommence** à l'identique après chaque intervalle de longueur $p$ : les marées, les saisons, un son pur. Il suffit de l'étudier sur une période.
+
+</Section>
+
+<Section kind="explanation">
+
+$$
+f(x + p) = f(x) \qquad \text{pour tout } x
+$$
+
+On appelle **période** le plus petit $p > 0$ qui convient. Alors $f(x + kp) = f(x)$ pour tout entier $k$.
+
+**Exemples.** $\sin$ et $\cos$ ont pour période $2\pi$, $\tan$ pour période $\pi$, et $\cos(\omega x)$ pour période $\dfrac{2\pi}{\omega}$ : $\cos(2x)$ a pour période $\pi$.
+
+Si $f$ est de période $4$ et $f(1) = 3$, alors $f(9) = f(1 + 2 \times 4) = 3$.
+
+</Section>
+
+<Section kind="methods">
+
+1. Ramène $x$ dans une période : retire un multiple de $p$.
+2. Pour $\cos(\omega x)$ ou $\sin(\omega x)$, la période est $\dfrac{2\pi}{\omega}$.
+3. Pour une somme de fonctions périodiques, cherche un multiple commun des périodes.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Prendre $2\pi\omega$ au lieu de $\dfrac{2\pi}{\omega}$.
+- Oublier que $\tan$ a pour période $\pi$ (et non $2\pi$).
+- Confondre période et amplitude.
+
+</Callout>
+
+</Section>

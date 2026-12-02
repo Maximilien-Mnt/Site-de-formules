@@ -1,0 +1,18 @@
+subject: math
+domain: probability
+topics: [random-variables, probability]
+level: 5
+difficulty: 2
+latex: 'F(x) = P(X \leq x) = \sum_{x_{i} \leq x} P(X = x_{i})'
+variants:
+  - id: interval
+    latex: 'P(a < X \leq b) = F(b) - F(a)'
+variables:
+  - { symbol: 'F' }
+  - { symbol: 'X' }
+  - { symbol: 'x' }
+  - { symbol: 'x_{i}' }
+prerequisites: [esperance-variance-discrete]
+related: [lois-continues-densite, loi-binomiale]
+confusedWith: []
+status: draft
