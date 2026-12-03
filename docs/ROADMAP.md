@@ -24,6 +24,7 @@ Cocher au fur et à mesure. Les identifiants de prompts renvoient à `docs/PROMP
 
 - [ ] 30 formules niveaux 1–3 · [ ] 40 formules niveaux 4–5 · [ ] 30 formules niveaux 6–7 · [ ] 100 exercices
 - [x] Lot 1 : 41 formules et 84 exercices intégrés (draft)
+- [x] Lots 2 à 4 intégrés (draft)
 
 - Pipeline : C1 → C2 → C3 → C4 (docs/CONTENT_GUIDE.md), `npm run check:content` à chaque lot
 

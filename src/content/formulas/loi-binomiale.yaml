@@ -10,11 +10,14 @@ variants:
     latex: 'E(X) = np'
   - id: variance
     latex: 'V(X) = np\,(1 - p)'
+  - id: standard-deviation
+    latex: '\sigma(X) = \sqrt{n\,p\,(1 - p)}'
 variables:
   - { symbol: 'X' }
   - { symbol: 'n' }
   - { symbol: 'k' }
   - { symbol: 'p' }
+  - { symbol: '\sigma' }
 prerequisites: [coefficient-binomial, probabilite-equiprobable]
 related: [variance-ecart-type, binome-newton, probabilite-conditionnelle]
 confusedWith: []
