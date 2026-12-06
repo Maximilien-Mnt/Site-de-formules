@@ -17,4 +17,4 @@ variables:
 prerequisites: [forme-trigonometrique-moivre]
 related: [euler-formule]
 confusedWith: []
-status: draft
+status: published

@@ -17,4 +17,4 @@ variables:
 prerequisites: [exponentielle-proprietes, logarithme-proprietes]
 related: [taylor, nombre-derive]
 confusedWith: []
-status: draft
+status: published

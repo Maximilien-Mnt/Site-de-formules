@@ -4,4 +4,4 @@ domain: algebra
 icon: radical
 levels: [3, 4]
 formulas: [regles-puissances, puissances-fractionnaires, racine-carree-regles, valeur-absolue-racine-carree]
-status: draft
+status: published

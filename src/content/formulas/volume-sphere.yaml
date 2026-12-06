@@ -16,4 +16,4 @@ variables:
 prerequisites: [volume-cylindre]
 related: [volume-cone-pyramide, aire-disque]
 confusedWith: []
-status: draft
+status: published

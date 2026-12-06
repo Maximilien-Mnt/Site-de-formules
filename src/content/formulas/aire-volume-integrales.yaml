@@ -19,4 +19,4 @@ variables:
 prerequisites: [theoreme-fondamental-analyse, volume-cylindre]
 related: [primitives-usuelles, volume-cone-pyramide, volume-sphere]
 confusedWith: []
-status: draft
+status: published

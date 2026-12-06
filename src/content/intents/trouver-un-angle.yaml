@@ -1,4 +1,4 @@
 order: 4
 domain: trigonometry
 formulas: [somme-angles-triangle, somme-angles-polygone, trigonometrie-triangle-rectangle, loi-des-cosinus, produit-scalaire, droites-paralleles-perpendiculaires, conversion-radians-degres]
-status: draft
+status: published

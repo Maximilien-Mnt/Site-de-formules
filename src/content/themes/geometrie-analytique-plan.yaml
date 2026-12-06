@@ -4,4 +4,4 @@ domain: geometry
 icon: compass
 levels: [4, 5]
 formulas: [vecteur-coordonnees-norme, milieu-segment, distance-plan, equations-droite-plan, equation-droite-cartesienne, droites-paralleles-perpendiculaires, colinearite-vecteurs, produit-scalaire, equation-cercle, distance-point-droite, aire-triangle-coordonnees]
-status: draft
+status: published

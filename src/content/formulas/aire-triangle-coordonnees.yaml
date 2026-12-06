@@ -16,4 +16,4 @@ variables:
 prerequisites: [determinant-inverse-2x2, vecteur-coordonnees-norme]
 related: [aire-triangle-sinus, formule-heron, colinearite-vecteurs]
 confusedWith: []
-status: draft
+status: published

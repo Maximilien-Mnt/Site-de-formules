@@ -12,4 +12,4 @@ variables:
 prerequisites: [exponentielle-proprietes, logarithme-proprietes, derivees-usuelles]
 related: [derivee-composee, primitives-usuelles]
 confusedWith: []
-status: draft
+status: published

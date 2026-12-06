@@ -16,4 +16,4 @@ variables:
 prerequisites: [exponentielle-proprietes, limites-usuelles]
 related: [suite-geometrique, evolution-pourcentage]
 confusedWith: []
-status: draft
+status: published

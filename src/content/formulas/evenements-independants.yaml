@@ -13,4 +13,4 @@ variables:
 prerequisites: [probabilite-conditionnelle]
 related: [probabilite-reunion, loi-binomiale]
 confusedWith: []
-status: draft
+status: published

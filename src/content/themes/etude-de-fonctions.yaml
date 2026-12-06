@@ -3,4 +3,4 @@ domain: algebra
 icon: chart-line
 levels: [3, 4]
 formulas: [conditions-existence, intersections-axes, parite-fonction, periodicite-fonction]
-status: draft
+status: published

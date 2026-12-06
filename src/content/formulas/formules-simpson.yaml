@@ -29,4 +29,4 @@ variables:
 prerequisites: [formules-addition-trigo]
 related: [formules-duplication, formules-triplication]
 confusedWith: []
-status: draft
+status: published

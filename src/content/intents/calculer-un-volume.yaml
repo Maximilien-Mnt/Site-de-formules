@@ -1,4 +1,4 @@
 order: 2
 domain: geometry
 formulas: [volume-pave, volume-prisme, volume-cylindre, volume-cone-pyramide, volume-sphere, volume-tetraedre, aire-volume-integrales]
-status: draft
+status: published

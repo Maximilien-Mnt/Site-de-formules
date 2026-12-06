@@ -15,4 +15,4 @@ variables:
 prerequisites: [suite-geometrique]
 related: [serie-geometrique]
 confusedWith: []
-status: draft
+status: published

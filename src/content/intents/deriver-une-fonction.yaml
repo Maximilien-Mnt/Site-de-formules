@@ -1,4 +1,4 @@
 order: 10
 domain: calculus
 formulas: [nombre-derive, derivees-usuelles, derivee-produit-quotient, derivee-composee, derivees-exp-ln-trigo, derivees-base-a, derivees-trigo-inverses]
-status: draft
+status: published

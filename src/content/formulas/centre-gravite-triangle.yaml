@@ -16,4 +16,4 @@ variables:
 prerequisites: [milieu-segment]
 related: [moyenne-arithmetique, aire-triangle-coordonnees]
 confusedWith: []
-status: draft
+status: published

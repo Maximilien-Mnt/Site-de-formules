@@ -4,4 +4,4 @@ domain: algebra
 icon: function-square
 levels: [4, 4]
 formulas: [discriminant-trinome, discriminant-reduit, viete-somme-produit, factorisation-trinome, forme-canonique-trinome, signe-binome-trinome]
-status: draft
+status: published

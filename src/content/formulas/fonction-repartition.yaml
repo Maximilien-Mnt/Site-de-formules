@@ -15,4 +15,4 @@ variables:
 prerequisites: [esperance-variance-discrete]
 related: [lois-continues-densite, loi-binomiale]
 confusedWith: []
-status: draft
+status: published

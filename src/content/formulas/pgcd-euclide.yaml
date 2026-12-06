@@ -16,4 +16,4 @@ variables:
 prerequisites: [division-euclidienne]
 related: [identite-bezout, congruences]
 confusedWith: []
-status: draft
+status: published

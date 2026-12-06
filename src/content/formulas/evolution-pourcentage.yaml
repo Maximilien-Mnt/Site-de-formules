@@ -17,4 +17,4 @@ variables:
 prerequisites: [pourcentage]
 related: [suite-geometrique]
 confusedWith: []
-status: draft
+status: published

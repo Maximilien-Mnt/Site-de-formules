@@ -1,5 +1,69 @@
 [
   {
+    "id": "relation-addition-soustraction",
+    "title": "Addition et soustraction, des opérations inverses",
+    "summary": "La soustraction « défait » l'addition. Si a + b = c, alors c − b = a et c − a = b. Cela permet de vérifier un calcul.",
+    "keywords": [
+      "inverse",
+      "vérification",
+      "nombre manquant",
+      "différence",
+      "somme"
+    ],
+    "aliases": [
+      "opérations inverses",
+      "vérifier une soustraction",
+      "nombre manquant",
+      "preuve par addition"
+    ],
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 1,
+    "difficulty": 1,
+    "topics": [
+      "addition",
+      "subtraction",
+      "properties"
+    ],
+    "latex": "a + b = c \\iff c - b = a \\iff c - a = b",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/relation-addition-soustraction/"
+  },
+  {
+    "id": "operations-fractions",
+    "title": "Additionner, multiplier et diviser des fractions",
+    "summary": "Pour additionner des fractions, on les met au même dénominateur. Pour les multiplier, on multiplie les numérateurs et les dénominateurs. Pour diviser, on multiplie par l'inverse.",
+    "keywords": [
+      "fractions",
+      "dénominateur commun",
+      "inverse",
+      "calcul"
+    ],
+    "aliases": [
+      "addition de fractions",
+      "produit de fractions",
+      "division de fractions",
+      "même dénominateur",
+      "inverse d'une fraction"
+    ],
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "fractions"
+    ],
+    "latex": "\\dfrac{a}{b} + \\dfrac{c}{d} = \\dfrac{a \\times d + c \\times b}{b \\times d}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/operations-fractions/"
+  },
+  {
     "id": "aire-disque",
     "title": "Aire d'un disque",
     "summary": "L'aire d'un disque de rayon r est égale à π fois le carré du rayon.",
@@ -29,6 +93,66 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/aire-disque/"
+  },
+  {
+    "id": "aire-losange",
+    "title": "Aire d'un losange",
+    "summary": "L'aire d'un losange est égale à la moitié du produit de ses deux diagonales.",
+    "keywords": [
+      "diagonales",
+      "perpendiculaires",
+      "quatre côtés égaux"
+    ],
+    "aliases": [
+      "surface d'un losange",
+      "diagonales d'un losange",
+      "losange"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 1,
+    "topics": [
+      "rhombus",
+      "area"
+    ],
+    "latex": "A = \\dfrac{D \\times d}{2}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/aire-losange/"
+  },
+  {
+    "id": "aire-parallelogramme",
+    "title": "Aire d'un parallélogramme",
+    "summary": "L'aire d'un parallélogramme est égale au produit d'un côté (la base) par la hauteur correspondante, pas par le côté voisin.",
+    "keywords": [
+      "base",
+      "hauteur",
+      "côtés parallèles",
+      "découpage"
+    ],
+    "aliases": [
+      "surface d'un parallélogramme",
+      "base fois hauteur",
+      "aire du losange",
+      "parallélogramme"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 2,
+    "difficulty": 2,
+    "topics": [
+      "parallelogram",
+      "area"
+    ],
+    "latex": "A = b \\times h",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/aire-parallelogramme/"
   },
   {
     "id": "aire-rectangle",
@@ -62,6 +186,37 @@
     "url": "/fr/formules/aire-rectangle/"
   },
   {
+    "id": "aire-trapeze",
+    "title": "Aire d'un trapèze",
+    "summary": "L'aire d'un trapèze est la moyenne de ses deux bases multipliée par la hauteur.",
+    "keywords": [
+      "bases parallèles",
+      "hauteur",
+      "moyenne",
+      "surface"
+    ],
+    "aliases": [
+      "surface d'un trapèze",
+      "grande base petite base",
+      "trapèze"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "trapezoid",
+      "area"
+    ],
+    "latex": "A = \\dfrac{(B + b) \\times h}{2}",
+    "originYear": -1650,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/aire-trapeze/"
+  },
+  {
     "id": "aire-triangle",
     "title": "Aire d'un triangle",
     "summary": "L'aire d'un triangle est égale à la moitié du produit d'une base par la hauteur correspondante.",
@@ -91,6 +246,316 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/aire-triangle/"
+  },
+  {
+    "id": "aire-triangle-coordonnees",
+    "title": "Aire d'un triangle avec les coordonnées",
+    "summary": "L'aire du triangle ABC vaut la moitié de la valeur absolue du déterminant de AB et AC, ou la moitié de la norme de leur produit vectoriel.",
+    "keywords": [
+      "aire",
+      "déterminant",
+      "produit vectoriel",
+      "coordonnées",
+      "triangle"
+    ],
+    "aliases": [
+      "aire d'un triangle déterminant",
+      "formule du lacet",
+      "aire par les coordonnées",
+      "aire avec produit vectoriel"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "triangles",
+      "area",
+      "vectors"
+    ],
+    "latex": "A = \\dfrac{1}{2}\\,\\bigl\\lvert \\det\\bigl(\\overrightarrow{AB},\\,\\overrightarrow{AC}\\bigr) \\bigr\\rvert",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/aire-triangle-coordonnees/"
+  },
+  {
+    "id": "aire-triangle-sinus",
+    "title": "Aire d'un triangle avec un sinus",
+    "summary": "L'aire d'un triangle est la moitié du produit de deux côtés par le sinus de l'angle qu'ils forment.",
+    "keywords": [
+      "aire",
+      "triangle",
+      "sinus",
+      "angle",
+      "deux côtés"
+    ],
+    "aliases": [
+      "aire d'un triangle quelconque",
+      "deux côtés et un angle",
+      "demi-produit par le sinus"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 3,
+    "topics": [
+      "triangles",
+      "area",
+      "sine"
+    ],
+    "latex": "A = \\dfrac{1}{2}\\,a\\,b\\,\\sin C",
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/aire-triangle-sinus/"
+  },
+  {
+    "id": "aire-volume-integrales",
+    "title": "Aire entre deux courbes et volume de révolution",
+    "summary": "L'aire entre deux courbes est l'intégrale de la valeur absolue de leur écart. Le volume de révolution autour de Ox est π fois l'intégrale du carré de f.",
+    "keywords": [
+      "aire",
+      "volume",
+      "intégrale",
+      "révolution",
+      "disques",
+      "courbes"
+    ],
+    "aliases": [
+      "aire entre deux courbes",
+      "volume de révolution",
+      "solide de révolution",
+      "méthode des disques",
+      "aire par intégrale"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "integral",
+      "area",
+      "volume"
+    ],
+    "latex": "A = \\int_{a}^{b} \\lvert f(x) - g(x) \\rvert\\,dx \\qquad V = \\pi \\int_{a}^{b} \\bigl(f(x)\\bigr)^{2}\\,dx",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/aire-volume-integrales/"
+  },
+  {
+    "id": "aires-solides",
+    "title": "Aires latérale et totale des solides usuels",
+    "summary": "Aire latérale et aire totale d'un pavé, d'un cube, d'un cylindre et d'un cône de révolution. L'aire totale ajoute celle des bases.",
+    "keywords": [
+      "aire latérale",
+      "aire totale",
+      "pavé",
+      "cylindre",
+      "cône",
+      "génératrice"
+    ],
+    "aliases": [
+      "aire latérale",
+      "aire totale",
+      "surface d'un cube",
+      "surface d'un cylindre",
+      "surface d'un cône",
+      "patron"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "solids",
+      "area",
+      "cylinder",
+      "cone",
+      "cube"
+    ],
+    "latex": "A_{\\text{pavé, lat}} = 2h\\,(L + \\ell) \\qquad A_{\\text{pavé, tot}} = 2\\,(L\\ell + Lh + \\ell h)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/aires-solides/"
+  },
+  {
+    "id": "pgcd-euclide",
+    "title": "Algorithme d'Euclide (PGCD)",
+    "summary": "Le PGCD de a et b est celui de b et du reste de la division de a par b. On répète jusqu'à obtenir un reste nul.",
+    "keywords": [
+      "PGCD",
+      "diviseur commun",
+      "algorithme",
+      "reste",
+      "premiers entre eux"
+    ],
+    "aliases": [
+      "PGCD",
+      "plus grand commun diviseur",
+      "algorithme d'Euclide",
+      "nombres premiers entre eux",
+      "simplifier une fraction"
+    ],
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "gcd",
+      "division"
+    ],
+    "latex": "\\gcd(a,\\,b) = \\gcd(b,\\ a \\bmod b)",
+    "originYear": -300,
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/pgcd-euclide/"
+  },
+  {
+    "id": "arrangements-permutations",
+    "title": "Arrangements et permutations",
+    "summary": "Pour ranger k éléments pris parmi n quand l'ordre compte, on compte n!/(n−k)! listes. Pour ranger tous les éléments, on compte n! permutations.",
+    "keywords": [
+      "ordre",
+      "listes",
+      "factorielle",
+      "anagrammes",
+      "dénombrement",
+      "code"
+    ],
+    "aliases": [
+      "arrangements",
+      "permutations",
+      "factorielle",
+      "anagrammes",
+      "listes ordonnées",
+      "podium"
+    ],
+    "subject": "math",
+    "domain": "discrete",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "combinatorics",
+      "counting",
+      "permutations"
+    ],
+    "latex": "A_{n}^{k} = \\dfrac{n!}{(n - k)!}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/arrangements-permutations/"
+  },
+  {
+    "id": "associativite",
+    "title": "Associativité de l'addition et de la multiplication",
+    "summary": "Quand on additionne (ou multiplie) trois nombres, on peut regrouper les deux de son choix en premier sans changer le résultat.",
+    "keywords": [
+      "parenthèses",
+      "regrouper",
+      "calcul mental",
+      "addition",
+      "multiplication"
+    ],
+    "aliases": [
+      "associativité",
+      "regrouper les nombres",
+      "calcul réfléchi",
+      "parenthèses"
+    ],
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 1,
+    "difficulty": 2,
+    "topics": [
+      "associativity",
+      "properties",
+      "addition",
+      "multiplication"
+    ],
+    "latex": "(a + b) + c = a + (b + c) \\qquad (a \\times b) \\times c = a \\times (b \\times c)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/associativite/"
+  },
+  {
+    "id": "asymptote-oblique",
+    "title": "Asymptote oblique",
+    "summary": "Si f(x)/x tend vers un réel a non nul et si f(x) − ax tend vers b, la droite y = ax + b est asymptote oblique. On étudie sa position avec le signe de f(x) − (ax + b).",
+    "keywords": [
+      "asymptote oblique",
+      "limite",
+      "pente",
+      "ordonnée à l'origine",
+      "position relative"
+    ],
+    "aliases": [
+      "asymptote oblique",
+      "AO",
+      "formules de Cauchy",
+      "droite asymptote",
+      "position relative"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "limits",
+      "graphs",
+      "asymptotes"
+    ],
+    "latex": "y = a\\,x + b \\quad\\text{avec}\\quad a = \\lim_{x \\to \\pm\\infty}\\dfrac{f(x)}{x} \\quad\\text{et}\\quad b = \\lim_{x \\to \\pm\\infty}\\bigl(f(x) - a\\,x\\bigr)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/asymptote-oblique/"
+  },
+  {
+    "id": "asymptotes-verticale-horizontale",
+    "title": "Asymptotes verticale et horizontale",
+    "summary": "Une asymptote verticale x = a existe quand f(x) tend vers l'infini en a. Une asymptote horizontale y = b existe quand f(x) tend vers b en l'infini.",
+    "keywords": [
+      "asymptote",
+      "limite",
+      "infini",
+      "courbe",
+      "valeur interdite"
+    ],
+    "aliases": [
+      "asymptote verticale",
+      "asymptote horizontale",
+      "AV",
+      "AH",
+      "droite asymptote"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "topics": [
+      "limits",
+      "graphs",
+      "asymptotes"
+    ],
+    "latex": "x = a \\text{ asymptote verticale} \\iff \\lim_{x \\to a} f(x) = \\pm\\infty \\qquad y = b \\text{ asymptote horizontale} \\iff \\lim_{x \\to \\pm\\infty} f(x) = b",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/asymptotes-verticale-horizontale/"
   },
   {
     "id": "pourcentage",
@@ -123,6 +588,72 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/pourcentage/"
+  },
+  {
+    "id": "inclusion-exclusion",
+    "title": "Cardinal d'une réunion (principe d'inclusion-exclusion)",
+    "summary": "Le nombre d'éléments de A ∪ B est |A| + |B| − |A ∩ B|. On retire l'intersection, qu'on a comptée deux fois.",
+    "keywords": [
+      "ensemble",
+      "cardinal",
+      "réunion",
+      "intersection",
+      "Venn"
+    ],
+    "aliases": [
+      "principe d'inclusion-exclusion",
+      "cardinal d'une réunion",
+      "ensembles",
+      "diagramme de Venn",
+      "éléments communs"
+    ],
+    "subject": "math",
+    "domain": "discrete",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "sets",
+      "counting"
+    ],
+    "latex": "\\lvert A \\cup B \\rvert = \\lvert A \\rvert + \\lvert B \\rvert - \\lvert A \\cap B \\rvert",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/inclusion-exclusion/"
+  },
+  {
+    "id": "centre-gravite-triangle",
+    "title": "Centre de gravité d'un triangle",
+    "summary": "Le centre de gravité G d'un triangle a pour coordonnées les moyennes de celles des sommets. Il est situé aux deux tiers de chaque médiane en partant du sommet.",
+    "keywords": [
+      "centre de gravité",
+      "médiane",
+      "barycentre",
+      "triangle",
+      "moyenne"
+    ],
+    "aliases": [
+      "centre de gravité",
+      "isobarycentre",
+      "médianes",
+      "barycentre d'un triangle"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "triangles",
+      "coordinates",
+      "vectors"
+    ],
+    "latex": "G\\left(\\dfrac{x_{A} + x_{B} + x_{C}}{3}\\ ;\\ \\dfrac{y_{A} + y_{B} + y_{C}}{3}\\right)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/centre-gravite-triangle/"
   },
   {
     "id": "coefficient-binomial",
@@ -160,6 +691,70 @@
     "url": "/fr/formules/coefficient-binomial/"
   },
   {
+    "id": "colinearite-vecteurs",
+    "title": "Colinéarité de deux vecteurs",
+    "summary": "Deux vecteurs (x ; y) et (x' ; y') sont colinéaires si et seulement si xy' − x'y = 0. On en déduit l'alignement de points et le parallélisme.",
+    "keywords": [
+      "colinéaires",
+      "alignés",
+      "parallèles",
+      "déterminant",
+      "vecteurs"
+    ],
+    "aliases": [
+      "vecteurs colinéaires",
+      "points alignés",
+      "droites parallèles",
+      "déterminant de deux vecteurs"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "vectors",
+      "lines"
+    ],
+    "latex": "x\\,y^{\\prime} - x^{\\prime}\\,y = 0",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/colinearite-vecteurs/"
+  },
+  {
+    "id": "combinaisons-avec-repetition",
+    "title": "Combinaisons avec répétition",
+    "summary": "Le nombre de façons de choisir p éléments parmi n types, avec répétition possible et sans tenir compte de l'ordre, vaut C(n + p − 1 ; p).",
+    "keywords": [
+      "répétition",
+      "sans ordre",
+      "dénombrement",
+      "combinaison",
+      "multiensemble"
+    ],
+    "aliases": [
+      "combinaisons avec répétition",
+      "choix avec remise sans ordre",
+      "boules et urnes",
+      "glaces"
+    ],
+    "subject": "math",
+    "domain": "discrete",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "combinatorics",
+      "counting"
+    ],
+    "latex": "D_{n}^{p} = \\dbinom{n + p - 1}{p} = \\dfrac{(n + p - 1)!}{p!\\,(n - 1)!}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/combinaisons-avec-repetition/"
+  },
+  {
     "id": "commutativite",
     "title": "Commutativité de l'addition et de la multiplication",
     "summary": "Dans une addition ou une multiplication, on peut changer l'ordre des nombres sans changer le résultat.",
@@ -189,6 +784,174 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/commutativite/"
+  },
+  {
+    "id": "conditions-existence",
+    "title": "Conditions d'existence",
+    "summary": "Un dénominateur ne doit pas être nul, un radicande doit être positif ou nul, et l'argument d'un logarithme strictement positif.",
+    "keywords": [
+      "domaine",
+      "dénominateur non nul",
+      "racine carrée",
+      "logarithme",
+      "définition"
+    ],
+    "aliases": [
+      "domaine de définition",
+      "condition d'existence",
+      "C.E.",
+      "ensemble de définition",
+      "division par zéro"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "functions",
+      "equations"
+    ],
+    "latex": "f(x) = \\dfrac{g(x)}{h(x)} \\Rightarrow h(x) \\neq 0 \\qquad f(x) = \\sqrt{g(x)} \\Rightarrow g(x) \\geq 0",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/conditions-existence/"
+  },
+  {
+    "id": "congruences",
+    "title": "Congruences modulo n",
+    "summary": "Deux entiers sont congrus modulo n s'ils ont le même reste dans la division par n. On peut additionner, multiplier et élever à une puissance des congruences.",
+    "keywords": [
+      "modulo",
+      "reste",
+      "congruence",
+      "périodicité",
+      "chiffre des unités"
+    ],
+    "aliases": [
+      "modulo",
+      "congruence",
+      "arithmétique modulaire",
+      "reste",
+      "dernier chiffre",
+      "jours de la semaine"
+    ],
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "congruences",
+      "division"
+    ],
+    "latex": "a \\equiv b \\pmod{n} \\iff n \\mid (a - b)",
+    "originYear": 1801,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/congruences/"
+  },
+  {
+    "id": "continuite-derivabilite-point",
+    "title": "Continuité et dérivabilité en un point",
+    "summary": "f est continue en a si les limites à gauche et à droite existent et valent f(a). Elle est dérivable en a si les dérivées à gauche et à droite sont égales.",
+    "keywords": [
+      "continuité",
+      "dérivabilité",
+      "limite",
+      "fonction par morceaux",
+      "point anguleux"
+    ],
+    "aliases": [
+      "continuité",
+      "dérivabilité",
+      "limite à gauche",
+      "limite à droite",
+      "fonction définie par morceaux",
+      "point anguleux"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "limits",
+      "continuity",
+      "derivative"
+    ],
+    "latex": "f \\text{ continue en } a \\iff \\lim_{x \\to a^{-}} f(x) = \\lim_{x \\to a^{+}} f(x) = f(a)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/continuite-derivabilite-point/"
+  },
+  {
+    "id": "milieu-segment",
+    "title": "Coordonnées du milieu d'un segment",
+    "summary": "Les coordonnées du milieu de [AB] sont les moyennes des abscisses et des ordonnées de A et de B.",
+    "keywords": [
+      "milieu",
+      "coordonnées",
+      "moyenne",
+      "segment",
+      "repère"
+    ],
+    "aliases": [
+      "milieu",
+      "milieu d'un segment",
+      "centre d'un segment",
+      "moyenne des coordonnées"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "topics": [
+      "coordinates",
+      "midpoint"
+    ],
+    "latex": "x_{M} = \\dfrac{x_{A} + x_{B}}{2} \\qquad y_{M} = \\dfrac{y_{A} + y_{B}}{2}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/milieu-segment/"
+  },
+  {
+    "id": "vecteur-coordonnees-norme",
+    "title": "Coordonnées et norme d'un vecteur",
+    "summary": "Les coordonnées du vecteur AB sont (xB − xA ; yB − yA). Sa norme, c'est-à-dire la longueur AB, vaut la racine de la somme des carrés de ses coordonnées.",
+    "keywords": [
+      "vecteur",
+      "coordonnées",
+      "norme",
+      "longueur",
+      "composantes"
+    ],
+    "aliases": [
+      "coordonnées d'un vecteur",
+      "norme d'un vecteur",
+      "longueur d'un vecteur",
+      "vecteur AB",
+      "composantes"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "topics": [
+      "vectors",
+      "coordinates"
+    ],
+    "latex": "\\overrightarrow{AB}\\begin{pmatrix} x_{B} - x_{A} \\\\ y_{B} - y_{A} \\end{pmatrix} \\qquad \\lVert\\vec{u}\\rVert = \\sqrt{x_{u}^{2} + y_{u}^{2}}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/vecteur-coordonnees-norme/"
   },
   {
     "id": "derivee-produit-quotient",
@@ -224,6 +987,144 @@
     "url": "/fr/formules/derivee-produit-quotient/"
   },
   {
+    "id": "derivee-composee",
+    "title": "Dérivée d'une fonction composée",
+    "summary": "La dérivée de g(f(x)) est f'(x) multiplié par g'(f(x)). On dérive « l'extérieur » en gardant l'intérieur, puis on multiplie par la dérivée de l'intérieur.",
+    "keywords": [
+      "composition",
+      "chaîne",
+      "dérivée",
+      "fonction intérieure",
+      "fonction extérieure"
+    ],
+    "aliases": [
+      "règle de la chaîne",
+      "dérivée de g∘f",
+      "dérivée de e^u",
+      "dérivée de ln u",
+      "dérivée de u^n"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "derivative",
+      "chain-rule"
+    ],
+    "latex": "(g \\circ f)^{\\prime}(x) = f^{\\prime}(x) \\times g^{\\prime}\\bigl(f(x)\\bigr)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/derivee-composee/"
+  },
+  {
+    "id": "derivees-base-a",
+    "title": "Dérivées de a^x et de log en base a",
+    "summary": "La dérivée de a^x est a^x ln a et celle de log en base a de x est 1/(x ln a). Pour a = e, on retrouve (e^x)' = e^x et (ln x)' = 1/x.",
+    "keywords": [
+      "dérivée",
+      "base a",
+      "exponentielle",
+      "logarithme",
+      "ln a"
+    ],
+    "aliases": [
+      "dérivée de 2^x",
+      "dérivée de 10^x",
+      "dérivée de log",
+      "exponentielle de base a",
+      "logarithme décimal"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "derivative",
+      "exponential",
+      "logarithm"
+    ],
+    "latex": "(a^{x})^{\\prime} = a^{x}\\ln a \\qquad (\\log_{a} x)^{\\prime} = \\dfrac{1}{x\\ln a}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/derivees-base-a/"
+  },
+  {
+    "id": "derivees-exp-ln-trigo",
+    "title": "Dérivées de exp, ln, sin et cos",
+    "summary": "Les dérivées de l'exponentielle, du logarithme népérien, du sinus et du cosinus, à connaître par cœur pour dériver la plupart des fonctions du lycée.",
+    "keywords": [
+      "dérivée",
+      "sinus",
+      "cosinus",
+      "logarithme",
+      "exponentielle",
+      "tangente"
+    ],
+    "aliases": [
+      "tableau de dérivées",
+      "dérivée de sin",
+      "dérivée de cos",
+      "dérivée de ln",
+      "dérivée de exp",
+      "dérivée de tan"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "topics": [
+      "derivative",
+      "exponential",
+      "logarithm",
+      "trigonometry"
+    ],
+    "latex": "(e^{x})^{\\prime} = e^{x} \\quad (\\ln x)^{\\prime} = \\dfrac{1}{x} \\quad (\\sin x)^{\\prime} = \\cos x \\quad (\\cos x)^{\\prime} = -\\sin x",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/derivees-exp-ln-trigo/"
+  },
+  {
+    "id": "derivees-trigo-inverses",
+    "title": "Dérivées des fonctions trigonométriques réciproques",
+    "summary": "arcsin et arccos se dérivent en ±1/√(1 − x²) sur ]−1 ; 1[, et arctan en 1/(1 + x²) sur ℝ.",
+    "keywords": [
+      "arcsin",
+      "arccos",
+      "arctan",
+      "dérivée",
+      "fonction réciproque"
+    ],
+    "aliases": [
+      "arcsin",
+      "arccos",
+      "arctan",
+      "dérivée de arctan",
+      "fonctions réciproques",
+      "sin moins un"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 6,
+    "difficulty": 3,
+    "topics": [
+      "derivative",
+      "trigonometry"
+    ],
+    "latex": "(\\arcsin x)^{\\prime} = \\dfrac{1}{\\sqrt{1 - x^{2}}} \\qquad (\\arccos x)^{\\prime} = -\\dfrac{1}{\\sqrt{1 - x^{2}}} \\qquad (\\arctan x)^{\\prime} = \\dfrac{1}{1 + x^{2}}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/derivees-trigo-inverses/"
+  },
+  {
     "id": "derivees-usuelles",
     "title": "Dérivées des fonctions usuelles",
     "summary": "Les dérivées de x puissance n, des constantes, de 1/x et de la racine carrée, à connaître par cœur pour dériver rapidement.",
@@ -256,6 +1157,38 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/derivees-usuelles/"
+  },
+  {
+    "id": "determinant-3x3-sarrus",
+    "title": "Déterminant d'une matrice 3×3 (règle de Sarrus)",
+    "summary": "Le déterminant d'une matrice 3×3 est la somme des trois produits des diagonales descendantes moins celle des trois diagonales montantes.",
+    "keywords": [
+      "Sarrus",
+      "déterminant",
+      "matrice",
+      "diagonales",
+      "cofacteur"
+    ],
+    "aliases": [
+      "règle de Sarrus",
+      "déterminant 3x3",
+      "développement par cofacteurs",
+      "déterminant d'ordre 3"
+    ],
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "matrices",
+      "determinant"
+    ],
+    "latex": "\\det A = (a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32}) - (a_{31}a_{22}a_{13} + a_{32}a_{23}a_{11} + a_{33}a_{21}a_{12})",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/determinant-3x3-sarrus/"
   },
   {
     "id": "determinant-inverse-2x2",
@@ -328,6 +1261,166 @@
     "url": "/fr/formules/discriminant-trinome/"
   },
   {
+    "id": "discriminant-reduit",
+    "title": "Discriminant réduit",
+    "summary": "Quand le coefficient b est pair (b = 2b'), on calcule Δ' = b'² − ac et les racines valent (−b' ± √Δ')/a. Les calculs sont plus courts.",
+    "keywords": [
+      "discriminant",
+      "second degré",
+      "b pair",
+      "racines"
+    ],
+    "aliases": [
+      "discriminant réduit",
+      "delta prime",
+      "b pair",
+      "second degré simplifié"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "quadratic-equations",
+      "roots"
+    ],
+    "latex": "\\Delta^{\\prime} = (b^{\\prime})^{2} - a c \\qquad x_{1,2} = \\dfrac{-b^{\\prime} \\pm \\sqrt{\\Delta^{\\prime}}}{a} \\quad (b = 2b^{\\prime})",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/discriminant-reduit/"
+  },
+  {
+    "id": "distance-point-plan",
+    "title": "Distance d'un point à un plan",
+    "summary": "La distance du point M au plan d'équation ax + by + cz + d = 0 est la valeur absolue de axM + byM + czM + d divisée par la norme du vecteur normal.",
+    "keywords": [
+      "distance",
+      "plan",
+      "vecteur normal",
+      "point",
+      "espace"
+    ],
+    "aliases": [
+      "distance à un plan",
+      "distance point plan",
+      "projection orthogonale sur un plan"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "planes",
+      "distances",
+      "coordinates"
+    ],
+    "latex": "\\operatorname{dist}(M, \\mathcal{P}) = \\dfrac{\\lvert a\\,x_{M} + b\\,y_{M} + c\\,z_{M} + d \\rvert}{\\sqrt{a^{2} + b^{2} + c^{2}}}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/distance-point-plan/"
+  },
+  {
+    "id": "distance-point-droite",
+    "title": "Distance d'un point à une droite",
+    "summary": "La distance du point M(x0 ; y0) à la droite d'équation ax + by + c = 0 est |ax0 + by0 + c| divisée par la racine de a² + b².",
+    "keywords": [
+      "distance",
+      "droite",
+      "point",
+      "perpendiculaire",
+      "valeur absolue"
+    ],
+    "aliases": [
+      "distance à une droite",
+      "distance d'un point à une droite",
+      "plus courte distance",
+      "projection orthogonale"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "lines",
+      "distances",
+      "coordinates"
+    ],
+    "latex": "d(M, \\mathcal{D}) = \\dfrac{\\lvert a\\,x_{0} + b\\,y_{0} + c \\rvert}{\\sqrt{a^{2} + b^{2}}}",
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/distance-point-droite/"
+  },
+  {
+    "id": "distance-point-droite-espace",
+    "title": "Distance d'un point à une droite de l'espace",
+    "summary": "La distance du point P à la droite passant par A et dirigée par u est la norme du produit vectoriel de AP et u, divisée par la norme de u.",
+    "keywords": [
+      "distance",
+      "droite",
+      "espace",
+      "produit vectoriel",
+      "parallélogramme"
+    ],
+    "aliases": [
+      "distance point droite espace",
+      "distance à une droite 3D",
+      "produit vectoriel et distance"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 6,
+    "difficulty": 3,
+    "topics": [
+      "lines",
+      "distances",
+      "vectors"
+    ],
+    "latex": "\\operatorname{dist}(P, d) = \\dfrac{\\lVert \\overrightarrow{AP} \\wedge \\vec{u} \\rVert}{\\lVert \\vec{u} \\rVert}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/distance-point-droite-espace/"
+  },
+  {
+    "id": "distance-deux-droites-gauches",
+    "title": "Distance entre deux droites non coplanaires",
+    "summary": "La distance entre deux droites de l'espace non parallèles est la valeur absolue du produit mixte de A1A2, u1 et u2, divisée par la norme du produit vectoriel des vecteurs directeurs.",
+    "keywords": [
+      "droites non coplanaires",
+      "distance",
+      "produit mixte",
+      "perpendiculaire commune"
+    ],
+    "aliases": [
+      "droites gauches",
+      "distance entre deux droites",
+      "plus courte distance",
+      "perpendiculaire commune"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 6,
+    "difficulty": 4,
+    "topics": [
+      "lines",
+      "distances",
+      "vectors"
+    ],
+    "latex": "\\operatorname{dist}(d_{1}, d_{2}) = \\dfrac{\\bigl\\lvert \\overrightarrow{A_{1}A_{2}} \\cdot (\\vec{u}_{1} \\wedge \\vec{u}_{2}) \\bigr\\rvert}{\\lVert \\vec{u}_{1} \\wedge \\vec{u}_{2} \\rVert}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/distance-deux-droites-gauches/"
+  },
+  {
     "id": "distance-plan",
     "title": "Distance entre deux points du plan",
     "summary": "Dans un repère orthonormé, la distance entre A et B se calcule avec leurs coordonnées grâce au théorème de Pythagore.",
@@ -359,6 +1452,41 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/distance-plan/"
+  },
+  {
+    "id": "distributivite",
+    "title": "Distributivité de la multiplication",
+    "summary": "Multiplier un nombre par une somme (ou une différence), c'est multiplier par chaque terme puis additionner (ou soustraire).",
+    "keywords": [
+      "développer",
+      "factoriser",
+      "produit",
+      "somme",
+      "calcul mental"
+    ],
+    "aliases": [
+      "distributivité",
+      "développer",
+      "factoriser",
+      "mettre en facteur",
+      "calcul réfléchi"
+    ],
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 2,
+    "difficulty": 2,
+    "topics": [
+      "distributivity",
+      "properties",
+      "multiplication"
+    ],
+    "latex": "k \\times (a + b) = k \\times a + k \\times b",
+    "originYear": -300,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/distributivite/"
   },
   {
     "id": "division-euclidienne",
@@ -394,6 +1522,405 @@
     "url": "/fr/formules/division-euclidienne/"
   },
   {
+    "id": "double-distributivite",
+    "title": "Double distributivité",
+    "summary": "Pour développer un produit de deux sommes, on multiplie chaque terme de la première par chaque terme de la seconde, puis on additionne.",
+    "keywords": [
+      "développer",
+      "parenthèses",
+      "produit",
+      "polynôme",
+      "réduire"
+    ],
+    "aliases": [
+      "développer un produit",
+      "double distributivité",
+      "produit de deux parenthèses",
+      "développement"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "expansion",
+      "polynomials"
+    ],
+    "latex": "(a + b)(c + d) = ac + ad + bc + bd",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/double-distributivite/"
+  },
+  {
+    "id": "droites-paralleles-perpendiculaires",
+    "title": "Droites parallèles et perpendiculaires",
+    "summary": "Deux droites sont parallèles si elles ont la même pente, perpendiculaires si le produit de leurs pentes vaut −1. L'angle avec l'axe Ox est arctan(a).",
+    "keywords": [
+      "parallèles",
+      "perpendiculaires",
+      "pente",
+      "coefficient angulaire",
+      "angle"
+    ],
+    "aliases": [
+      "droites parallèles",
+      "droites perpendiculaires",
+      "coefficient angulaire",
+      "pente",
+      "angle d'une droite"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "lines",
+      "slope"
+    ],
+    "latex": "d_{1} \\parallel d_{2} \\iff m_{1} = m_{2} \\qquad d_{1} \\perp d_{2} \\iff m_{1}\\,m_{2} = -1 \\quad \\text{(droites non verticales)}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/droites-paralleles-perpendiculaires/"
+  },
+  {
+    "id": "equation-droite-cartesienne",
+    "title": "Équation cartésienne d'une droite",
+    "summary": "Toute droite du plan a une équation de la forme ax + by + c = 0, et le vecteur (−b ; a) en est un vecteur directeur.",
+    "keywords": [
+      "droite",
+      "vecteur directeur",
+      "équation",
+      "coordonnées",
+      "repère"
+    ],
+    "aliases": [
+      "équation de droite",
+      "équation cartésienne",
+      "vecteur directeur",
+      "droite du plan",
+      "ax+by+c=0"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "lines",
+      "coordinates"
+    ],
+    "latex": "a\\,x + b\\,y + c = 0 \\quad ((a\\,;\\,b) \\neq (0\\,;\\,0))",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/equation-droite-cartesienne/"
+  },
+  {
+    "id": "equation-cercle",
+    "title": "Équation d'un cercle",
+    "summary": "Le cercle de centre (a ; b) et de rayon r est l'ensemble des points (x ; y) tels que (x − a)² + (y − b)² = r².",
+    "keywords": [
+      "cercle",
+      "centre",
+      "rayon",
+      "coordonnées",
+      "équation"
+    ],
+    "aliases": [
+      "équation de cercle",
+      "cercle dans un repère",
+      "centre et rayon",
+      "cercle trigonométrique"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "circle",
+      "coordinates"
+    ],
+    "latex": "(x - a)^{2} + (y - b)^{2} = r^{2}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/equation-cercle/"
+  },
+  {
+    "id": "equation-differentielle-ordre-1",
+    "title": "Équation différentielle y' = ay + b",
+    "summary": "Les solutions de y' = ay + b sont les fonctions C·e^(ax) − b/a, où la constante C est fixée par une condition initiale.",
+    "keywords": [
+      "équation différentielle",
+      "exponentielle",
+      "condition initiale",
+      "modèle",
+      "constante"
+    ],
+    "aliases": [
+      "équation différentielle",
+      "y' = ay + b",
+      "croissance exponentielle",
+      "refroidissement",
+      "condition initiale"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "differential-equations",
+      "exponential"
+    ],
+    "latex": "y^{\\prime} = a\\,y + b \\iff y(x) = C\\,e^{ax} - \\dfrac{b}{a} \\quad (a \\neq 0)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/equation-differentielle-ordre-1/"
+  },
+  {
+    "id": "equations-plan-espace",
+    "title": "Équations d'un plan de l'espace",
+    "summary": "Un plan a pour équation cartésienne ax + by + cz + d = 0, où (a ; b ; c) est un vecteur normal. On peut aussi le décrire par un point et deux vecteurs directeurs.",
+    "keywords": [
+      "plan",
+      "vecteur normal",
+      "équation cartésienne",
+      "espace",
+      "déterminant"
+    ],
+    "aliases": [
+      "équation de plan",
+      "vecteur normal",
+      "équation cartésienne d'un plan",
+      "équation vectorielle d'un plan",
+      "plan dans l'espace"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "planes",
+      "vectors",
+      "coordinates"
+    ],
+    "latex": "a\\,x + b\\,y + c\\,z + d = 0 \\quad ((a\\,;\\,b\\,;\\,c) \\neq (0\\,;\\,0\\,;\\,0))",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/equations-plan-espace/"
+  },
+  {
+    "id": "equations-droite-espace",
+    "title": "Équations d'une droite de l'espace",
+    "summary": "Une droite de l'espace se décrit par un point A, un vecteur directeur et un paramètre k, ou par les équations cartésiennes symétriques.",
+    "keywords": [
+      "droite",
+      "espace",
+      "vecteur directeur",
+      "paramètre",
+      "équations"
+    ],
+    "aliases": [
+      "équation vectorielle de droite",
+      "équations paramétriques de l'espace",
+      "droite dans l'espace",
+      "équations cartésiennes d'une droite"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "lines",
+      "vectors",
+      "coordinates"
+    ],
+    "latex": "\\overrightarrow{AX} = k\\,\\vec{u} \\iff \\begin{cases} x = x_{A} + k\\,x_{u} \\\\ y = y_{A} + k\\,y_{u} \\\\ z = z_{A} + k\\,z_{u} \\end{cases}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/equations-droite-espace/"
+  },
+  {
+    "id": "equations-droite-plan",
+    "title": "Équations d'une droite du plan",
+    "summary": "Une droite se décrit par une équation vectorielle (point et vecteur directeur), des équations paramétriques, une équation réduite y = ax + b, ou par deux de ses points.",
+    "keywords": [
+      "droite",
+      "vecteur directeur",
+      "paramètre",
+      "deux points",
+      "équation"
+    ],
+    "aliases": [
+      "équation vectorielle",
+      "équations paramétriques",
+      "droite passant par deux points",
+      "vecteur directeur",
+      "équation réduite"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "lines",
+      "vectors",
+      "coordinates"
+    ],
+    "latex": "\\overrightarrow{AX} = k\\,\\vec{u} \\quad (k \\in \\mathbb{R})",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/equations-droite-plan/"
+  },
+  {
+    "id": "esperance-variance-discrete",
+    "title": "Espérance et variance d'une variable aléatoire",
+    "summary": "L'espérance est la moyenne des valeurs de X pondérées par leurs probabilités. La variance mesure l'étalement autour de cette moyenne.",
+    "keywords": [
+      "espérance",
+      "moyenne",
+      "loi de probabilité",
+      "jeu",
+      "gain",
+      "variance"
+    ],
+    "aliases": [
+      "espérance",
+      "variance",
+      "écart type",
+      "variable aléatoire discrète",
+      "gain moyen",
+      "jeu équitable"
+    ],
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "expectation",
+      "random-variables",
+      "variance"
+    ],
+    "latex": "E(X) = \\sum_{i=1}^{n} x_{i}\\,p_{i}",
+    "originYear": 1657,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/esperance-variance-discrete/"
+  },
+  {
+    "id": "evenements-independants",
+    "title": "Événements indépendants",
+    "summary": "Deux événements sont indépendants si P(A ∩ B) = P(A) × P(B), c'est-à-dire si savoir que B est réalisé ne change pas la probabilité de A. Ne pas confondre avec incompatibles.",
+    "keywords": [
+      "indépendants",
+      "incompatibles",
+      "probabilité",
+      "intersection",
+      "conditionnelle"
+    ],
+    "aliases": [
+      "indépendance",
+      "événements indépendants",
+      "incompatibles",
+      "produit de probabilités"
+    ],
+    "subject": "math",
+    "domain": "probability",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "events",
+      "conditional-probability"
+    ],
+    "latex": "P(A \\cap B) = P(A)\\,P(B) \\iff P_{B}(A) = P(A)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/evenements-independants/"
+  },
+  {
+    "id": "evolution-pourcentage",
+    "title": "Évolution en pourcentage",
+    "summary": "Augmenter une valeur de t % revient à la multiplier par 1 + t/100. Diminuer de t %, c'est la multiplier par 1 − t/100.",
+    "keywords": [
+      "augmentation",
+      "réduction",
+      "coefficient",
+      "soldes",
+      "taux"
+    ],
+    "aliases": [
+      "hausse",
+      "baisse",
+      "coefficient multiplicateur",
+      "taux d'évolution",
+      "soldes",
+      "évolutions successives"
+    ],
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "percentages",
+      "proportionality"
+    ],
+    "latex": "V_{f} = V_{i} \\times \\left(1 + \\dfrac{t}{100}\\right)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/evolution-pourcentage/"
+  },
+  {
+    "id": "factorisation-trinome",
+    "title": "Factorisation d'un trinôme du second degré",
+    "summary": "Si le trinôme ax² + bx + c a deux racines x1 et x2, il se factorise en a(x − x1)(x − x2). Avec une racine double, en a(x − x0)².",
+    "keywords": [
+      "factorisation",
+      "racines",
+      "second degré",
+      "trinôme"
+    ],
+    "aliases": [
+      "factoriser un trinôme",
+      "forme factorisée",
+      "racines d'un trinôme",
+      "second degré"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "quadratic-equations",
+      "factorisation",
+      "roots"
+    ],
+    "latex": "a x^{2} + b x + c = a\\,(x - x_{1})(x - x_{2})",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/factorisation-trinome/"
+  },
+  {
     "id": "fonction-affine",
     "title": "Fonction affine",
     "summary": "Une fonction affine f(x) = ax + b a pour courbe une droite. Le nombre a est sa pente, et b est l'ordonnée à l'origine.",
@@ -427,6 +1954,38 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/fonction-affine/"
+  },
+  {
+    "id": "fonction-repartition",
+    "title": "Fonction de répartition d'une variable discrète",
+    "summary": "La fonction de répartition F(x) = P(X ≤ x) cumule les probabilités des valeurs inférieures ou égales à x. Elle permet de calculer P(a < X ≤ b) = F(b) − F(a).",
+    "keywords": [
+      "répartition",
+      "cumul",
+      "probabilité",
+      "loi discrète",
+      "escalier"
+    ],
+    "aliases": [
+      "fonction de répartition",
+      "probabilité cumulée",
+      "P(X inférieur ou égal à x)",
+      "loi cumulée"
+    ],
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 2,
+    "topics": [
+      "random-variables",
+      "probability"
+    ],
+    "latex": "F(x) = P(X \\leq x) = \\sum_{x_{i} \\leq x} P(X = x_{i})",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/fonction-repartition/"
   },
   {
     "id": "exponentielle-proprietes",
@@ -497,6 +2056,41 @@
     "url": "/fr/formules/forme-canonique-trinome/"
   },
   {
+    "id": "forme-trigonometrique-moivre",
+    "title": "Forme trigonométrique et formule de Moivre",
+    "summary": "Un nombre complexe s'écrit r(cos θ + i sin θ) avec son module r et son argument θ. Élever à la puissance n multiplie l'argument par n.",
+    "keywords": [
+      "module",
+      "argument",
+      "puissance",
+      "rotation",
+      "complexe",
+      "trigonométrie"
+    ],
+    "aliases": [
+      "forme trigonométrique",
+      "argument",
+      "formule de De Moivre",
+      "puissance d'un complexe",
+      "coordonnées polaires"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "complex-numbers",
+      "trigonometry"
+    ],
+    "latex": "(\\cos\\theta + i\\sin\\theta)^{n} = \\cos(n\\theta) + i\\sin(n\\theta)",
+    "originYear": 1722,
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/forme-trigonometrique-moivre/"
+  },
+  {
     "id": "euler-formule",
     "title": "Formule d'Euler",
     "summary": "Le nombre complexe e^(iθ) est le point du cercle unité d'angle θ. La formule relie l'exponentielle, le cosinus et le sinus.",
@@ -532,6 +2126,38 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/euler-formule/"
+  },
+  {
+    "id": "formule-heron",
+    "title": "Formule de Héron",
+    "summary": "L'aire d'un triangle se calcule avec ses trois côtés seulement, grâce à son demi-périmètre p, sans connaître sa hauteur.",
+    "keywords": [
+      "aire",
+      "triangle",
+      "trois côtés",
+      "demi-périmètre",
+      "racine carrée"
+    ],
+    "aliases": [
+      "formule de Héron",
+      "aire avec trois côtés",
+      "demi-périmètre",
+      "triangle connu par ses côtés"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 3,
+    "topics": [
+      "triangles",
+      "area"
+    ],
+    "latex": "A = \\sqrt{p\\,(p - a)\\,(p - b)\\,(p - c)} \\quad\\text{avec}\\quad p = \\dfrac{a + b + c}{2}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/formule-heron/"
   },
   {
     "id": "taylor",
@@ -599,6 +2225,305 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/binome-newton/"
+  },
+  {
+    "id": "formules-addition-tangente",
+    "title": "Formules d'addition de la tangente",
+    "summary": "tan(x + y) = (tan x + tan y) / (1 − tan x tan y), et de même pour la différence. Avec y = x, on trouve tan 2x = 2 tan x / (1 − tan² x).",
+    "keywords": [
+      "tangente",
+      "addition",
+      "angle double",
+      "somme d'angles"
+    ],
+    "aliases": [
+      "tan(a+b)",
+      "tangente d'une somme",
+      "tangente de l'angle double",
+      "addition tangente"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 3,
+    "topics": [
+      "trigonometry",
+      "tangent"
+    ],
+    "latex": "\\tan(x + y) = \\dfrac{\\tan x + \\tan y}{1 - \\tan x \\tan y}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/formules-addition-tangente/"
+  },
+  {
+    "id": "formules-addition-trigo",
+    "title": "Formules d'addition du cosinus et du sinus",
+    "summary": "Elles donnent le cosinus et le sinus d'une somme ou d'une différence d'angles à partir des cosinus et sinus de chaque angle.",
+    "keywords": [
+      "cosinus",
+      "sinus",
+      "somme",
+      "différence",
+      "angle composé"
+    ],
+    "aliases": [
+      "formules d'addition",
+      "cos(a+b)",
+      "sin(a+b)",
+      "somme d'angles",
+      "différence d'angles"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 3,
+    "topics": [
+      "trigonometry",
+      "sine",
+      "cosine"
+    ],
+    "latex": "\\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b",
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/formules-addition-trigo/"
+  },
+  {
+    "id": "formules-duplication",
+    "title": "Formules de duplication",
+    "summary": "Elles donnent le cosinus et le sinus de l'angle double 2a à partir de a. Elles servent aussi à linéariser des carrés de cosinus et de sinus.",
+    "keywords": [
+      "angle double",
+      "cosinus",
+      "sinus",
+      "carré",
+      "linéariser"
+    ],
+    "aliases": [
+      "angle double",
+      "duplication",
+      "linéarisation",
+      "cos 2a",
+      "sin 2a"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 3,
+    "topics": [
+      "trigonometry",
+      "sine",
+      "cosine"
+    ],
+    "latex": "\\cos 2a = \\cos^{2} a - \\sin^{2} a = 2\\cos^{2} a - 1 = 1 - 2\\sin^{2} a",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/formules-duplication/"
+  },
+  {
+    "id": "formules-angle-moitie",
+    "title": "Formules de l'angle moitié",
+    "summary": "Avec t = tan(x/2), on exprime cos x, sin x et tan x comme des fractions rationnelles en t. On a aussi tan²(x/2) = (1 − cos x)/(1 + cos x).",
+    "keywords": [
+      "angle moitié",
+      "tan x/2",
+      "substitution",
+      "trigonométrie",
+      "fraction rationnelle"
+    ],
+    "aliases": [
+      "angle moitié",
+      "réduction à l'angle demi",
+      "substitution de Weierstrass",
+      "tangente de l'angle moitié"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "trigonometry",
+      "tangent"
+    ],
+    "latex": "t = \\tan\\dfrac{x}{2} \\Rightarrow \\cos x = \\dfrac{1 - t^{2}}{1 + t^{2}} \\quad \\sin x = \\dfrac{2t}{1 + t^{2}} \\quad \\tan x = \\dfrac{2t}{1 - t^{2}}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/formules-angle-moitie/"
+  },
+  {
+    "id": "formules-triplication",
+    "title": "Formules de l'angle triple",
+    "summary": "sin 3x = 3 sin x − 4 sin³ x et cos 3x = 4 cos³ x − 3 cos x. On les obtient avec les formules d'addition et de duplication.",
+    "keywords": [
+      "angle triple",
+      "sinus",
+      "cosinus",
+      "triplication"
+    ],
+    "aliases": [
+      "angle triple",
+      "sin 3x",
+      "cos 3x",
+      "triplication",
+      "polynômes de Tchebychev"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "trigonometry",
+      "sine",
+      "cosine"
+    ],
+    "latex": "\\sin 3x = 3\\sin x - 4\\sin^{3} x \\qquad \\cos 3x = 4\\cos^{3} x - 3\\cos x",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/formules-triplication/"
+  },
+  {
+    "id": "formules-simpson",
+    "title": "Formules de Simpson (somme en produit et produit en somme)",
+    "summary": "Elles transforment une somme de sinus ou de cosinus en produit, et inversement un produit en somme. Elles se déduisent des formules d'addition.",
+    "keywords": [
+      "somme en produit",
+      "produit en somme",
+      "trigonométrie",
+      "factoriser",
+      "linéariser"
+    ],
+    "aliases": [
+      "transformation somme produit",
+      "produit en somme",
+      "factorisation trigonométrique",
+      "formules de Simpson",
+      "linéarisation"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "trigonometry",
+      "sine",
+      "cosine"
+    ],
+    "latex": "\\sin p + \\sin q = 2\\sin\\dfrac{p + q}{2}\\cos\\dfrac{p - q}{2}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/formules-simpson/"
+  },
+  {
+    "id": "fractions-equivalentes",
+    "title": "Fractions égales et simplification",
+    "summary": "On ne change pas une fraction en multipliant (ou en divisant) son numérateur et son dénominateur par le même nombre non nul.",
+    "keywords": [
+      "numérateur",
+      "dénominateur",
+      "simplifier",
+      "comparer",
+      "fraction irréductible"
+    ],
+    "aliases": [
+      "fractions équivalentes",
+      "simplifier une fraction",
+      "réduire au même dénominateur",
+      "comparer des fractions"
+    ],
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 1,
+    "topics": [
+      "fractions",
+      "proportionality"
+    ],
+    "latex": "\\dfrac{a}{b} = \\dfrac{k \\times a}{k \\times b} \\quad (b \\neq 0,\\ k \\neq 0)",
+    "originYear": -1650,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/fractions-equivalentes/"
+  },
+  {
+    "id": "frequence",
+    "title": "Fréquence d'une valeur",
+    "summary": "La fréquence d'une valeur est son effectif divisé par l'effectif total. On l'exprime en nombre décimal, en fraction ou en pourcentage.",
+    "keywords": [
+      "statistiques",
+      "données",
+      "effectif",
+      "pourcentage",
+      "tableau"
+    ],
+    "aliases": [
+      "fréquence",
+      "effectif",
+      "proportion",
+      "tableau statistique",
+      "effectif total"
+    ],
+    "subject": "math",
+    "domain": "statistics",
+    "level": 3,
+    "difficulty": 1,
+    "topics": [
+      "frequency",
+      "data",
+      "percentages"
+    ],
+    "latex": "f = \\dfrac{n}{N}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/frequence/"
+  },
+  {
+    "id": "identite-bezout",
+    "title": "Identité de Bézout",
+    "summary": "Pour deux entiers a et b, il existe des entiers u et v tels que au + bv soit égal au PGCD de a et b. On les trouve en remontant l'algorithme d'Euclide.",
+    "keywords": [
+      "PGCD",
+      "Bézout",
+      "entiers premiers entre eux",
+      "algorithme d'Euclide étendu",
+      "inverse"
+    ],
+    "aliases": [
+      "théorème de Bézout",
+      "identité de Bachet-Bézout",
+      "coefficients de Bézout",
+      "inverse modulaire",
+      "premiers entre eux"
+    ],
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "gcd",
+      "division"
+    ],
+    "latex": "a\\,u + b\\,v = \\gcd(a,\\,b)",
+    "originYear": 1624,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/identite-bezout/"
   },
   {
     "id": "identites-remarquables",
@@ -703,6 +2628,242 @@
     "url": "/fr/formules/integration-par-parties/"
   },
   {
+    "id": "integration-quasi-immediate",
+    "title": "Intégration quasi immédiate",
+    "summary": "Quand l'expression à intégrer contient f'(x) multiplié par une fonction de f(x), la primitive se lit comme une dérivée de fonction composée à l'envers.",
+    "keywords": [
+      "primitive",
+      "composée",
+      "u prime",
+      "reconnaître",
+      "intégrale"
+    ],
+    "aliases": [
+      "intégration quasi immédiate",
+      "reconnaître u'u^n",
+      "primitive de u'/u",
+      "primitive de u'e^u",
+      "changement de variable simple"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "integral",
+      "antiderivative",
+      "chain-rule"
+    ],
+    "latex": "\\int f^{\\prime}(x)\\,\\bigl(f(x)\\bigr)^{n}\\,dx = \\dfrac{\\bigl(f(x)\\bigr)^{n+1}}{n+1} + C \\quad (n \\neq -1)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/integration-quasi-immediate/"
+  },
+  {
+    "id": "intersections-axes",
+    "title": "Intersections d'une courbe avec les axes",
+    "summary": "La courbe coupe l'axe des abscisses aux solutions de f(x) = 0, et l'axe des ordonnées au point d'abscisse 0, d'ordonnée f(0).",
+    "keywords": [
+      "zéro",
+      "racine",
+      "axe Ox",
+      "axe Oy",
+      "graphique"
+    ],
+    "aliases": [
+      "zéros d'une fonction",
+      "racines",
+      "ordonnée à l'origine",
+      "intersection avec l'axe Ox",
+      "intersection avec l'axe Oy"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 1,
+    "topics": [
+      "functions",
+      "graphs"
+    ],
+    "latex": "C_{f} \\cap Ox : f(x) = 0 \\qquad C_{f} \\cap Oy : \\bigl(0\\,;\\,f(0)\\bigr)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/intersections-axes/"
+  },
+  {
+    "id": "intervalle-fluctuation",
+    "title": "Intervalle de fluctuation et intervalle de confiance",
+    "summary": "Pour un échantillon de taille n, la fréquence observée reste dans [p − 1/√n ; p + 1/√n] dans environ 95 % des cas. On inverse ce raisonnement pour estimer p.",
+    "keywords": [
+      "fréquence",
+      "échantillon",
+      "95 %",
+      "marge d'erreur",
+      "sondage"
+    ],
+    "aliases": [
+      "intervalle de fluctuation",
+      "intervalle de confiance",
+      "sondage",
+      "marge d'erreur",
+      "échantillonnage"
+    ],
+    "subject": "math",
+    "domain": "statistics",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "confidence-intervals",
+      "sampling",
+      "frequency"
+    ],
+    "latex": "I = \\left[\\,p - \\dfrac{1}{\\sqrt{n}}\\ ;\\ p + \\dfrac{1}{\\sqrt{n}}\\,\\right]",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/intervalle-fluctuation/"
+  },
+  {
+    "id": "inverse-matrice-adjointe",
+    "title": "Inverse d'une matrice par l'adjointe",
+    "summary": "L'inverse d'une matrice carrée est l'adjointe divisée par le déterminant. L'adjointe est la transposée de la matrice des cofacteurs.",
+    "keywords": [
+      "inverse",
+      "adjointe",
+      "cofacteur",
+      "mineur",
+      "déterminant"
+    ],
+    "aliases": [
+      "matrice adjointe",
+      "comatrice",
+      "cofacteurs",
+      "inverse d'une matrice",
+      "mineur"
+    ],
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 6,
+    "difficulty": 3,
+    "topics": [
+      "matrices",
+      "determinant",
+      "inverse"
+    ],
+    "latex": "A^{-1} = \\dfrac{1}{\\det A}\\,\\operatorname{Adj}(A) \\quad (\\det A \\neq 0)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/inverse-matrice-adjointe/"
+  },
+  {
+    "id": "limite-suite-geometrique",
+    "title": "Limite d'une suite géométrique",
+    "summary": "La suite q^n tend vers 0 si −1 < q < 1, vers +∞ si q > 1, et n'a pas de limite si q ≤ −1. Pour q = 1, elle est constante.",
+    "keywords": [
+      "suite",
+      "limite",
+      "convergence",
+      "divergence",
+      "raison"
+    ],
+    "aliases": [
+      "limite de q puissance n",
+      "convergence d'une suite géométrique",
+      "suite qui tend vers 0",
+      "décroissance exponentielle"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "topics": [
+      "sequences",
+      "limits",
+      "geometric-sequence"
+    ],
+    "latex": "q^{n} \\xrightarrow[n \\to +\\infty]{} 0 \\quad\\text{si}\\quad -1 < q < 1",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/limite-suite-geometrique/"
+  },
+  {
+    "id": "limites-definissant-e",
+    "title": "Limites qui définissent le nombre e",
+    "summary": "Le nombre e est la limite de (1 + 1/x)^x quand x tend vers l'infini, ou de (1 + x)^(1/x) quand x tend vers 0. On en déduit (1 + t/n)^n → e^t.",
+    "keywords": [
+      "nombre e",
+      "limite",
+      "intérêts composés",
+      "exponentielle",
+      "croissance continue"
+    ],
+    "aliases": [
+      "définition de e",
+      "intérêts composés continus",
+      "limite de e",
+      "nombre d'Euler"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "limits",
+      "exponential"
+    ],
+    "latex": "\\lim_{x \\to 0}(1 + x)^{1/x} = e \\qquad \\lim_{x \\to +\\infty}\\left(1 + \\dfrac{1}{x}\\right)^{x} = e",
+    "originYear": 1683,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/limites-definissant-e/"
+  },
+  {
+    "id": "limites-usuelles",
+    "title": "Limites usuelles et croissances comparées",
+    "summary": "L'exponentielle l'emporte sur toute puissance, et toute puissance l'emporte sur le logarithme. Quelques limites en 0 sont aussi à connaître.",
+    "keywords": [
+      "limite",
+      "infini",
+      "croissance comparée",
+      "forme indéterminée",
+      "exponentielle",
+      "logarithme"
+    ],
+    "aliases": [
+      "croissances comparées",
+      "limites de référence",
+      "forme indéterminée",
+      "limite de sin x sur x",
+      "exponentielle contre puissance"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "limits",
+      "exponential",
+      "logarithm"
+    ],
+    "latex": "\\lim_{x \\to +\\infty} \\dfrac{e^{x}}{x^{n}} = +\\infty \\qquad \\lim_{x \\to +\\infty} \\dfrac{\\ln x}{x^{n}} = 0 \\quad (n \\geq 1)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/limites-usuelles/"
+  },
+  {
     "id": "logarithme-proprietes",
     "title": "Logarithme népérien et ses propriétés",
     "summary": "Le logarithme népérien ln est la réciproque de l'exponentielle. Il transforme les produits en sommes, pour des nombres strictement positifs.",
@@ -735,6 +2896,39 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/logarithme-proprietes/"
+  },
+  {
+    "id": "logarithmes-base-a",
+    "title": "Logarithmes en base a et changement de base",
+    "summary": "Le logarithme de base a est la réciproque de x ↦ a^x. Il suit les mêmes règles que ln et se ramène à ln par la formule de changement de base.",
+    "keywords": [
+      "logarithme",
+      "base",
+      "changement de base",
+      "log 10",
+      "log 2"
+    ],
+    "aliases": [
+      "logarithme décimal",
+      "log base 2",
+      "changement de base",
+      "log en base a",
+      "logarithme binaire"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "topics": [
+      "logarithm",
+      "exponential"
+    ],
+    "latex": "a^{\\log_{a} x} = x \\qquad \\log_{a}(a^{x}) = x",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/logarithmes-base-a/"
   },
   {
     "id": "loi-binomiale",
@@ -805,6 +2999,175 @@
     "url": "/fr/formules/loi-des-cosinus/"
   },
   {
+    "id": "loi-des-sinus",
+    "title": "Loi des sinus",
+    "summary": "Dans un triangle, le rapport entre la longueur d'un côté et le sinus de l'angle opposé est le même pour les trois côtés.",
+    "keywords": [
+      "triangle",
+      "sinus",
+      "angle opposé",
+      "côté",
+      "rayon du cercle circonscrit"
+    ],
+    "aliases": [
+      "théorème des sinus",
+      "formule des sinus",
+      "triangle quelconque",
+      "cercle circonscrit"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 3,
+    "topics": [
+      "triangles",
+      "law-of-sines"
+    ],
+    "latex": "\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C}",
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/loi-des-sinus/"
+  },
+  {
+    "id": "lois-continues-densite",
+    "title": "Lois continues et densité de probabilité",
+    "summary": "Une densité est une fonction positive d'intégrale 1. La probabilité d'un intervalle est l'aire sous la courbe. Espérance et variance sont des intégrales.",
+    "keywords": [
+      "densité",
+      "intégrale",
+      "probabilité",
+      "loi continue",
+      "espérance",
+      "variance"
+    ],
+    "aliases": [
+      "densité de probabilité",
+      "loi continue",
+      "loi à densité",
+      "probabilité par intégrale",
+      "espérance continue"
+    ],
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "continuous-distributions",
+      "integral",
+      "random-variables"
+    ],
+    "latex": "\\int_{-\\infty}^{+\\infty} f(t)\\,dt = 1 \\quad (f \\geq 0) \\qquad P(a \\leq X \\leq b) = \\int_{a}^{b} f(t)\\,dt",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/lois-continues-densite/"
+  },
+  {
+    "id": "loi-uniforme-exponentielle",
+    "title": "Lois uniforme et exponentielle",
+    "summary": "La loi uniforme répartit les chances également sur un intervalle. La loi exponentielle de paramètre λ modélise une durée de vie sans vieillissement.",
+    "keywords": [
+      "densité",
+      "durée de vie",
+      "exponentielle",
+      "uniforme",
+      "sans mémoire",
+      "attente"
+    ],
+    "aliases": [
+      "loi à densité",
+      "loi exponentielle",
+      "loi uniforme",
+      "durée de vie",
+      "absence de mémoire",
+      "désintégration radioactive"
+    ],
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "continuous-distributions",
+      "exponential"
+    ],
+    "latex": "P(X \\leq t) = 1 - e^{-\\lambda t} \\quad (t \\geq 0)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/loi-uniforme-exponentielle/"
+  },
+  {
+    "id": "longueur-arc-aire-secteur",
+    "title": "Longueur d'un arc et aire d'un secteur",
+    "summary": "Pour un angle θ en radians au centre d'un cercle de rayon r, l'arc mesure rθ et le secteur a pour aire r²θ/2.",
+    "keywords": [
+      "arc",
+      "secteur",
+      "rayon",
+      "angle",
+      "radians",
+      "portion de disque"
+    ],
+    "aliases": [
+      "longueur d'un arc de cercle",
+      "aire d'un secteur circulaire",
+      "part de camembert",
+      "secteur angulaire"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "circle",
+      "radians",
+      "area"
+    ],
+    "latex": "L = r\\,\\theta \\qquad A = \\dfrac{1}{2}\\,r^{2}\\,\\theta",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/longueur-arc-aire-secteur/"
+  },
+  {
+    "id": "module-complexe",
+    "title": "Module et conjugué d'un nombre complexe",
+    "summary": "Le module du nombre complexe a + ib est la distance de son point à l'origine. Son carré vaut z fois son conjugué, ce qui permet de calculer des inverses.",
+    "keywords": [
+      "complexe",
+      "module",
+      "conjugué",
+      "inverse",
+      "plan complexe"
+    ],
+    "aliases": [
+      "module d'un nombre complexe",
+      "conjugué",
+      "inverse d'un complexe",
+      "forme algébrique",
+      "nombre complexe"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 2,
+    "topics": [
+      "complex-numbers",
+      "modulus"
+    ],
+    "latex": "\\lvert z \\rvert^{2} = a^{2} + b^{2} = z\\,\\bar{z} \\quad (z = a + ib)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/module-complexe/"
+  },
+  {
     "id": "moyenne-arithmetique",
     "title": "Moyenne arithmétique",
     "summary": "La moyenne de n valeurs est leur somme divisée par n. Avec des coefficients, on parle de moyenne pondérée.",
@@ -873,6 +3236,106 @@
     "url": "/fr/formules/nombre-derive/"
   },
   {
+    "id": "notation-scientifique",
+    "title": "Notation scientifique",
+    "summary": "Un nombre positif s'écrit a × 10^n avec a compris entre 1 (inclus) et 10 (exclu) et n entier relatif. Elle permet de comparer des ordres de grandeur.",
+    "keywords": [
+      "puissance de 10",
+      "ordre de grandeur",
+      "exposant",
+      "très grand",
+      "très petit"
+    ],
+    "aliases": [
+      "écriture scientifique",
+      "puissance de 10",
+      "ordre de grandeur",
+      "très grands nombres",
+      "très petits nombres"
+    ],
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "scientific-notation",
+      "powers"
+    ],
+    "latex": "x = a \\times 10^{n} \\quad (1 \\leq a < 10,\\ n \\in \\mathbb{Z})",
+    "originYear": -250,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/notation-scientifique/"
+  },
+  {
+    "id": "parite-fonction",
+    "title": "Parité d'une fonction",
+    "summary": "Une fonction est paire si f(−x) = f(x) (courbe symétrique par rapport à l'axe des ordonnées) et impaire si f(−x) = −f(x) (symétrique par rapport à l'origine).",
+    "keywords": [
+      "parité",
+      "symétrie",
+      "paire",
+      "impaire",
+      "axe Oy",
+      "origine"
+    ],
+    "aliases": [
+      "fonction paire",
+      "fonction impaire",
+      "symétrie de la courbe",
+      "f(-x)"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "functions",
+      "symmetry"
+    ],
+    "latex": "f \\text{ paire} \\iff f(-x) = f(x) \\qquad f \\text{ impaire} \\iff f(-x) = -f(x)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/parite-fonction/"
+  },
+  {
+    "id": "forme-polaire-conversion",
+    "title": "Passer de la forme algébrique à la forme trigonométrique",
+    "summary": "Pour z = a + bi, le module est ρ = √(a² + b²) et l'argument θ vérifie cos θ = a/ρ et sin θ = b/ρ. On écrit alors z = ρ(cos θ + i sin θ) = ρ e^(iθ).",
+    "keywords": [
+      "module",
+      "argument",
+      "forme polaire",
+      "cis",
+      "conversion"
+    ],
+    "aliases": [
+      "forme trigonométrique",
+      "forme exponentielle",
+      "argument d'un complexe",
+      "cis",
+      "coordonnées polaires"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 2,
+    "topics": [
+      "complex-numbers",
+      "modulus"
+    ],
+    "latex": "z = a + b\\,i = \\rho\\,(\\cos\\theta + i\\sin\\theta) \\quad \\rho = \\sqrt{a^{2} + b^{2}} \\quad \\cos\\theta = \\dfrac{a}{\\rho} \\quad \\sin\\theta = \\dfrac{b}{\\rho}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/forme-polaire-conversion/"
+  },
+  {
     "id": "perimetre-cercle",
     "title": "Périmètre d'un cercle",
     "summary": "Le périmètre d'un cercle de rayon r vaut 2πr. C'est aussi π fois son diamètre.",
@@ -907,6 +3370,38 @@
     "url": "/fr/formules/perimetre-cercle/"
   },
   {
+    "id": "perimetre-polygone",
+    "title": "Périmètre d'un polygone",
+    "summary": "Le périmètre d'un polygone est la somme des longueurs de tous ses côtés. Pour un polygone régulier, c'est le nombre de côtés fois la longueur d'un côté.",
+    "keywords": [
+      "côtés",
+      "triangle",
+      "hexagone",
+      "polygone régulier",
+      "tour"
+    ],
+    "aliases": [
+      "périmètre d'un triangle",
+      "périmètre d'un polygone régulier",
+      "tour d'une figure",
+      "somme des côtés"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 1,
+    "difficulty": 1,
+    "topics": [
+      "polygons",
+      "perimeter"
+    ],
+    "latex": "P = a_{1} + a_{2} + \\dots + a_{n}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/perimetre-polygone/"
+  },
+  {
     "id": "perimetre-rectangle",
     "title": "Périmètre d'un rectangle",
     "summary": "Le périmètre d'un rectangle est la longueur de son tour. Il vaut deux fois la somme de la longueur et de la largeur.",
@@ -936,6 +3431,106 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/perimetre-rectangle/"
+  },
+  {
+    "id": "periodicite-fonction",
+    "title": "Périodicité d'une fonction",
+    "summary": "Une fonction est périodique de période p si f(x + p) = f(x) pour tout x. Son graphe se répète tous les p. cos(ωx) a pour période 2π/ω.",
+    "keywords": [
+      "période",
+      "répétition",
+      "sinus",
+      "cosinus",
+      "tangente"
+    ],
+    "aliases": [
+      "fonction périodique",
+      "période",
+      "sinus période",
+      "graphe qui se répète"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "functions",
+      "trigonometry"
+    ],
+    "latex": "f(x + p) = f(x) \\quad \\text{pour tout } x \\text{ du domaine}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/periodicite-fonction/"
+  },
+  {
+    "id": "primitives-complementaires",
+    "title": "Primitives complémentaires",
+    "summary": "Primitives de a^x, de 1/cos², de 1/sin², de 1/√(1−x²) et de 1/(1+x²), obtenues en lisant à l'envers les dérivées correspondantes.",
+    "keywords": [
+      "primitive",
+      "arctan",
+      "arcsin",
+      "tangente",
+      "cotangente",
+      "intégrale"
+    ],
+    "aliases": [
+      "primitive de a^x",
+      "primitive de 1 sur cos carré",
+      "arctan primitive",
+      "arcsin primitive",
+      "tableau de primitives"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 6,
+    "difficulty": 3,
+    "topics": [
+      "antiderivative",
+      "integral",
+      "trigonometry"
+    ],
+    "latex": "\\int a^{x}\\,dx = \\dfrac{a^{x}}{\\ln a} + C \\quad (a > 0,\\ a \\neq 1)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/primitives-complementaires/"
+  },
+  {
+    "id": "primitives-usuelles",
+    "title": "Primitives usuelles",
+    "summary": "Les primitives des fonctions de référence (puissances, exponentielle, inverse, sinus, cosinus), obtenues en lisant le tableau des dérivées à l'envers.",
+    "keywords": [
+      "primitive",
+      "intégrale",
+      "constante",
+      "tableau",
+      "dérivée à l'envers"
+    ],
+    "aliases": [
+      "primitives",
+      "tableau de primitives",
+      "intégrales usuelles",
+      "antidérivée",
+      "calcul d'une intégrale"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "topics": [
+      "antiderivative",
+      "integral"
+    ],
+    "latex": "\\int e^{x}\\,dx = e^{x} + C",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/primitives-usuelles/"
   },
   {
     "id": "probabilite-conditionnelle",
@@ -968,6 +3563,37 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/probabilite-conditionnelle/"
+  },
+  {
+    "id": "probabilite-reunion",
+    "title": "Probabilité d'une réunion",
+    "summary": "La probabilité que A ou B se réalise est P(A) + P(B) − P(A ∩ B). On retire l'intersection, comptée deux fois.",
+    "keywords": [
+      "réunion",
+      "intersection",
+      "ou",
+      "événements incompatibles"
+    ],
+    "aliases": [
+      "probabilité de A ou B",
+      "réunion d'événements",
+      "événements incompatibles",
+      "intersection"
+    ],
+    "subject": "math",
+    "domain": "probability",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "probability",
+      "events"
+    ],
+    "latex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/probabilite-reunion/"
   },
   {
     "id": "probabilite-equiprobable",
@@ -1005,6 +3631,72 @@
     "url": "/fr/formules/probabilite-equiprobable/"
   },
   {
+    "id": "produit-en-croix",
+    "title": "Produit en croix et règle de trois",
+    "summary": "Deux fractions sont égales si et seulement si leurs produits en croix sont égaux. On l'utilise pour trouver une quatrième valeur proportionnelle.",
+    "keywords": [
+      "proportionnalité",
+      "produit en croix",
+      "règle de trois",
+      "tableau"
+    ],
+    "aliases": [
+      "règle de trois",
+      "proportionnalité",
+      "quatrième proportionnelle",
+      "égalité de quotients",
+      "tableau de proportionnalité"
+    ],
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "proportionality",
+      "fractions"
+    ],
+    "latex": "\\dfrac{a}{b} = \\dfrac{c}{d} \\iff a \\times d = b \\times c \\quad (b \\neq 0,\\ d \\neq 0)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/produit-en-croix/"
+  },
+  {
+    "id": "produit-quotient-complexes",
+    "title": "Produit et quotient de nombres complexes en forme trigonométrique",
+    "summary": "Multiplier deux complexes, c'est multiplier leurs modules et additionner leurs arguments. Les diviser, c'est diviser les modules et soustraire les arguments.",
+    "keywords": [
+      "produit",
+      "quotient",
+      "module",
+      "argument",
+      "cis",
+      "rotation"
+    ],
+    "aliases": [
+      "produit de complexes",
+      "quotient de complexes",
+      "cis",
+      "rotation et homothétie",
+      "multiplication dans le plan complexe"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "complex-numbers",
+      "trigonometry"
+    ],
+    "latex": "z_{1}z_{2} = \\rho_{1}\\rho_{2}\\,\\operatorname{cis}(\\theta_{1} + \\theta_{2}) \\qquad \\dfrac{z_{1}}{z_{2}} = \\dfrac{\\rho_{1}}{\\rho_{2}}\\,\\operatorname{cis}(\\theta_{1} - \\theta_{2})",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/produit-quotient-complexes/"
+  },
+  {
     "id": "produit-matriciel",
     "title": "Produit matriciel",
     "summary": "Le coefficient de la ligne i et de la colonne j du produit AB est la somme des produits des coefficients de la ligne i de A par ceux de la colonne j de B.",
@@ -1036,6 +3728,306 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/produit-matriciel/"
+  },
+  {
+    "id": "produit-scalaire",
+    "title": "Produit scalaire",
+    "summary": "Le produit scalaire de deux vecteurs est un nombre. Il vaut ‖u‖·‖v‖·cos θ, ou xx' + yy' avec les coordonnées, et il est nul si les vecteurs sont orthogonaux.",
+    "keywords": [
+      "vecteurs",
+      "angle",
+      "orthogonaux",
+      "norme",
+      "coordonnées"
+    ],
+    "aliases": [
+      "produit scalaire",
+      "orthogonalité",
+      "angle entre deux vecteurs",
+      "vecteurs perpendiculaires",
+      "dot product"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 3,
+    "topics": [
+      "vectors",
+      "dot-product"
+    ],
+    "latex": "\\vec{u} \\cdot \\vec{v} = \\lVert\\vec{u}\\rVert \\times \\lVert\\vec{v}\\rVert \\times \\cos\\theta = x\\,x^{\\prime} + y\\,y^{\\prime}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/produit-scalaire/"
+  },
+  {
+    "id": "produit-scalaire-norme-espace",
+    "title": "Produit scalaire, norme et distance dans l'espace",
+    "summary": "Dans l'espace, le produit scalaire et la norme s'obtiennent en ajoutant une troisième coordonnée. Deux vecteurs sont orthogonaux si leur produit scalaire est nul.",
+    "keywords": [
+      "espace",
+      "trois dimensions",
+      "produit scalaire",
+      "norme",
+      "distance",
+      "angle"
+    ],
+    "aliases": [
+      "produit scalaire 3D",
+      "distance dans l'espace",
+      "norme d'un vecteur de l'espace",
+      "angle entre deux vecteurs"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "vectors",
+      "dot-product",
+      "coordinates"
+    ],
+    "latex": "\\vec{u} \\cdot \\vec{v} = x_{u}x_{v} + y_{u}y_{v} + z_{u}z_{v} = \\lVert\\vec{u}\\rVert\\,\\lVert\\vec{v}\\rVert\\cos\\theta",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/produit-scalaire-norme-espace/"
+  },
+  {
+    "id": "produit-vectoriel",
+    "title": "Produit vectoriel",
+    "summary": "Le produit vectoriel de deux vecteurs de l'espace est un vecteur orthogonal aux deux. Sa norme est ‖u‖·‖v‖·sin θ, l'aire du parallélogramme qu'ils engendrent.",
+    "keywords": [
+      "produit vectoriel",
+      "vecteur orthogonal",
+      "aire",
+      "espace",
+      "normale"
+    ],
+    "aliases": [
+      "produit vectoriel",
+      "cross product",
+      "vecteur normal",
+      "aire d'un parallélogramme",
+      "règle de la main droite"
+    ],
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "vectors",
+      "cross-product"
+    ],
+    "latex": "\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} y_{u}z_{v} - z_{u}y_{v} \\\\ z_{u}x_{v} - x_{u}z_{v} \\\\ x_{u}y_{v} - y_{u}x_{v} \\end{pmatrix}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/produit-vectoriel/"
+  },
+  {
+    "id": "puissances-fractionnaires",
+    "title": "Puissances à exposant fractionnaire",
+    "summary": "Un exposant fractionnaire n/p désigne la racine p-ième de a puissance n. Par exemple a^(1/2) est la racine carrée de a.",
+    "keywords": [
+      "racine",
+      "exposant fractionnaire",
+      "puissance",
+      "racine cubique"
+    ],
+    "aliases": [
+      "exposant rationnel",
+      "racine cubique",
+      "racine p-ième",
+      "puissance fractionnaire",
+      "a puissance un demi"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "powers",
+      "square-roots"
+    ],
+    "latex": "a^{n/p} = \\sqrt[p]{a^{n}} \\quad (a > 0)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/puissances-fractionnaires/"
+  },
+  {
+    "id": "racines-nieme-unite",
+    "title": "Racines n-ièmes de l'unité",
+    "summary": "L'équation z^n = 1 a exactement n solutions complexes, régulièrement réparties sur le cercle unité, de la forme e^(2ikπ/n).",
+    "keywords": [
+      "racines",
+      "unité",
+      "polygone régulier",
+      "cercle unité",
+      "complexe"
+    ],
+    "aliases": [
+      "racines de l'unité",
+      "polygone régulier",
+      "z puissance n égale 1",
+      "racines cubiques de 1"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 4,
+    "topics": [
+      "complex-numbers",
+      "roots"
+    ],
+    "latex": "z_{k} = e^{\\,2ik\\pi / n} \\quad (k = 0,\\,1,\\,\\dots,\\,n - 1)",
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/racines-nieme-unite/"
+  },
+  {
+    "id": "conversion-radians-degres",
+    "title": "Radians et degrés",
+    "summary": "Un tour complet vaut 360 degrés ou 2π radians. On passe d'une unité à l'autre en multipliant par π/180 ou par 180/π.",
+    "keywords": [
+      "radian",
+      "degré",
+      "angle",
+      "tour",
+      "cercle unité",
+      "longueur d'arc"
+    ],
+    "aliases": [
+      "radian",
+      "conversion degrés radians",
+      "angle en radians",
+      "pi radians",
+      "cercle trigonométrique"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 1,
+    "topics": [
+      "radians",
+      "angles",
+      "unit-circle"
+    ],
+    "latex": "\\alpha_{\\text{rad}} = \\alpha_{\\text{deg}} \\times \\dfrac{\\pi}{180}",
+    "graph": true,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/conversion-radians-degres/"
+  },
+  {
+    "id": "regle-de-cramer",
+    "title": "Règle de Cramer",
+    "summary": "Un système linéaire de matrice A dont le déterminant n'est pas nul a une solution unique, donnée par xi = det(Ai) / det(A).",
+    "keywords": [
+      "système",
+      "déterminant",
+      "Cramer",
+      "solution unique",
+      "matrice"
+    ],
+    "aliases": [
+      "système cramérien",
+      "résolution de système",
+      "méthode des déterminants",
+      "système linéaire"
+    ],
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "matrices",
+      "determinant",
+      "equations"
+    ],
+    "latex": "x_{i} = \\dfrac{\\det A_{i}}{\\det A} \\quad (\\det A \\neq 0)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/regle-de-cramer/"
+  },
+  {
+    "id": "regle-hopital",
+    "title": "Règle de l'Hôpital",
+    "summary": "Pour une limite de f/g de forme 0/0 ou ∞/∞, on peut dériver le numérateur et le dénominateur séparément, si la limite du nouveau quotient existe.",
+    "keywords": [
+      "forme indéterminée",
+      "limite",
+      "dérivée",
+      "quotient",
+      "0 sur 0"
+    ],
+    "aliases": [
+      "règle de l'Hôpital",
+      "règle de L'Hospital",
+      "forme indéterminée",
+      "limite d'un quotient"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 6,
+    "difficulty": 3,
+    "topics": [
+      "limits",
+      "derivative"
+    ],
+    "latex": "\\lim_{x \\to a}\\dfrac{f(x)}{g(x)} = \\lim_{x \\to a}\\dfrac{f^{\\prime}(x)}{g^{\\prime}(x)} \\quad \\text{si } \\dfrac{0}{0} \\text{ ou } \\dfrac{\\infty}{\\infty},\\;g'(x)\\neq0\\text{ près de }a,\\text{ et }\\lim_{x\\to a}\\dfrac{f^{\\prime}(x)}{g^{\\prime}(x)}\\text{ existe}",
+    "originYear": 1696,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/regle-hopital/"
+  },
+  {
+    "id": "regle-trois-sigmas",
+    "title": "Règle des trois sigmas (loi normale)",
+    "summary": "Pour une loi normale, environ 68 % des valeurs sont à moins d'un écart type de la moyenne, 95 % à moins de deux et 99,7 % à moins de trois.",
+    "keywords": [
+      "loi normale",
+      "écart type",
+      "95 %",
+      "68 %",
+      "99,7 %",
+      "intervalle"
+    ],
+    "aliases": [
+      "règle 68-95-99.7",
+      "loi normale",
+      "trois sigmas",
+      "intervalle à 95 %",
+      "écart type et moyenne"
+    ],
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 2,
+    "topics": [
+      "gaussian",
+      "standard-deviation",
+      "probability"
+    ],
+    "latex": "P(\\mu - \\sigma < X < \\mu + \\sigma) \\approx 68\\,\\% \\quad P(\\mu - 2\\sigma < X < \\mu + 2\\sigma) \\approx 95\\,\\% \\quad P(\\mu - 3\\sigma < X < \\mu + 3\\sigma) \\approx 99{,}7\\,\\%",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/regle-trois-sigmas/"
   },
   {
     "id": "regles-puissances",
@@ -1072,6 +4064,39 @@
     "url": "/fr/formules/regles-puissances/"
   },
   {
+    "id": "racine-carree-regles",
+    "title": "Règles de calcul sur les racines carrées",
+    "summary": "La racine carrée d'un produit est le produit des racines carrées. Même règle pour un quotient, mais pas pour une somme.",
+    "keywords": [
+      "racine carrée",
+      "simplifier",
+      "radical",
+      "carré parfait"
+    ],
+    "aliases": [
+      "racine carrée",
+      "simplifier une racine",
+      "produit de racines",
+      "racine d'un quotient",
+      "radical"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "square-roots",
+      "powers"
+    ],
+    "latex": "\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b} \\quad (a \\geq 0,\\ b \\geq 0)",
+    "originYear": -1800,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/racine-carree-regles/"
+  },
+  {
     "id": "identite-trigonometrique",
     "title": "Relation fondamentale de la trigonométrie",
     "summary": "Pour tout angle θ, le carré du cosinus plus le carré du sinus vaut 1.",
@@ -1101,6 +4126,39 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/identite-trigonometrique/"
+  },
+  {
+    "id": "equation-premier-degre",
+    "title": "Résoudre une équation du premier degré",
+    "summary": "L'équation ax + b = 0, avec a non nul, a pour unique solution x = −b/a. On l'obtient en isolant x par des opérations inverses.",
+    "keywords": [
+      "équation",
+      "inconnue",
+      "solution",
+      "opération inverse"
+    ],
+    "aliases": [
+      "équation du premier degré",
+      "équation à une inconnue",
+      "isoler x",
+      "résoudre une équation",
+      "ax+b=0"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 1,
+    "topics": [
+      "equations",
+      "linear-functions"
+    ],
+    "latex": "ax + b = 0 \\iff x = -\\dfrac{b}{a} \\quad (a \\neq 0)",
+    "originYear": -1650,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/equation-premier-degre/"
   },
   {
     "id": "serie-geometrique",
@@ -1136,6 +4194,40 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/serie-geometrique/"
+  },
+  {
+    "id": "signe-binome-trinome",
+    "title": "Signe d'un binôme et d'un trinôme",
+    "summary": "ax + b a le signe de a à droite de sa racine. ax² + bx + c a le signe de a en dehors de ses racines, et le signe opposé entre elles.",
+    "keywords": [
+      "signe",
+      "inéquation",
+      "tableau de signes",
+      "racines",
+      "trinôme"
+    ],
+    "aliases": [
+      "tableau de signes",
+      "inéquation",
+      "signe de ax+b",
+      "signe d'un trinôme",
+      "inéquation du second degré"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "inequalities",
+      "quadratic-equations",
+      "linear-functions"
+    ],
+    "latex": "a x + b > 0 \\iff x > -\\dfrac{b}{a} \\quad (a > 0)",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/signe-binome-trinome/"
   },
   {
     "id": "trigonometrie-triangle-rectangle",
@@ -1174,6 +4266,103 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/trigonometrie-triangle-rectangle/"
+  },
+  {
+    "id": "somme-angles-polygone",
+    "title": "Somme des angles d'un polygone convexe",
+    "summary": "La somme des angles d'un polygone convexe à n côtés vaut (n − 2) × 180 degrés. Pour un polygone régulier, chaque angle vaut cette somme divisée par n.",
+    "keywords": [
+      "polygone convexe",
+      "angle intérieur",
+      "triangulation",
+      "polygone régulier"
+    ],
+    "aliases": [
+      "angles d'un polygone",
+      "angle d'un polygone régulier",
+      "somme des angles d'un quadrilatère",
+      "hexagone",
+      "pentagone"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "polygons",
+      "angles"
+    ],
+    "latex": "S = (n - 2) \\times 180^{\\circ}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/somme-angles-polygone/"
+  },
+  {
+    "id": "somme-angles-triangle",
+    "title": "Somme des angles d'un triangle",
+    "summary": "Dans un triangle, la somme des trois angles est toujours égale à 180 degrés.",
+    "keywords": [
+      "angle",
+      "180 degrés",
+      "triangle",
+      "angle manquant"
+    ],
+    "aliases": [
+      "angles d'un triangle",
+      "somme des angles",
+      "triangle équilatéral",
+      "triangle isocèle"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 1,
+    "topics": [
+      "triangles",
+      "angles"
+    ],
+    "latex": "\\widehat{A} + \\widehat{B} + \\widehat{C} = 180^{\\circ}",
+    "originYear": -300,
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/somme-angles-triangle/"
+  },
+  {
+    "id": "somme-carres",
+    "title": "Somme des carrés des premiers entiers",
+    "summary": "La somme des carrés des entiers de 1 à n vaut n(n+1)(2n+1)/6.",
+    "keywords": [
+      "somme",
+      "carrés",
+      "cubes",
+      "récurrence",
+      "formule"
+    ],
+    "aliases": [
+      "somme des carrés",
+      "nombres pyramidaux",
+      "somme des cubes",
+      "démonstration par récurrence"
+    ],
+    "subject": "math",
+    "domain": "discrete",
+    "level": 4,
+    "difficulty": 3,
+    "topics": [
+      "sums",
+      "induction"
+    ],
+    "latex": "1^{2} + 2^{2} + \\dots + n^{2} = \\dfrac{n(n + 1)(2n + 1)}{6}",
+    "originYear": -225,
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/somme-carres/"
   },
   {
     "id": "somme-premiers-entiers",
@@ -1312,6 +4501,42 @@
     "url": "/fr/formules/suite-geometrique/"
   },
   {
+    "id": "relations-tangente-cotangente",
+    "title": "Tangente, cotangente, sécante et cosécante",
+    "summary": "tan x = sin x / cos x, cot x = cos x / sin x, et 1 + tan² x = 1 / cos² x. La sécante et la cosécante sont les inverses du cosinus et du sinus.",
+    "keywords": [
+      "tangente",
+      "cotangente",
+      "sécante",
+      "cosécante",
+      "rapports trigonométriques"
+    ],
+    "aliases": [
+      "tangente",
+      "cotangente",
+      "sécante",
+      "cosécante",
+      "1+tan²",
+      "cotan"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "trigonometry",
+      "tangent",
+      "sine",
+      "cosine"
+    ],
+    "latex": "\\tan x = \\dfrac{\\sin x}{\\cos x} \\qquad \\cot x = \\dfrac{\\cos x}{\\sin x} = \\dfrac{1}{\\tan x}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/relations-tangente-cotangente/"
+  },
+  {
     "id": "theoreme-de-bayes",
     "title": "Théorème de Bayes",
     "summary": "La formule de Bayes permet d'inverser un conditionnement et de calculer P(A sachant B) à partir de P(B sachant A).",
@@ -1448,6 +4673,105 @@
     "url": "/fr/formules/theoreme-fondamental-analyse/"
   },
   {
+    "id": "valeur-absolue-racine-carree",
+    "title": "Valeur absolue et racine d'un carré",
+    "summary": "La valeur absolue d'un nombre est sa distance à zéro. La racine carrée de a au carré vaut |a|, et non a.",
+    "keywords": [
+      "valeur absolue",
+      "distance",
+      "racine carrée",
+      "signe"
+    ],
+    "aliases": [
+      "valeur absolue",
+      "racine de a au carré",
+      "distance sur la droite",
+      "équation avec valeur absolue"
+    ],
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "absolute-value",
+      "square-roots"
+    ],
+    "latex": "\\sqrt{a^{2}} = \\lvert a \\rvert = \\begin{cases} a & \\text{si } a \\geq 0 \\\\ -a & \\text{si } a < 0 \\end{cases}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/valeur-absolue-racine-carree/"
+  },
+  {
+    "id": "valeur-moyenne",
+    "title": "Valeur moyenne d'une fonction",
+    "summary": "La valeur moyenne d'une fonction continue sur [a ; b] est son intégrale divisée par la longueur b − a de l'intervalle.",
+    "keywords": [
+      "intégrale",
+      "moyenne",
+      "rectangle",
+      "intervalle",
+      "fonction continue"
+    ],
+    "aliases": [
+      "valeur moyenne",
+      "moyenne d'une fonction",
+      "moyenne intégrale",
+      "hauteur moyenne"
+    ],
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "integral",
+      "mean"
+    ],
+    "latex": "\\mu = \\dfrac{1}{b - a}\\int_{a}^{b} f(x)\\,dx",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/valeur-moyenne/"
+  },
+  {
+    "id": "angles-remarquables",
+    "title": "Valeurs remarquables du sinus et du cosinus",
+    "summary": "Les angles de 0, 30, 45, 60 et 90 degrés ont des sinus, cosinus et tangentes exactes à connaître sans calculatrice.",
+    "keywords": [
+      "sinus",
+      "cosinus",
+      "tangente",
+      "valeurs exactes",
+      "cercle trigonométrique"
+    ],
+    "aliases": [
+      "angles remarquables",
+      "valeurs exactes",
+      "table de trigonométrie",
+      "sinus de 30 degrés",
+      "cosinus de 60 degrés",
+      "racine de 3 sur 2"
+    ],
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "unit-circle",
+      "sine",
+      "cosine",
+      "tangent"
+    ],
+    "latex": "\\sin\\dfrac{\\pi}{6} = \\dfrac{1}{2} \\quad \\sin\\dfrac{\\pi}{4} = \\dfrac{\\sqrt{2}}{2} \\quad \\sin\\dfrac{\\pi}{3} = \\dfrac{\\sqrt{3}}{2}",
+    "graph": true,
+    "hasProof": true,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/angles-remarquables/"
+  },
+  {
     "id": "variance-ecart-type",
     "title": "Variance et écart type",
     "summary": "La variance mesure la dispersion d'une série autour de sa moyenne. L'écart type en est la racine carrée et s'exprime dans la même unité que les données.",
@@ -1483,6 +4807,75 @@
     "url": "/fr/formules/variance-ecart-type/"
   },
   {
+    "id": "vitesse-moyenne",
+    "title": "Vitesse moyenne",
+    "summary": "La vitesse moyenne est la distance parcourue divisée par la durée du trajet. On en déduit la distance ou la durée avec la même relation.",
+    "keywords": [
+      "vitesse",
+      "distance",
+      "durée",
+      "km/h",
+      "m/s",
+      "trajet"
+    ],
+    "aliases": [
+      "vitesse",
+      "distance temps vitesse",
+      "km/h",
+      "mouvement uniforme",
+      "durée d'un trajet"
+    ],
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 1,
+    "topics": [
+      "speed",
+      "proportionality"
+    ],
+    "latex": "v = \\dfrac{d}{t}",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/vitesse-moyenne/"
+  },
+  {
+    "id": "volume-cone-pyramide",
+    "title": "Volume d'un cône et d'une pyramide",
+    "summary": "Le volume d'une pyramide ou d'un cône est le tiers de l'aire de sa base multipliée par sa hauteur.",
+    "keywords": [
+      "pyramide",
+      "cône",
+      "base",
+      "hauteur",
+      "tiers"
+    ],
+    "aliases": [
+      "volume d'une pyramide",
+      "volume d'un cône",
+      "tiers de base fois hauteur",
+      "cône de révolution"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 3,
+    "topics": [
+      "cone",
+      "pyramid",
+      "volume",
+      "solids"
+    ],
+    "latex": "V = \\dfrac{1}{3} \\times B \\times h",
+    "originYear": -1850,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/volume-cone-pyramide/"
+  },
+  {
     "id": "volume-cylindre",
     "title": "Volume d'un cylindre",
     "summary": "Le volume d'un cylindre est l'aire de sa base multipliée par sa hauteur. Pour un cylindre de révolution, V = πr²h.",
@@ -1515,5 +4908,140 @@
     "hasHistory": true,
     "hasExercises": true,
     "url": "/fr/formules/volume-cylindre/"
+  },
+  {
+    "id": "volume-pave",
+    "title": "Volume d'un pavé droit et d'un cube",
+    "summary": "Le volume d'un pavé droit est le produit de sa longueur, de sa largeur et de sa hauteur. Pour un cube de côté c, il vaut c au cube.",
+    "keywords": [
+      "volume",
+      "cm³",
+      "litre",
+      "boîte",
+      "aquarium"
+    ],
+    "aliases": [
+      "volume d'un cube",
+      "volume d'une boîte",
+      "pavé droit",
+      "parallélépipède rectangle",
+      "litre"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 2,
+    "difficulty": 2,
+    "topics": [
+      "volume",
+      "solids",
+      "cube"
+    ],
+    "latex": "V = L \\times \\ell \\times h",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/volume-pave/"
+  },
+  {
+    "id": "volume-tetraedre",
+    "title": "Volume d'un tétraèdre",
+    "summary": "Un tétraèdre ABCD a pour volume un tiers de l'aire de sa base fois sa hauteur, ou un sixième de la valeur absolue du produit mixte de ses arêtes.",
+    "keywords": [
+      "tétraèdre",
+      "produit vectoriel",
+      "produit mixte",
+      "base",
+      "hauteur"
+    ],
+    "aliases": [
+      "tétraèdre",
+      "produit mixte",
+      "volume d'une pyramide à base triangulaire"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "topics": [
+      "solids",
+      "vectors",
+      "volume"
+    ],
+    "latex": "V = \\dfrac{1}{6}\\,\\bigl\\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\bigr\\rVert \\times h",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/volume-tetraedre/"
+  },
+  {
+    "id": "volume-prisme",
+    "title": "Volume et aire d'un prisme droit",
+    "summary": "Le volume d'un prisme droit est l'aire de sa base multipliée par sa hauteur. Son aire latérale est le périmètre de la base fois la hauteur.",
+    "keywords": [
+      "prisme",
+      "base",
+      "hauteur",
+      "volume",
+      "aire latérale"
+    ],
+    "aliases": [
+      "prisme droit",
+      "volume d'un prisme",
+      "prisme triangulaire",
+      "aire latérale d'un prisme"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "topics": [
+      "solids",
+      "volume",
+      "area"
+    ],
+    "latex": "V = A_{\\text{base}} \\times h",
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": false,
+    "hasExercises": true,
+    "url": "/fr/formules/volume-prisme/"
+  },
+  {
+    "id": "volume-sphere",
+    "title": "Volume et aire d'une sphère",
+    "summary": "Une boule de rayon r a pour volume (4/3)πr³, et la sphère qui la limite a pour aire 4πr².",
+    "keywords": [
+      "sphère",
+      "boule",
+      "rayon",
+      "volume",
+      "aire",
+      "Archimède"
+    ],
+    "aliases": [
+      "volume d'une boule",
+      "aire d'une sphère",
+      "boule",
+      "sphère",
+      "surface d'une sphère"
+    ],
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 3,
+    "topics": [
+      "sphere",
+      "volume",
+      "solids"
+    ],
+    "latex": "V = \\dfrac{4}{3}\\,\\pi r^{3}",
+    "originYear": -225,
+    "graph": false,
+    "hasProof": false,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/volume-sphere/"
   }
 ]

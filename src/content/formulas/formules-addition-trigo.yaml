@@ -17,4 +17,4 @@ variables:
 prerequisites: [identite-trigonometrique, loi-des-cosinus]
 related: [formules-duplication, euler-formule, angles-remarquables]
 confusedWith: []
-status: draft
+status: published

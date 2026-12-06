@@ -16,4 +16,4 @@ variables:
 prerequisites: [aire-triangle]
 related: [aire-parallelogramme]
 confusedWith: []
-status: draft
+status: published

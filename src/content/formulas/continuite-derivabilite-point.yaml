@@ -13,4 +13,4 @@ variables:
 prerequisites: [nombre-derive, limites-usuelles]
 related: [asymptotes-verticale-horizontale, valeur-absolue-racine-carree]
 confusedWith: []
-status: draft
+status: published

@@ -1,6 +1,6 @@
 order: 4
 levels: [6, 7]
-status: draft
+status: published
 steps:
   - id: suites-series
     formulas: [serie-geometrique]

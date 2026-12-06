@@ -15,4 +15,4 @@ variables:
 prerequisites: [asymptotes-verticale-horizontale]
 related: [limites-usuelles, signe-binome-trinome]
 confusedWith: []
-status: draft
+status: published

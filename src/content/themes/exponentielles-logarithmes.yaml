@@ -4,4 +4,4 @@ domain: calculus
 icon: sigma
 levels: [5, 5]
 formulas: [exponentielle-proprietes, logarithme-proprietes, logarithmes-base-a, limites-definissant-e]
-status: draft
+status: published

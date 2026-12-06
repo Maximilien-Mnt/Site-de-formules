@@ -17,4 +17,4 @@ variables:
 prerequisites: [moyenne-arithmetique]
 related: [distance-plan, equation-cercle]
 confusedWith: []
-status: draft
+status: published

@@ -23,4 +23,4 @@ variables:
 prerequisites: [exponentielle-proprietes, theoreme-fondamental-analyse]
 related: [integrale-gaussienne, esperance-variance-discrete, loi-binomiale]
 confusedWith: []
-status: draft
+status: published

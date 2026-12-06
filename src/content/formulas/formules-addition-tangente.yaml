@@ -15,4 +15,4 @@ variables:
 prerequisites: [formules-addition-trigo, relations-tangente-cotangente]
 related: [formules-duplication, formules-angle-moitie]
 confusedWith: []
-status: draft
+status: published

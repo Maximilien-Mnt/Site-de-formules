@@ -13,4 +13,4 @@ variables:
 prerequisites: [probabilite-equiprobable]
 related: [inclusion-exclusion, probabilite-conditionnelle]
 confusedWith: []
-status: draft
+status: published

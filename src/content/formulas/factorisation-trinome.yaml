@@ -17,4 +17,4 @@ variables:
 prerequisites: [discriminant-trinome]
 related: [viete-somme-produit, forme-canonique-trinome, signe-binome-trinome]
 confusedWith: []
-status: draft
+status: published

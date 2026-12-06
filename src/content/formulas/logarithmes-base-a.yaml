@@ -22,4 +22,4 @@ variables:
 prerequisites: [logarithme-proprietes]
 related: [derivees-base-a, exponentielle-proprietes]
 confusedWith: []
-status: draft
+status: published

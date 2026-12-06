@@ -18,4 +18,4 @@ variables:
 prerequisites: [equations-plan-espace, distance-point-droite]
 related: [distance-point-droite-espace, produit-scalaire-norme-espace]
 confusedWith: []
-status: draft
+status: published

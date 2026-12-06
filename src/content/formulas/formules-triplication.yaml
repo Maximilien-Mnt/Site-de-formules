@@ -12,4 +12,4 @@ variables:
 prerequisites: [formules-addition-trigo, formules-duplication]
 related: [formules-addition-tangente]
 confusedWith: []
-status: draft
+status: published

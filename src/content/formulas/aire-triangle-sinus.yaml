@@ -15,4 +15,4 @@ variables:
 prerequisites: [aire-triangle, trigonometrie-triangle-rectangle]
 related: [loi-des-sinus, formule-heron]
 confusedWith: []
-status: draft
+status: published

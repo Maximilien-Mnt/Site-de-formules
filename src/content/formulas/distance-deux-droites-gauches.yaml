@@ -15,4 +15,4 @@ variables:
 prerequisites: [produit-vectoriel, distance-point-droite-espace]
 related: [volume-tetraedre]
 confusedWith: []
-status: draft
+status: published

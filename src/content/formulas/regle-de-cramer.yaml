@@ -14,4 +14,4 @@ variables:
 prerequisites: [determinant-inverse-2x2]
 related: [determinant-3x3-sarrus, inverse-matrice-adjointe]
 confusedWith: []
-status: draft
+status: published

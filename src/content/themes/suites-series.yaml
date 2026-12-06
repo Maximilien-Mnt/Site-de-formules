@@ -4,4 +4,4 @@ domain: calculus
 icon: waypoints
 levels: [4, 6]
 formulas: [somme-premiers-entiers, suite-arithmetique, suite-geometrique, somme-carres, limite-suite-geometrique, serie-geometrique]
-status: draft
+status: published

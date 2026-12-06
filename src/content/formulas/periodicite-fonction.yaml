@@ -17,4 +17,4 @@ variables:
 prerequisites: [fonction-affine, conversion-radians-degres]
 related: [parite-fonction, angles-remarquables]
 confusedWith: []
-status: draft
+status: published

@@ -20,4 +20,4 @@ variables:
 prerequisites: [distance-plan]
 related: [euler-formule, forme-trigonometrique-moivre]
 confusedWith: []
-status: draft
+status: published

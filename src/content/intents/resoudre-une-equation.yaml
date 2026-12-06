@@ -1,4 +1,4 @@
 order: 6
 domain: algebra
 formulas: [equation-premier-degre, discriminant-trinome, discriminant-reduit, viete-somme-produit, factorisation-trinome, valeur-absolue-racine-carree, conditions-existence]
-status: draft
+status: published

@@ -14,4 +14,4 @@ variables:
 prerequisites: [formules-addition-trigo]
 related: [angles-remarquables, euler-formule]
 confusedWith: []
-status: draft
+status: published

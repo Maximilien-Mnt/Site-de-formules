@@ -16,4 +16,4 @@ variables:
 prerequisites: [determinant-inverse-2x2, produit-scalaire]
 related: [aire-triangle-coordonnees, volume-tetraedre, produit-scalaire-norme-espace]
 confusedWith: [produit-scalaire]
-status: draft
+status: published

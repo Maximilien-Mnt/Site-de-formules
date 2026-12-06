@@ -10,7 +10,7 @@ variants:
   - id: reduced
     latex: 'y = a\,x + b'
   - id: two-points
-    latex: 'y - y_{A} = \dfrac{y_{B} - y_{A}}{x_{B} - x_{A}}\,(x - x_{A})'
+    latex: 'y - y_{A} = \dfrac{y_{B} - y_{A}}{x_{B} - x_{A}}\,(x - x_{A}) \quad (x_{A} \neq x_{B})'
 variables:
   - { symbol: 'A' }
   - { symbol: 'X' }
@@ -21,4 +21,6 @@ variables:
 prerequisites: [fonction-affine, vecteur-coordonnees-norme]
 related: [equation-droite-cartesienne, droites-paralleles-perpendiculaires, colinearite-vecteurs]
 confusedWith: []
-status: draft
+status: published
+
+

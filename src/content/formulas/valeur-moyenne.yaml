@@ -15,4 +15,4 @@ variables:
 prerequisites: [theoreme-fondamental-analyse, moyenne-arithmetique]
 related: [integrale-gaussienne]
 confusedWith: []
-status: draft
+status: published

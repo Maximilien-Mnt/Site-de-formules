@@ -16,4 +16,4 @@ variables:
 prerequisites: [relation-addition-soustraction]
 related: [fonction-affine]
 confusedWith: []
-status: draft
+status: published

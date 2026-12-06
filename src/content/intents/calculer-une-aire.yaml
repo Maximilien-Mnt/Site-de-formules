@@ -1,4 +1,4 @@
 order: 1
 domain: geometry
 formulas: [aire-rectangle, aire-triangle, aire-parallelogramme, aire-trapeze, aire-losange, aire-disque, aires-solides, aire-triangle-sinus, formule-heron, aire-triangle-coordonnees, aire-volume-integrales]
-status: draft
+status: published

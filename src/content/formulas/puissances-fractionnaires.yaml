@@ -16,4 +16,4 @@ variables:
 prerequisites: [regles-puissances, racine-carree-regles]
 related: [derivees-usuelles]
 confusedWith: []
-status: draft
+status: published

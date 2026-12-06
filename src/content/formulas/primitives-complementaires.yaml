@@ -20,4 +20,4 @@ variables:
 prerequisites: [primitives-usuelles, derivees-trigo-inverses]
 related: [derivees-base-a, integration-quasi-immediate]
 confusedWith: []
-status: draft
+status: published

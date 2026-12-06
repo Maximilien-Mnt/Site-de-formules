@@ -4,4 +4,4 @@ domain: algebra
 icon: orbit
 levels: [5, 5]
 formulas: [module-complexe, forme-polaire-conversion, produit-quotient-complexes, forme-trigonometrique-moivre, euler-formule, racines-nieme-unite]
-status: draft
+status: published

@@ -19,4 +19,4 @@ variables:
 prerequisites: [volume-pave, aire-triangle]
 related: [volume-cylindre, aires-solides]
 confusedWith: []
-status: draft
+status: published

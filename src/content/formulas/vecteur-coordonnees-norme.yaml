@@ -15,4 +15,4 @@ variables:
 prerequisites: [pythagore]
 related: [distance-plan, milieu-segment, colinearite-vecteurs]
 confusedWith: []
-status: draft
+status: published

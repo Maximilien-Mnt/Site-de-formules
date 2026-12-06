@@ -4,4 +4,4 @@ domain: trigonometry
 icon: activity
 levels: [4, 5]
 formulas: [conversion-radians-degres, angles-remarquables, identite-trigonometrique, relations-tangente-cotangente, formules-addition-trigo, formules-addition-tangente, formules-duplication, formules-triplication, formules-angle-moitie, formules-simpson]
-status: draft
+status: published

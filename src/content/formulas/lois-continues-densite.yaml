@@ -20,4 +20,4 @@ variables:
 prerequisites: [theoreme-fondamental-analyse, fonction-repartition]
 related: [loi-uniforme-exponentielle, integrale-gaussienne, esperance-variance-discrete]
 confusedWith: []
-status: draft
+status: published

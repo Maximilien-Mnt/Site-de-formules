@@ -13,4 +13,4 @@ variables:
 prerequisites: [limites-usuelles]
 related: [asymptote-oblique, conditions-existence]
 confusedWith: []
-status: draft
+status: published

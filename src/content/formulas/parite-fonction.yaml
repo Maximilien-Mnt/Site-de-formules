@@ -15,4 +15,4 @@ variables:
 prerequisites: [fonction-affine]
 related: [periodicite-fonction, regles-puissances]
 confusedWith: []
-status: draft
+status: published

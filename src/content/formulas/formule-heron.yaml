@@ -16,4 +16,4 @@ variables:
 prerequisites: [aire-triangle]
 related: [aire-triangle-sinus, loi-des-cosinus]
 confusedWith: []
-status: draft
+status: published

@@ -18,4 +18,4 @@ variables:
 prerequisites: [trigonometrie-triangle-rectangle, somme-angles-triangle]
 related: [loi-des-cosinus, aire-triangle-sinus]
 confusedWith: [loi-des-cosinus]
-status: draft
+status: published

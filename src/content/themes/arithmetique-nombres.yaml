@@ -3,4 +3,4 @@ domain: number-theory
 icon: hash
 levels: [4, 5]
 formulas: [pgcd-euclide, identite-bezout, congruences]
-status: draft
+status: published

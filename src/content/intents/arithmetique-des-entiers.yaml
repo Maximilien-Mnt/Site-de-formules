@@ -1,4 +1,4 @@
 order: 26
 domain: number-theory
 formulas: [division-euclidienne, pgcd-euclide, identite-bezout, congruences]
-status: draft
+status: published

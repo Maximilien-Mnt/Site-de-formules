@@ -1,4 +1,4 @@
 order: 20
 domain: linear-algebra
 formulas: [determinant-inverse-2x2, determinant-3x3-sarrus, regle-de-cramer, inverse-matrice-adjointe, produit-matriciel]
-status: draft
+status: published

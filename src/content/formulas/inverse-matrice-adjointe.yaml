@@ -16,4 +16,4 @@ variables:
 prerequisites: [determinant-inverse-2x2, determinant-3x3-sarrus]
 related: [regle-de-cramer, produit-matriciel]
 confusedWith: []
-status: draft
+status: published

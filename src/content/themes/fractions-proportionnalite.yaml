@@ -4,4 +4,4 @@ domain: arithmetic
 icon: percent
 levels: [2, 3]
 formulas: [fractions-equivalentes, operations-fractions, produit-en-croix, pourcentage, evolution-pourcentage, vitesse-moyenne]
-status: draft
+status: published

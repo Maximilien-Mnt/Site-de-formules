@@ -12,6 +12,18 @@
     "url": "/fr/exercices/pourcentage-calcul-01/"
   },
   {
+    "id": "radians-reconnaitre-02",
+    "title": "À combien de degrés correspond π/4 ?",
+    "statement": "Un angle mesure $\\dfrac{\\pi}{4}$ radian. Combien mesure-t-il en degrés ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/radians-reconnaitre-02/"
+  },
+  {
     "id": "canonique-abscisse-04",
     "title": "Abscisse du sommet",
     "statement": "Quelle est l'abscisse $\\alpha$ du sommet de la parabole $f(x) = 2x^{2} - 8x + 3$ ?\n",
@@ -22,6 +34,30 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/canonique-abscisse-04/"
+  },
+  {
+    "id": "fractions-ops-somme-01",
+    "title": "Additionner deux fractions",
+    "statement": "Calcule $\\dfrac{1}{2} + \\dfrac{1}{3}$. Donne le résultat sous forme décimale, arrondi au dix-millième\n(ou sous forme de fraction).\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/fractions-ops-somme-01/"
+  },
+  {
+    "id": "aire-sinus-calcul-01",
+    "title": "Aire avec deux côtés et un angle",
+    "statement": "Un triangle a deux côtés de $6$ cm et $8$ cm qui forment un angle de $30^\\circ$ (on rappelle que $\\sin 30^\\circ = 0{,}5$).\nCalcule son aire, en cm².\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aire-sinus-calcul-01/"
   },
   {
     "id": "aire-disque-01",
@@ -48,6 +84,42 @@
     "url": "/fr/exercices/aire-rectangle-jardin-02/"
   },
   {
+    "id": "aire-losange-calcul-01",
+    "title": "Aire d'un losange",
+    "statement": "Un losange a des diagonales de $10$ cm et de $6$ cm.\nCalcule son aire, en cm².\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aire-losange-calcul-01/"
+  },
+  {
+    "id": "aire-parallelogramme-calcul-01",
+    "title": "Aire d'un parallélogramme",
+    "statement": "Un parallélogramme a une base de $8$ cm et une hauteur de $5$ cm.\nCalcule son aire, en cm².\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 2,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aire-parallelogramme-calcul-01/"
+  },
+  {
+    "id": "arc-secteur-02",
+    "title": "Aire d'un quart de disque",
+    "statement": "Un secteur circulaire a un rayon de $4$ cm et un angle au centre de $90^\\circ$. Quelle est son aire ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/arc-secteur-02/"
+  },
+  {
     "id": "aire-rectangle-calcul-01",
     "title": "Aire d'un rectangle",
     "statement": "Un rectangle mesure 9 cm de long et 4 cm de large.\nCalcule son aire, en cm².\n",
@@ -58,6 +130,18 @@
     "kind": "numeric",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/aire-rectangle-calcul-01/"
+  },
+  {
+    "id": "aire-trapeze-calcul-01",
+    "title": "Aire d'un trapèze",
+    "statement": "Un trapèze a pour bases $10$ cm et $6$ cm, et pour hauteur $4$ cm.\nCalcule son aire, en cm².\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aire-trapeze-calcul-01/"
   },
   {
     "id": "aire-triangle-calcul-01",
@@ -72,6 +156,114 @@
     "url": "/fr/exercices/aire-triangle-calcul-01/"
   },
   {
+    "id": "heron-calcul-01",
+    "title": "Aire d'un triangle 13, 14, 15",
+    "statement": "Un triangle a des côtés de $13$ cm, $14$ cm et $15$ cm. Calcule son aire, en cm².\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 4,
+    "url": "/fr/exercices/heron-calcul-01/"
+  },
+  {
+    "id": "aire-coord-calcul-01",
+    "title": "Aire d'un triangle par les coordonnées",
+    "statement": "Calcule l'aire du triangle $ABC$ avec $A(0\\,;\\,0)$, $B(4\\,;\\,0)$ et $C(1\\,;\\,3)$.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/aire-coord-calcul-01/"
+  },
+  {
+    "id": "aire-courbes-calcul-01",
+    "title": "Aire entre une droite et une parabole",
+    "statement": "Calcule l'aire du domaine compris entre les courbes de $y = x$ et de $y = x^{2}$ sur $[0\\,;\\,1]$ (valeur décimale).\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/aire-courbes-calcul-01/"
+  },
+  {
+    "id": "aires-solides-cylindre-02",
+    "title": "Aire latérale d'un cylindre",
+    "statement": "Un cylindre a un rayon de $3$ cm et une hauteur de $10$ cm. Quelle est son aire latérale ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aires-solides-cylindre-02/"
+  },
+  {
+    "id": "prisme-lateral-02",
+    "title": "Aire latérale d'un prisme",
+    "statement": "Un prisme droit a une base de périmètre $12$ cm et une hauteur de $5$ cm. Quelle est son aire latérale ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/prisme-lateral-02/"
+  },
+  {
+    "id": "aires-solides-pave-01",
+    "title": "Aire totale d'un pavé",
+    "statement": "Un pavé droit mesure $5$ cm, $4$ cm et $3$ cm. Calcule son aire totale, en cm².\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aires-solides-pave-01/"
+  },
+  {
+    "id": "arrangements-anagrammes-02",
+    "title": "Anagrammes de MATHS",
+    "statement": "Combien d'anagrammes (avec ou sans sens) peut-on former avec les $5$ lettres distinctes du mot MATHS ?\n",
+    "subject": "math",
+    "domain": "discrete",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/arrangements-anagrammes-02/"
+  },
+  {
+    "id": "inclusion-langues-02",
+    "title": "Anglais et allemand",
+    "statement": "Dans un groupe de $40$ élèves, chacun apprend au moins une langue parmi l'anglais et l'allemand. $25$ apprennent l'anglais et $20$ apprennent l'allemand.\nCombien apprennent les deux langues ?\n",
+    "subject": "math",
+    "domain": "discrete",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/inclusion-langues-02/"
+  },
+  {
+    "id": "limite-e-approx-01",
+    "title": "Approcher e",
+    "statement": "Calcule $\\left(1 + \\dfrac{1}{1000}\\right)^{1000}$ à la calculatrice, arrondi au dix-millième.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/limite-e-approx-01/"
+  },
+  {
     "id": "taylor-approximation-01",
     "title": "Approcher e^0,5",
     "statement": "À l'aide du développement de $e^{x}$ à l'ordre $3$ autour de $0$, donne une valeur approchée de $e^{0{,}5}$ (arrondie au dix-millième).\n",
@@ -84,6 +276,42 @@
     "url": "/fr/exercices/taylor-approximation-01/"
   },
   {
+    "id": "moivre-argument-02",
+    "title": "Argument d'une puissance",
+    "statement": "Un nombre complexe $z$ a pour argument $\\dfrac{\\pi}{6}$. Quel est un argument de $z^{3}$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/moivre-argument-02/"
+  },
+  {
+    "id": "asymptote-ah-01",
+    "title": "Asymptote horizontale",
+    "statement": "La courbe de $f(x) = \\dfrac{2x + 1}{x - 3}$ admet une asymptote horizontale d'équation $y = b$. Quelle est la valeur de $b$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/asymptote-ah-01/"
+  },
+  {
+    "id": "asymptote-av-02",
+    "title": "Asymptote verticale",
+    "statement": "Quelle est l'asymptote verticale de la courbe de $f(x) = \\dfrac{2x + 1}{x - 3}$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/asymptote-av-02/"
+  },
+  {
     "id": "volume-cylindre-diametre-02",
     "title": "Attention au diamètre",
     "statement": "Une boîte cylindrique a un **diamètre** de $10$ cm et une hauteur de $4$ cm.\nQuel est son volume ?\n",
@@ -94,6 +322,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/volume-cylindre-diametre-02/"
+  },
+  {
+    "id": "vitesse-minutes-02",
+    "title": "Attention aux minutes",
+    "statement": "Un cycliste parcourt $12$ km en $30$ minutes. Quelle est sa vitesse moyenne ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/vitesse-minutes-02/"
   },
   {
     "id": "perimetre-rectangle-unite-04",
@@ -144,6 +384,18 @@
     "url": "/fr/exercices/ipp-choix-02/"
   },
   {
+    "id": "moivre-puissance-01",
+    "title": "Calculer (1 + i)^8",
+    "statement": "Calcule $(1 + i)^{8}$ (c'est un nombre réel).\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 4,
+    "url": "/fr/exercices/moivre-puissance-01/"
+  },
+  {
     "id": "identites-calcul-mental-01",
     "title": "Calculer 101² astucieusement",
     "statement": "Calcule $101^{2}$ en écrivant $101 = 100 + 1$.\n",
@@ -156,6 +408,66 @@
     "url": "/fr/exercices/identites-calcul-mental-01/"
   },
   {
+    "id": "distributivite-calcul-01",
+    "title": "Calculer 7 × 102",
+    "statement": "Calcule $7 \\times 102$ en écrivant $102 = 100 + 2$.\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 2,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/distributivite-calcul-01/"
+  },
+  {
+    "id": "puiss-frac-calcul-01",
+    "title": "Calculer 8^(2/3)",
+    "statement": "Calcule $8^{2/3}$.\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/puiss-frac-calcul-01/"
+  },
+  {
+    "id": "duplication-cos2a-01",
+    "title": "Calculer cos 2a",
+    "statement": "On sait que $\\cos a = 0{,}6$. Calcule $\\cos 2a$ (résultat décimal).\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/duplication-cos2a-01/"
+  },
+  {
+    "id": "addition-trigo-cos75-01",
+    "title": "Calculer cos 75°",
+    "statement": "En écrivant $75^\\circ = 45^\\circ + 30^\\circ$, calcule $\\cos 75^\\circ$. Donne une valeur approchée au dix-millième.\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 4,
+    "url": "/fr/exercices/addition-trigo-cos75-01/"
+  },
+  {
+    "id": "repartition-valeur-01",
+    "title": "Calculer F(2)",
+    "statement": "$X$ prend les valeurs $1$, $2$, $3$ avec les probabilités $0{,}2$, $0{,}5$ et $0{,}3$. Calcule $F(2) = P(X \\leq 2)$.\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/repartition-valeur-01/"
+  },
+  {
     "id": "log-valeur-01",
     "title": "Calculer ln 8",
     "statement": "On donne $\\ln 2 \\approx 0{,}693$. Calcule $\\ln 8$, arrondi au millième.\n",
@@ -166,6 +478,78 @@
     "kind": "numeric",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/log-valeur-01/"
+  },
+  {
+    "id": "log-base-calcul-01",
+    "title": "Calculer log₂ 32",
+    "statement": "Calcule $\\log_{2} 32$.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/log-base-calcul-01/"
+  },
+  {
+    "id": "reunion-calcul-01",
+    "title": "Calculer P(A ∪ B)",
+    "statement": "On sait que $P(A) = 0{,}5$, $P(B) = 0{,}4$ et $P(A \\cap B) = 0{,}2$.\nCalcule $P(A \\cup B)$.\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/reunion-calcul-01/"
+  },
+  {
+    "id": "simpson-somme-01",
+    "title": "Calculer sin 75° + sin 15°",
+    "statement": "Transforme $\\sin 75^\\circ + \\sin 15^\\circ$ en produit puis donne sa valeur approchée au dix-millième.\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/simpson-somme-01/"
+  },
+  {
+    "id": "triplication-sinus-01",
+    "title": "Calculer sin 90° avec sin 30°",
+    "statement": "Sachant que $\\sin 30^\\circ = \\dfrac{1}{2}$, calcule $\\sin 90^\\circ$ avec la formule de l'angle triple.\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/triplication-sinus-01/"
+  },
+  {
+    "id": "tangente-addition-75-01",
+    "title": "Calculer tan 75°",
+    "statement": "En écrivant $75^\\circ = 45^\\circ + 30^\\circ$, calcule $\\tan 75^\\circ$ (arrondi au dix-millième).\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/tangente-addition-75-01/"
+  },
+  {
+    "id": "angle-moitie-tan2-01",
+    "title": "Calculer tan²(30°)",
+    "statement": "Avec $x = 60^\\circ$ et $\\cos 60^\\circ = \\dfrac{1}{2}$, calcule $\\tan^{2}\\dfrac{x}{2}$ (valeur décimale).\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/angle-moitie-tan2-01/"
   },
   {
     "id": "trigo-triangle-longueur-01",
@@ -216,6 +600,18 @@
     "url": "/fr/exercices/variance-ecart-type-calcul-01/"
   },
   {
+    "id": "scalaire-calcul-01",
+    "title": "Calculer un produit scalaire",
+    "statement": "Calcule $\\vec{u} \\cdot \\vec{v}$ pour $\\vec{u}(4\\,;\\,3)$ et $\\vec{v}(2\\,;\\,5)$.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/scalaire-calcul-01/"
+  },
+  {
     "id": "suite-arith-terme-01",
     "title": "Calculer un terme",
     "statement": "$(u_{n})$ est une suite arithmétique de premier terme $u_{0} = 5$ et de raison $r = 3$.\nCalcule $u_{10}$.\n",
@@ -238,6 +634,30 @@
     "kind": "numeric",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/suite-geo-terme-01/"
+  },
+  {
+    "id": "esperance-calcul-01",
+    "title": "Calculer une espérance",
+    "statement": "La variable $X$ prend les valeurs $0$, $1$ et $2$ avec les probabilités $0{,}2$, $0{,}5$ et $0{,}3$.\nCalcule $E(X)$.\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/esperance-calcul-01/"
+  },
+  {
+    "id": "frequence-calcul-01",
+    "title": "Calculer une fréquence",
+    "statement": "Dans une classe de $30$ élèves, $12$ ont un animal de compagnie.\nQuelle est la fréquence des élèves qui ont un animal ? (Résultat décimal.)\n",
+    "subject": "math",
+    "domain": "statistics",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/frequence-calcul-01/"
   },
   {
     "id": "tfa-integrale-01",
@@ -276,6 +696,18 @@
     "url": "/fr/exercices/proba-cond-calcul-01/"
   },
   {
+    "id": "esperance-jeu-02",
+    "title": "Ce jeu est-il équitable ?",
+    "statement": "Dans un jeu, on gagne $10$ € avec la probabilité $0{,}1$ et on perd $2$ € avec la probabilité $0{,}9$.\nQuelle est l'espérance du gain ?\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/esperance-jeu-02/"
+  },
+  {
     "id": "pythagore-reciproque-01",
     "title": "Ce triangle est-il rectangle ?",
     "statement": "Un triangle a pour côtés $5$ cm, $12$ cm et $13$ cm. Est-il rectangle ?\n",
@@ -286,6 +718,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/pythagore-reciproque-01/"
+  },
+  {
+    "id": "log-base-changement-02",
+    "title": "Changement de base",
+    "statement": "Avec la calculatrice, comment calcule-t-on $\\log_{2} 3$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/log-base-changement-02/"
   },
   {
     "id": "integration-par-parties-choix-uv-05",
@@ -300,6 +744,18 @@
     "url": "/fr/exercices/integration-par-parties-choix-uv-05/"
   },
   {
+    "id": "reunion-cartes-02",
+    "title": "Cœur ou roi",
+    "statement": "On tire une carte au hasard dans un jeu de $32$ cartes (dont $8$ cœurs et $4$ rois, avec un seul roi de cœur).\nQuelle est la probabilité de tirer un cœur **ou** un roi ?\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/reunion-cartes-02/"
+  },
+  {
     "id": "discriminant-solutions-02",
     "title": "Combien de solutions ?",
     "statement": "Combien de solutions réelles a l'équation $x^{2} + x + 1 = 0$ ?\n",
@@ -310,6 +766,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/discriminant-solutions-02/"
+  },
+  {
+    "id": "fractions-equiv-calcul-01",
+    "title": "Compléter une égalité de fractions",
+    "statement": "Trouve le nombre qui manque : $\\dfrac{3}{4} = \\dfrac{?}{20}$.\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/fractions-equiv-calcul-01/"
   },
   {
     "id": "serie-geometrique-condition-05",
@@ -370,6 +838,30 @@
     "kind": "numeric",
     "estimatedMinutes": 4,
     "url": "/fr/exercices/taylor-cosinus-03/"
+  },
+  {
+    "id": "somme-angles-triangle-rectangle-02",
+    "title": "Dans un triangle rectangle",
+    "statement": "Un triangle rectangle a un angle aigu de $35^\\circ$. Combien mesure l'autre angle aigu ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/somme-angles-triangle-rectangle-02/"
+  },
+  {
+    "id": "radians-conversion-01",
+    "title": "De 60° aux radians",
+    "statement": "Convertis $60^\\circ$ en radians. Donne une valeur approchée au dix-millième.\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/radians-conversion-01/"
   },
   {
     "id": "derivee-produit-01",
@@ -456,6 +948,90 @@
     "url": "/fr/exercices/derivee-quotient-carre-02/"
   },
   {
+    "id": "composee-puissance-01",
+    "title": "Dériver (2x + 1)³",
+    "statement": "Soit $f(x) = (2x + 1)^{3}$. Calcule $f'(1)$.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/composee-puissance-01/"
+  },
+  {
+    "id": "base-a-valeur-01",
+    "title": "Dériver 2^x",
+    "statement": "Soit $f(x) = 2^{x}$. Calcule $f'(3)$, arrondi au millième.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/base-a-valeur-01/"
+  },
+  {
+    "id": "trigo-inverse-arcsin-02",
+    "title": "Dériver arcsin",
+    "statement": "Quelle est la dérivée de $f(x) = \\arcsin x$ sur $]-1\\,;\\,1[$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 6,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/trigo-inverse-arcsin-02/"
+  },
+  {
+    "id": "trigo-inverse-arctan-01",
+    "title": "Dériver arctan",
+    "statement": "Calcule la dérivée de $f(x) = \\arctan x$ en $x = 1$ (résultat décimal).\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 6,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/trigo-inverse-arctan-01/"
+  },
+  {
+    "id": "composee-exp-02",
+    "title": "Dériver e^(−x²)",
+    "statement": "Quelle est la dérivée de $f(x) = e^{-x^{2}}$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/composee-exp-02/"
+  },
+  {
+    "id": "base-a-log-02",
+    "title": "Dériver le logarithme décimal",
+    "statement": "Quelle est la dérivée de $f(x) = \\log_{10} x$ sur $]0\\,;\\,+\\infty[$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/base-a-log-02/"
+  },
+  {
+    "id": "derivees-exp-trigo-01",
+    "title": "Dériver sin x + 2eˣ",
+    "statement": "Soit $f(x) = \\sin x + 2e^{x}$. Calcule $f'(0)$.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/derivees-exp-trigo-01/"
+  },
+  {
     "id": "derivees-polynome-02",
     "title": "Dériver un polynôme",
     "statement": "Quelle est la dérivée de $f(x) = 3x^{2} - 5x + 7$ ?\n",
@@ -504,6 +1080,42 @@
     "url": "/fr/exercices/derivees-puissance-01/"
   },
   {
+    "id": "gauches-paralleles-02",
+    "title": "Des droites parallèles",
+    "statement": "Pourquoi la formule ne s'applique-t-elle pas à deux droites parallèles ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 6,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/gauches-paralleles-02/"
+  },
+  {
+    "id": "aire-coord-alignes-02",
+    "title": "Des points alignés",
+    "statement": "Les points $A$, $B$, $C$ sont alignés. Que vaut l'aire calculée avec la formule du déterminant ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aire-coord-alignes-02/"
+  },
+  {
+    "id": "equation1-deux-membres-02",
+    "title": "Des x des deux côtés",
+    "statement": "Quelle est la solution de $5x + 3 = 2x + 15$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/equation1-deux-membres-02/"
+  },
+  {
     "id": "determinant-inverse-2x2-calcul-03",
     "title": "Déterminant d'une matrice 2×2",
     "statement": "Calcule le déterminant de la matrice $A = \\begin{pmatrix} 6 & 4 \\ 3 & 5 \\end{pmatrix}$.\n",
@@ -540,6 +1152,18 @@
     "url": "/fr/exercices/probabilite-conditionnelle-deux-cartes-05/"
   },
   {
+    "id": "det3-lignes-02",
+    "title": "Deux lignes égales",
+    "statement": "Une matrice $3 \\times 3$ a deux lignes identiques. Que vaut son déterminant ?\n",
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/det3-lignes-02/"
+  },
+  {
     "id": "probabilite-conditionnelle-urne-04",
     "title": "Deux tirages sans remise à l'urne",
     "statement": "Une urne contient $5$ boules rouges et $3$ boules noires. On tire deux boules successivement sans remise.\nSachant que la première boule tirée est rouge, quelle est la probabilité que la deuxième soit aussi rouge ?\n",
@@ -562,6 +1186,18 @@
     "kind": "qcm",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/taylor-formule-05/"
+  },
+  {
+    "id": "double-distrib-developper-02",
+    "title": "Développer (2x − 1)(x + 4)",
+    "statement": "Quel est le développement réduit de $(2x - 1)(x + 4)$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/double-distrib-developper-02/"
   },
   {
     "id": "identites-developpement-04",
@@ -612,6 +1248,66 @@
     "url": "/fr/exercices/identites-developper-02/"
   },
   {
+    "id": "dist-droite-espace-calcul-01",
+    "title": "Distance à l'axe Oz",
+    "statement": "Calcule la distance du point $P(3\\,;\\,4\\,;\\,5)$ à la droite passant par l'origine $O$ et dirigée par $\\vec{u}(0\\,;\\,0\\,;\\,1)$.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 6,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 4,
+    "url": "/fr/exercices/dist-droite-espace-calcul-01/"
+  },
+  {
+    "id": "dist-droite-calcul-01",
+    "title": "Distance à une droite",
+    "statement": "Dans un repère orthonormé, calcule la distance du point $M(1\\,;\\,2)$ à la droite d'équation $3x + 4y - 15 = 0$.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/dist-droite-calcul-01/"
+  },
+  {
+    "id": "dist-droite-origine-02",
+    "title": "Distance de l'origine",
+    "statement": "Quelle est la distance de l'origine $O$ à la droite d'équation $x + y - 2 = 0$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/dist-droite-origine-02/"
+  },
+  {
+    "id": "dist-plan-origine-01",
+    "title": "Distance de l'origine à un plan",
+    "statement": "Dans un repère orthonormé de l'espace, calcule la distance de l'origine au plan d'équation $2x - y + 2z - 9 = 0$.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/dist-plan-origine-01/"
+  },
+  {
+    "id": "gauches-calcul-01",
+    "title": "Distance entre deux droites gauches",
+    "statement": "$d_{1}$ passe par $(0\\,;\\,0\\,;\\,0)$ avec $\\vec{u}_{1}(1\\,;\\,0\\,;\\,0)$ et $d_{2}$ passe par $(0\\,;\\,0\\,;\\,5)$ avec $\\vec{u}_{2}(0\\,;\\,1\\,;\\,0)$. Calcule la distance entre $d_{1}$ et $d_{2}$.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 6,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 4,
+    "url": "/fr/exercices/gauches-calcul-01/"
+  },
+  {
     "id": "distance-plan-calcul-01",
     "title": "Distance entre deux points",
     "statement": "Dans un repère orthonormé, on donne $A(1\\,;\\,2)$ et $B(4\\,;\\,6)$.\nCalcule la distance $AB$.\n",
@@ -624,6 +1320,18 @@
     "url": "/fr/exercices/distance-plan-calcul-01/"
   },
   {
+    "id": "fluctuation-taille-02",
+    "title": "Diviser la marge d'erreur par 2",
+    "statement": "Un sondage sur $n$ personnes a une marge d'erreur $\\dfrac{1}{\\sqrt{n}}$. Par combien faut-il multiplier la taille de l'échantillon pour **diviser par 2** cette marge ?\n",
+    "subject": "math",
+    "domain": "statistics",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/fluctuation-taille-02/"
+  },
+  {
     "id": "division-euclidienne-ecriture-04",
     "title": "Écrire 38 divisé par 7",
     "statement": "Quelle égalité traduit correctement la division euclidienne de $38$ par $7$ ?\n",
@@ -634,6 +1342,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/division-euclidienne-ecriture-04/"
+  },
+  {
+    "id": "notation-sci-grand-01",
+    "title": "Écrire en notation scientifique",
+    "statement": "On écrit $45\\,000\\,000 = 4{,}5 \\times 10^{n}$. Quelle est la valeur de $n$ ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/notation-sci-grand-01/"
   },
   {
     "id": "division-euclidienne-ecriture-02",
@@ -720,6 +1440,42 @@
     "url": "/fr/exercices/exponentielle-proprietes-inverse-04/"
   },
   {
+    "id": "factor-trinome-valeur-01",
+    "title": "Factoriser puis évaluer",
+    "statement": "Le trinôme $2x^{2} - 8x + 6$ a pour racines $1$ et $3$. Écris-le sous forme factorisée, puis calcule sa valeur en $x = 5$.\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/factor-trinome-valeur-01/"
+  },
+  {
+    "id": "factor-trinome-forme-02",
+    "title": "Factoriser x² − x − 6",
+    "statement": "Quelle est la forme factorisée de $x^{2} - x - 6$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/factor-trinome-forme-02/"
+  },
+  {
+    "id": "inclusion-sports-01",
+    "title": "Football et basket",
+    "statement": "Dans une classe de $30$ élèves, $18$ jouent au football, $12$ jouent au basket et $5$ jouent aux deux.\nCombien d'élèves pratiquent au moins un de ces deux sports ?\n",
+    "subject": "math",
+    "domain": "discrete",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/inclusion-sports-01/"
+  },
+  {
     "id": "coefficient-binomial-calcul-01",
     "title": "Former un comité",
     "statement": "Dans une classe de $8$ élèves, on choisit un comité de $3$ élèves (l'ordre n'a pas d'importance).\nCombien de comités différents peut-on former ?\n",
@@ -756,6 +1512,18 @@
     "url": "/fr/exercices/loi-cosinus-variante-04/"
   },
   {
+    "id": "evolution-pct-successives-02",
+    "title": "Hausse puis baisse",
+    "statement": "Un prix augmente de $10\\,\\%$, puis diminue de $10\\,\\%$. Que devient-il par rapport au prix de départ ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/evolution-pct-successives-02/"
+  },
+  {
     "id": "theoreme-fondamental-analyse-puissance-03",
     "title": "Intégrale d'une puissance",
     "statement": "Calcule $\\displaystyle\\int_{1}^{4} 3x^{2}\\,dx$.\n",
@@ -766,6 +1534,18 @@
     "kind": "numeric",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/theoreme-fondamental-analyse-puissance-03/"
+  },
+  {
+    "id": "primitives-exp-01",
+    "title": "Intégrale de eˣ",
+    "statement": "Calcule $\\displaystyle\\int_{0}^{1} e^{x}\\,dx$, arrondie au millième.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/primitives-exp-01/"
   },
   {
     "id": "theoreme-fondamental-analyse-exponente-04",
@@ -816,6 +1596,30 @@
     "url": "/fr/exercices/integrale-gaussienne-standard-03/"
   },
   {
+    "id": "axes-oy-02",
+    "title": "Intersection avec Oy",
+    "statement": "Quel est le point d'intersection de la courbe de $f(x) = x^{2} - 4$ avec l'axe des ordonnées ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/axes-oy-02/"
+  },
+  {
+    "id": "adjointe-inverse-02",
+    "title": "Inverse d'une matrice 2×2",
+    "statement": "Quelle est l'inverse de $A = \\begin{pmatrix} 2 & 1 \\\\ 5 & 3 \\end{pmatrix}$ ?\n",
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 6,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/adjointe-inverse-02/"
+  },
+  {
     "id": "determinant-inverse-2x2-inverse-04",
     "title": "Inverse d'une matrice 2×2",
     "statement": "Quelle est l'inverse de $A = \\begin{pmatrix} 2 & 1 \\ 1 & 1 \\end{pmatrix}$ ?\n",
@@ -826,6 +1630,18 @@
     "kind": "qcm",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/determinant-inverse-2x2-inverse-04/"
+  },
+  {
+    "id": "module-inverse-02",
+    "title": "Inverse de 1 + i",
+    "statement": "Quelle est la forme algébrique de $\\dfrac{1}{1 + i}$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/module-inverse-02/"
   },
   {
     "id": "theoreme-de-bayes-inversion-04",
@@ -840,6 +1656,18 @@
     "url": "/fr/exercices/theoreme-de-bayes-inversion-04/"
   },
   {
+    "id": "milieu-calcul-01",
+    "title": "L'abscisse d'un milieu",
+    "statement": "Soit $A(2\\,;\\,-1)$ et $B(8\\,;\\,5)$. Quelle est l'abscisse du milieu de $[AB]$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/milieu-calcul-01/"
+  },
+  {
     "id": "gauss-densite-02",
     "title": "L'aire sous la densité normale",
     "statement": "Quelle est la valeur de $\\displaystyle\\int_{-\\infty}^{+\\infty} \\frac{1}{\\sigma\\sqrt{2\\pi}}\\,e^{-\\frac{(x - \\mu)^{2}}{2\\sigma^{2}}}\\,dx$ ?\n",
@@ -850,6 +1678,66 @@
     "kind": "qcm",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/gauss-densite-02/"
+  },
+  {
+    "id": "somme-angles-polygone-regulier-02",
+    "title": "L'angle d'un pentagone régulier",
+    "statement": "Combien mesure chaque angle d'un pentagone régulier ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/somme-angles-polygone-regulier-02/"
+  },
+  {
+    "id": "somme-angles-triangle-manquant-01",
+    "title": "L'angle manquant",
+    "statement": "Un triangle a deux angles de $50^\\circ$ et de $65^\\circ$.\nCombien mesure le troisième angle, en degrés ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/somme-angles-triangle-manquant-01/"
+  },
+  {
+    "id": "polaire-argument-02",
+    "title": "L'argument de −1 + i",
+    "statement": "Quel est un argument de $z = -1 + i$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/polaire-argument-02/"
+  },
+  {
+    "id": "asymptote-oblique-equation-02",
+    "title": "L'équation de l'asymptote",
+    "statement": "Soit $f(x) = x + 3 + \\dfrac{1}{x}$. Quelle est l'asymptote oblique de sa courbe en $+\\infty$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/asymptote-oblique-equation-02/"
+  },
+  {
+    "id": "gravite-calcul-01",
+    "title": "L'ordonnée de G",
+    "statement": "Soit $A(0\\,;\\,0)$, $B(6\\,;\\,0)$ et $C(3\\,;\\,9)$. Quelle est l'ordonnée du centre de gravité du triangle $ABC$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/gravite-calcul-01/"
   },
   {
     "id": "produit-matriciel-ordre-04",
@@ -876,6 +1764,114 @@
     "url": "/fr/exercices/distance-plan-choix-04/"
   },
   {
+    "id": "derivees-cos-02",
+    "title": "La dérivée du cosinus",
+    "statement": "Quelle est la dérivée de $f(x) = \\cos x$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/derivees-cos-02/"
+  },
+  {
+    "id": "triplication-cosinus-02",
+    "title": "La formule de cos 3x",
+    "statement": "Quelle égalité est vraie pour tout $x$ ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/triplication-cosinus-02/"
+  },
+  {
+    "id": "duplication-sinus-02",
+    "title": "La formule de sin 2a",
+    "statement": "Quelle égalité est correcte pour tout angle $a$ ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/duplication-sinus-02/"
+  },
+  {
+    "id": "addition-trigo-formule-02",
+    "title": "La formule de sin(a + b)",
+    "statement": "Quelle égalité est correcte pour tous les angles $a$ et $b$ ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/addition-trigo-formule-02/"
+  },
+  {
+    "id": "limites-sinc-01",
+    "title": "La limite de sin x / x",
+    "statement": "Quelle est la limite de $\\dfrac{\\sin x}{x}$ quand $x$ tend vers $0$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/limites-sinc-01/"
+  },
+  {
+    "id": "vecteur-norme-01",
+    "title": "La norme de (5 ; 12)",
+    "statement": "Calcule la norme du vecteur $\\vec{u}(5\\,;\\,12)$.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/vecteur-norme-01/"
+  },
+  {
+    "id": "perp-pente-01",
+    "title": "La pente d'une perpendiculaire",
+    "statement": "Une droite a pour pente $2$. Quelle est la pente d'une droite qui lui est perpendiculaire (valeur décimale) ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/perp-pente-01/"
+  },
+  {
+    "id": "pgcd-etape-02",
+    "title": "La première étape",
+    "statement": "On calcule $\\gcd(252, 105)$ avec l'algorithme d'Euclide. Quelle est la première division euclidienne à écrire ?\n",
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/pgcd-etape-02/"
+  },
+  {
+    "id": "valabs-racine-01",
+    "title": "La racine de (−7)²",
+    "statement": "Calcule $\\sqrt{(-7)^{2}}$.\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/valabs-racine-01/"
+  },
+  {
     "id": "somme-entiers-gauss-01",
     "title": "La somme de 1 à 100",
     "statement": "Calcule $1 + 2 + 3 + \\dots + 100$.\n",
@@ -900,6 +1896,30 @@
     "url": "/fr/exercices/somme-entiers-vingt-03/"
   },
   {
+    "id": "somme-carres-calcul-01",
+    "title": "La somme des carrés de 1 à 10",
+    "statement": "Calcule $1^{2} + 2^{2} + 3^{2} + \\dots + 10^{2}$.\n",
+    "subject": "math",
+    "domain": "discrete",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/somme-carres-calcul-01/"
+  },
+  {
+    "id": "frequence-somme-02",
+    "title": "La somme des fréquences",
+    "statement": "Dans une série statistique, on additionne les fréquences (en écriture décimale) de **toutes** les valeurs.\nQue trouve-t-on ?\n",
+    "subject": "math",
+    "domain": "statistics",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/frequence-somme-02/"
+  },
+  {
     "id": "produit-matriciel-dimensions-02",
     "title": "La taille d'un produit",
     "statement": "$A$ est une matrice de taille $2 \\times 3$ et $B$ une matrice de taille $3 \\times 4$.\nQue peut-on dire de $AB$ ?\n",
@@ -910,6 +1930,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/produit-matriciel-dimensions-02/"
+  },
+  {
+    "id": "continuite-valeur-absolue-02",
+    "title": "La valeur absolue en 0",
+    "statement": "Que peut-on dire de $f(x) = \\lvert x \\rvert$ en $0$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/continuite-valeur-absolue-02/"
   },
   {
     "id": "gauss-valeur-01",
@@ -924,6 +1956,18 @@
     "url": "/fr/exercices/gauss-valeur-01/"
   },
   {
+    "id": "densite-reconnaitre-02",
+    "title": "Laquelle est une densité ?",
+    "statement": "Parmi ces fonctions (nulles en dehors de $[0\\,;\\,1]$), laquelle est une densité de probabilité ?\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/densite-reconnaitre-02/"
+  },
+  {
     "id": "volume-cylindre-choix-04",
     "title": "Le bon calcul du volume",
     "statement": "Un cylindre a un rayon de base de 3 cm et une hauteur de 7 cm.\nQuel est son volume ?\nUtilise $\\\\pi \\\\approx 3{,}14$.\n",
@@ -934,6 +1978,18 @@
     "kind": "qcm",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/volume-cylindre-choix-04/"
+  },
+  {
+    "id": "double-distrib-coefficient-01",
+    "title": "Le coefficient de x",
+    "statement": "On développe et on réduit $(x + 2)(x + 3)$. Quel est le coefficient de $x$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/double-distrib-coefficient-01/"
   },
   {
     "id": "taylor-coefficient-02",
@@ -960,6 +2016,42 @@
     "url": "/fr/exercices/affine-coefficient-01/"
   },
   {
+    "id": "angles-rem-cosinus-02",
+    "title": "Le cosinus de 45°",
+    "statement": "Quelle est la valeur exacte de $\\cos\\dfrac{\\pi}{4}$ ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/angles-rem-cosinus-02/"
+  },
+  {
+    "id": "disc-reduit-calcul-01",
+    "title": "Le discriminant réduit",
+    "statement": "Pour l'équation $x^{2} + 4x - 5 = 0$, calcule le discriminant réduit $\\Delta'$.\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/disc-reduit-calcul-01/"
+  },
+  {
+    "id": "cond-exist-fraction-02",
+    "title": "Le domaine de 1/(x − 2)",
+    "statement": "Quel est l'ensemble de définition de $f(x) = \\dfrac{1}{x - 2}$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/cond-exist-fraction-02/"
+  },
+  {
     "id": "canonique-minimum-01",
     "title": "Le minimum d'un trinôme",
     "statement": "Quel est le minimum de la fonction $f(x) = x^{2} - 6x + 5$ ?\n",
@@ -970,6 +2062,54 @@
     "kind": "numeric",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/canonique-minimum-01/"
+  },
+  {
+    "id": "produit-complexes-quotient-02",
+    "title": "Le module d'un quotient",
+    "statement": "Avec $\\rho_{1} = 2$ et $\\rho_{2} = 3$, quel est le module de $\\dfrac{z_{1}}{z_{2}}$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/produit-complexes-quotient-02/"
+  },
+  {
+    "id": "polaire-module-01",
+    "title": "Le module de 1 + i√3",
+    "statement": "Quel est le module de $z = 1 + i\\sqrt{3}$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/polaire-module-01/"
+  },
+  {
+    "id": "module-calcul-01",
+    "title": "Le module de 3 + 4i",
+    "statement": "Calcule le module du nombre complexe $z = 3 + 4i$.\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/module-calcul-01/"
+  },
+  {
+    "id": "relation-addsub-manquant-01",
+    "title": "Le nombre manquant",
+    "statement": "Trouve le nombre qui manque : $\\;?\\; + 27 = 85$.\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 1,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/relation-addsub-manquant-01/"
   },
   {
     "id": "perimetre-rectangle-carre-02",
@@ -984,6 +2124,66 @@
     "url": "/fr/exercices/perimetre-rectangle-carre-02/"
   },
   {
+    "id": "perimetre-polygone-triangle-01",
+    "title": "Le périmètre d'un triangle",
+    "statement": "Un triangle a des côtés de $7$ cm, $9$ cm et $12$ cm.\nCalcule son périmètre, en cm.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 1,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/perimetre-polygone-triangle-01/"
+  },
+  {
+    "id": "pgcd-calcul-01",
+    "title": "Le PGCD de 84 et 36",
+    "statement": "Calcule le PGCD de $84$ et de $36$ avec l'algorithme d'Euclide.\n",
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/pgcd-calcul-01/"
+  },
+  {
+    "id": "cond-exist-racine-01",
+    "title": "Le plus petit entier du domaine",
+    "statement": "Quel est le plus petit entier $x$ pour lequel $\\sqrt{x - 3}$ existe ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/cond-exist-racine-01/"
+  },
+  {
+    "id": "produit-croix-prix-01",
+    "title": "Le prix de 5 kg",
+    "statement": "$3$ kg de pommes coûtent $7{,}50$ €. Combien coûtent $5$ kg de pommes, au même prix au kilo ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/produit-croix-prix-01/"
+  },
+  {
+    "id": "congruences-puissance-01",
+    "title": "Le reste de 2^10 modulo 7",
+    "statement": "Quel est le reste de la division de $2^{10}$ par $7$ ?\n",
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/congruences-puissance-01/"
+  },
+  {
     "id": "division-euclidienne-reste-03",
     "title": "Le reste de 44 par 9",
     "statement": "On effectue la division euclidienne de $44$ par $9$.\nQuel est le reste ?\n",
@@ -994,6 +2194,18 @@
     "kind": "numeric",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/division-euclidienne-reste-03/"
+  },
+  {
+    "id": "angles-rem-sinus-01",
+    "title": "Le sinus de 60°",
+    "statement": "Donne une valeur approchée au millième de $\\sin\\dfrac{\\pi}{3}$.\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/angles-rem-sinus-01/"
   },
   {
     "id": "perimetre-rectangle-jardin-03",
@@ -1020,6 +2232,42 @@
     "url": "/fr/exercices/perimetre-rectangle-calcul-01/"
   },
   {
+    "id": "somme-angles-polygone-hexagone-01",
+    "title": "Les angles d'un hexagone",
+    "statement": "Quelle est la somme des angles d'un hexagone convexe, en degrés ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/somme-angles-polygone-hexagone-01/"
+  },
+  {
+    "id": "aire-losange-diagonales-02",
+    "title": "Les bonnes mesures",
+    "statement": "Un losange a des côtés de $5$ cm et des diagonales de $6$ cm et de $8$ cm.\nQuelle est son aire ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aire-losange-diagonales-02/"
+  },
+  {
+    "id": "vecteur-coordonnees-02",
+    "title": "Les coordonnées de AB",
+    "statement": "Soit $A(-1\\,;\\,3)$ et $B(2\\,;\\,-1)$. Quelles sont les coordonnées de $\\overrightarrow{AB}$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/vecteur-coordonnees-02/"
+  },
+  {
     "id": "somme-entiers-poignees-02",
     "title": "Les poignées de main",
     "statement": "Dix personnes se rencontrent et chacune serre la main de toutes les autres, une seule fois.\nCombien y a-t-il de poignées de main en tout ?\n",
@@ -1032,6 +2280,30 @@
     "url": "/fr/exercices/somme-entiers-poignees-02/"
   },
   {
+    "id": "disc-reduit-racines-02",
+    "title": "Les racines",
+    "statement": "Quelles sont les solutions de $x^{2} + 4x - 5 = 0$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/disc-reduit-racines-02/"
+  },
+  {
+    "id": "racines-unite-quatre-02",
+    "title": "Les racines quatrièmes de l'unité",
+    "statement": "Quelles sont les solutions de l'équation $z^{4} = 1$ dans $\\mathbb{C}$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/racines-unite-quatre-02/"
+  },
+  {
     "id": "affine-ordonnee-02",
     "title": "Lire l'ordonnée à l'origine",
     "statement": "Quelle est l'ordonnée à l'origine de la fonction $f(x) = -2x + 7$ ?\n",
@@ -1042,6 +2314,42 @@
     "kind": "qcm",
     "estimatedMinutes": 1,
     "url": "/fr/exercices/affine-ordonnee-02/"
+  },
+  {
+    "id": "cercle-centre-02",
+    "title": "Lire le centre",
+    "statement": "Un cercle a pour équation $(x + 3)^{2} + (y - 4)^{2} = 16$. Quel est son centre ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/cercle-centre-02/"
+  },
+  {
+    "id": "cercle-rayon-01",
+    "title": "Lire le rayon",
+    "statement": "Un cercle a pour équation $(x - 2)^{2} + (y + 1)^{2} = 25$. Quel est son rayon ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/cercle-rayon-01/"
+  },
+  {
+    "id": "droite-parametrique-02",
+    "title": "Lire un vecteur directeur",
+    "statement": "Une droite a pour équations paramétriques $x = 1 + 2k$ et $y = 3 - k$. Quel est un vecteur directeur ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/droite-parametrique-02/"
   },
   {
     "id": "logarithme-proprietes-produit-04",
@@ -1066,6 +2374,18 @@
     "kind": "numeric",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/logarithme-proprietes-inverse-03/"
+  },
+  {
+    "id": "arc-longueur-01",
+    "title": "Longueur d'un arc",
+    "statement": "Un arc de cercle a pour rayon $6$ cm et pour angle au centre $\\dfrac{\\pi}{2}$ rad.\nCalcule sa longueur, en cm, arrondie au centième.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/arc-longueur-01/"
   },
   {
     "id": "perimetre-cercle-calcul-01",
@@ -1176,6 +2496,18 @@
     "url": "/fr/exercices/moyenne-arithmetique-groupes-05/"
   },
   {
+    "id": "fractions-ops-produit-02",
+    "title": "Multiplier deux fractions",
+    "statement": "Que vaut $\\dfrac{2}{3} \\times \\dfrac{3}{4}$ ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/fractions-ops-produit-02/"
+  },
+  {
     "id": "variance-ecart-type-echelle-04",
     "title": "Multiplier toutes les valeurs par 3",
     "statement": "On multiplie chaque valeur d'une série statistique par $3$.\nQue devient son écart type $\\\\sigma$ ?\n",
@@ -1210,6 +2542,66 @@
     "kind": "numeric",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/probabilite-equiprobable-premier-03/"
+  },
+  {
+    "id": "axes-zero-01",
+    "title": "Où la droite coupe-t-elle l'axe Ox ?",
+    "statement": "Quelle est l'abscisse du point où la droite $y = 2x - 6$ coupe l'axe des abscisses ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/axes-zero-01/"
+  },
+  {
+    "id": "independance-de-02",
+    "title": "Pair et au moins 5",
+    "statement": "On lance un dé équilibré. $A$ : « le résultat est pair » et $B$ : « le résultat est au moins $5$ ». Les événements $A$ et $B$ sont-ils indépendants ?\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/independance-de-02/"
+  },
+  {
+    "id": "asymptote-oblique-pente-01",
+    "title": "Pente d'une asymptote oblique",
+    "statement": "La courbe de $f(x) = \\dfrac{2x^{2} + x + 1}{x}$ admet une asymptote oblique $y = ax + b$. Quelle est la valeur de $a$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/asymptote-oblique-pente-01/"
+  },
+  {
+    "id": "perimetre-polygone-hexagone-02",
+    "title": "Périmètre d'un hexagone régulier",
+    "statement": "Un hexagone régulier a un côté de $5$ cm. Quel est son périmètre ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 1,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/perimetre-polygone-hexagone-02/"
+  },
+  {
+    "id": "periode-cosinus-02",
+    "title": "Période de cos(2x)",
+    "statement": "Quelle est la période de la fonction $f(x) = \\cos(2x)$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/periode-cosinus-02/"
   },
   {
     "id": "loi-binomiale-defectueuses-05",
@@ -1320,6 +2712,30 @@
     "url": "/fr/exercices/integration-par-parties-trigonometrie-04/"
   },
   {
+    "id": "bezout-premiers-02",
+    "title": "Prouver que deux nombres sont premiers entre eux",
+    "statement": "Quelle égalité prouve que $5$ et $7$ sont premiers entre eux ?\n",
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/bezout-premiers-02/"
+  },
+  {
+    "id": "produit-croix-verification-02",
+    "title": "Prouver une égalité de fractions",
+    "statement": "Quelle égalité de produits prouve que $\\dfrac{4}{6} = \\dfrac{10}{15}$ ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/produit-croix-verification-02/"
+  },
+  {
     "id": "puissances-negatives-04",
     "title": "Puissance avec exposant négatif",
     "statement": "Quelle est la valeur de $10^{3} \\times 10^{-3}$ ?\n",
@@ -1354,6 +2770,30 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/puissances-puissance-02/"
+  },
+  {
+    "id": "hopital-condition-02",
+    "title": "Quand appliquer la règle ?",
+    "statement": "Dans quel cas la règle de l'Hôpital est-elle applicable ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 6,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/hopital-condition-02/"
+  },
+  {
+    "id": "cramer-det-nul-02",
+    "title": "Quand Cramer ne s'applique pas",
+    "statement": "Que peut-on dire d'un système linéaire dont la matrice $A$ vérifie $\\det A = 0$ ?\n",
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/cramer-det-nul-02/"
   },
   {
     "id": "loi-cosinus-pythagore-02",
@@ -1428,6 +2868,30 @@
     "url": "/fr/exercices/euler-identite-02/"
   },
   {
+    "id": "congruences-reconnaitre-02",
+    "title": "Quel nombre est congru à 3 modulo 5 ?",
+    "statement": "Lequel de ces nombres est congru à $3$ modulo $5$ ?\n",
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/congruences-reconnaitre-02/"
+  },
+  {
+    "id": "droite-espace-appartient-02",
+    "title": "Quel point est sur la droite ?",
+    "statement": "La droite passe par $A(1\\,;\\,2\\,;\\,3)$ avec le vecteur directeur $\\vec{u}(2\\,;\\,-1\\,;\\,4)$. Lequel de ces points est sur la droite ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/droite-espace-appartient-02/"
+  },
+  {
     "id": "pourcentage-taux-02",
     "title": "Quel pourcentage ?",
     "statement": "Dans une classe de $25$ élèves, $7$ portent des lunettes.\nQuel pourcentage des élèves porte des lunettes ?\n",
@@ -1462,6 +2926,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/trigo-triangle-rapport-02/"
+  },
+  {
+    "id": "distributivite-ecriture-02",
+    "title": "Quelle écriture est égale à 6 × 47 ?",
+    "statement": "Laquelle de ces écritures est égale à $6 \\times 47$ ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 2,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/distributivite-ecriture-02/"
   },
   {
     "id": "coefficient-binomial-egalite-04",
@@ -1512,6 +2988,18 @@
     "url": "/fr/exercices/log-egalite-02/"
   },
   {
+    "id": "racine-egalite-fausse-02",
+    "title": "Quelle égalité est fausse ?",
+    "statement": "Pour $a \\geq 0$ et $b \\geq 0$, quelle égalité est **fausse** en général ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/racine-egalite-fausse-02/"
+  },
+  {
     "id": "commutativite-operations-02",
     "title": "Quelle égalité est toujours vraie ?",
     "statement": "Quelle égalité est vraie pour tous les nombres $a$ et $b$ ?\n",
@@ -1548,6 +3036,18 @@
     "url": "/fr/exercices/exponentielle-egalite-02/"
   },
   {
+    "id": "associativite-egalite-02",
+    "title": "Quelle égalité illustre l'associativité ?",
+    "statement": "Quelle égalité illustre l'**associativité** de l'addition ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 1,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/associativite-egalite-02/"
+  },
+  {
     "id": "thales-egalite-inverse-04",
     "title": "Quelle égalité vérifier ?",
     "statement": "Dans le triangle ABC, M est sur [AB] et N est sur [AC], avec (MN) parallèle à (BC).\nOn connaît AM = 6, AB = 18, AN = 4, AC = 12, MN = 5 et BC = 15.\nQuelle égalité est vérifiée ?\n",
@@ -1560,6 +3060,30 @@
     "url": "/fr/exercices/thales-egalite-inverse-04/"
   },
   {
+    "id": "aire-trapeze-choix-02",
+    "title": "Quelle est l'aire ?",
+    "statement": "Un trapèze a pour bases $9$ cm et $5$ cm, et pour hauteur $3$ cm. Quelle est son aire ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aire-trapeze-choix-02/"
+  },
+  {
+    "id": "parite-reconnaitre-02",
+    "title": "Quelle fonction est paire ?",
+    "statement": "Laquelle de ces fonctions est paire ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/parite-reconnaitre-02/"
+  },
+  {
     "id": "perimetre-cercle-formule-02",
     "title": "Quelle formule pour la longueur ?",
     "statement": "Quelle formule donne la **longueur** d'un cercle de rayon $r$ ?\n",
@@ -1570,6 +3094,18 @@
     "kind": "qcm",
     "estimatedMinutes": 1,
     "url": "/fr/exercices/perimetre-cercle-formule-02/"
+  },
+  {
+    "id": "fractions-equiv-egale-02",
+    "title": "Quelle fraction est égale à 6/9 ?",
+    "statement": "Quelle fraction est égale à $\\dfrac{6}{9}$ ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/fractions-equiv-egale-02/"
   },
   {
     "id": "aire-triangle-choix-04",
@@ -1596,6 +3132,66 @@
     "url": "/fr/exercices/aire-triangle-hauteur-02/"
   },
   {
+    "id": "loi-sinus-choix-02",
+    "title": "Quelle loi utiliser ?",
+    "statement": "On connaît deux côtés d'un triangle et l'angle **compris** entre eux. On cherche le troisième côté. Quelle formule utilises-tu ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/loi-sinus-choix-02/"
+  },
+  {
+    "id": "aire-parallelogramme-hauteur-02",
+    "title": "Quelle mesure utiliser ?",
+    "statement": "Un parallélogramme a une base de $8$ cm, un côté oblique de $6$ cm et une hauteur de $5$ cm.\nQuelle est son aire ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 2,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/aire-parallelogramme-hauteur-02/"
+  },
+  {
+    "id": "colineaire-paire-02",
+    "title": "Quelle paire est colinéaire ?",
+    "statement": "Parmi ces vecteurs, lequel est colinéaire à $\\vec{u}(2\\,;\\,3)$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/colineaire-paire-02/"
+  },
+  {
+    "id": "tangente-relation-02",
+    "title": "Quelle relation est vraie ?",
+    "statement": "Quelle égalité est vraie pour tout $x$ où les expressions sont définies ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/tangente-relation-02/"
+  },
+  {
+    "id": "limite-geo-converge-02",
+    "title": "Quelle suite converge ?",
+    "statement": "Laquelle de ces suites converge ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/limite-geo-converge-02/"
+  },
+  {
     "id": "suite-geo-reconnaitre-02",
     "title": "Quelle suite est géométrique ?",
     "statement": "Parmi ces suites, laquelle est géométrique ?\n",
@@ -1606,6 +3202,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/suite-geo-reconnaitre-02/"
+  },
+  {
+    "id": "parallele-droites-02",
+    "title": "Quelles droites sont parallèles ?",
+    "statement": "Quelle droite est parallèle à $y = 3x + 1$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/parallele-droites-02/"
   },
   {
     "id": "division-euclidienne-quotient-01",
@@ -1656,6 +3264,78 @@
     "url": "/fr/exercices/loi-binomiale-contexte-02/"
   },
   {
+    "id": "associativite-regroupement-01",
+    "title": "Regrouper pour calculer vite",
+    "statement": "Calcule $36 + 47 + 14$ en regroupant astucieusement.\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 1,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/associativite-regroupement-01/"
+  },
+  {
+    "id": "continuite-parametre-01",
+    "title": "Rendre une fonction continue",
+    "statement": "On pose $f(x) = 3x - 1$ si $x < 2$ et $f(x) = ax - 3$ si $x \\geq 2$. Pour quelle valeur de $a$ la fonction $f$ est-elle continue en $2$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/continuite-parametre-01/"
+  },
+  {
+    "id": "valabs-equation-02",
+    "title": "Résoudre |x − 3| = 5",
+    "statement": "Quelles sont les solutions de $\\lvert x - 3 \\rvert = 5$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/valabs-equation-02/"
+  },
+  {
+    "id": "signe-binome-ineq-02",
+    "title": "Résoudre 2x − 6 ≥ 0",
+    "statement": "Quelles sont les solutions de $2x - 6 \\geq 0$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/signe-binome-ineq-02/"
+  },
+  {
+    "id": "equation1-simple-01",
+    "title": "Résoudre 2x − 7 = 5",
+    "statement": "Résous l'équation $2x - 7 = 5$.\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/equation1-simple-01/"
+  },
+  {
+    "id": "cramer-solution-01",
+    "title": "Résoudre un système avec Cramer",
+    "statement": "Résous $\\begin{cases} 2x + y = 5 \\\\ x + 3y = 10 \\end{cases}$ avec la règle de Cramer. Quelle est la valeur de $y$ ?\n",
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/cramer-solution-01/"
+  },
+  {
     "id": "determinant-inverse-2x2-systeme-05",
     "title": "Résoudre un système par la matrice inverse",
     "statement": "Soit $A = \\begin{pmatrix} 3 & 1 \\ 1 & 2 \\end{pmatrix}$. Résous $A \\begin{pmatrix} x \\ y \\end{pmatrix} = \\begin{pmatrix} 7 \\ 3 \\end{pmatrix}$ en utilisant $A^{-1}$.\nDonne la valeur de $x$.\n",
@@ -1666,6 +3346,30 @@
     "kind": "numeric",
     "estimatedMinutes": 4,
     "url": "/fr/exercices/determinant-inverse-2x2-systeme-05/"
+  },
+  {
+    "id": "eqdiff-solution-02",
+    "title": "Résoudre y' = −3y",
+    "statement": "Quelles sont les solutions de l'équation différentielle $y' = -3y$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/eqdiff-solution-02/"
+  },
+  {
+    "id": "milieu-extremite-02",
+    "title": "Retrouver B",
+    "statement": "$M(3\\,;\\,2)$ est le milieu de $[AB]$ et $A(1\\,;\\,-2)$. Quelles sont les coordonnées de $B$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/milieu-extremite-02/"
   },
   {
     "id": "pourcentage-total-05",
@@ -1702,6 +3406,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/suite-arith-raison-02/"
+  },
+  {
+    "id": "tangente-cosinus-01",
+    "title": "Retrouver le cosinus",
+    "statement": "L'angle $x$ est aigu et $\\tan x = \\dfrac{3}{4}$. Calcule $\\cos x$ (valeur décimale).\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/tangente-cosinus-01/"
   },
   {
     "id": "perimetre-cercle-rayon-04",
@@ -1752,6 +3468,42 @@
     "url": "/fr/exercices/serie-geometrique-decale-03/"
   },
   {
+    "id": "volume-sphere-rayon-02",
+    "title": "Si on double le rayon",
+    "statement": "On double le rayon d'une boule. Par combien son volume est-il multiplié ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/volume-sphere-rayon-02/"
+  },
+  {
+    "id": "racine-simplifier-01",
+    "title": "Simplifier √75",
+    "statement": "On écrit $\\sqrt{75}$ sous la forme $k\\sqrt{3}$ avec $k$ entier. Quelle est la valeur de $k$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/racine-simplifier-01/"
+  },
+  {
+    "id": "angle-moitie-sinus-02",
+    "title": "Sinus avec t = 1/2",
+    "statement": "Si $t = \\tan\\dfrac{x}{2} = \\dfrac{1}{2}$, que vaut $\\sin x$ ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/angle-moitie-sinus-02/"
+  },
+  {
     "id": "suite-geo-somme-02",
     "title": "Somme de 4 termes d'une suite géométrique",
     "statement": "$(u_{n})$ est géométrique avec $u_{0} = 3$ et raison $q = 2$. Quelle est la somme $u_{0} + u_{1} + u_{2} + u_{3}$ ?\n",
@@ -1788,6 +3540,18 @@
     "url": "/fr/exercices/probabilite-equiprobable-deux-des-04/"
   },
   {
+    "id": "somme-carres-piege-02",
+    "title": "Somme des carrés de 1 à 5",
+    "statement": "Que vaut $1^{2} + 2^{2} + 3^{2} + 4^{2} + 5^{2}$ ?\n",
+    "subject": "math",
+    "domain": "discrete",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/somme-carres-piege-02/"
+  },
+  {
     "id": "viete-somme-01",
     "title": "Somme des racines",
     "statement": "L'équation $2x^{2} - 10x + 8 = 0$ a deux solutions $x_{1}$ et $x_{2}$.\nCalcule $x_{1} + x_{2}$ sans résoudre l'équation.\n",
@@ -1812,6 +3576,18 @@
     "url": "/fr/exercices/serie-geometrique-partielle-04/"
   },
   {
+    "id": "gravite-mediane-02",
+    "title": "Sur une médiane",
+    "statement": "La médiane issue de $A$ mesure $AM = 9$. Quelle est la longueur $AG$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/gravite-mediane-02/"
+  },
+  {
     "id": "nombre-derive-tangente-cube-02",
     "title": "Tangente à une cubique au point 2",
     "statement": "Soit $f(x) = x^{3}$. Quelle est l'équation de la tangente à la courbe de $f$ au point d'abscisse $2$ ?\n",
@@ -1822,6 +3598,18 @@
     "kind": "qcm",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/nombre-derive-tangente-cube-02/"
+  },
+  {
+    "id": "tangente-double-02",
+    "title": "Tangente de l'angle double",
+    "statement": "Si $\\tan x = \\dfrac{1}{2}$, que vaut $\\tan 2x$ ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/tangente-double-02/"
   },
   {
     "id": "suite-arith-terme-depuis-p-01",
@@ -1884,6 +3672,30 @@
     "url": "/fr/exercices/theoreme-de-bayes-tri-05/"
   },
   {
+    "id": "comb-rep-glaces-01",
+    "title": "Trois boules de glace",
+    "statement": "Une glace comporte $3$ boules choisies parmi $5$ parfums. On peut prendre plusieurs fois le même parfum et l'ordre n'a pas d'importance. Combien de glaces différentes peut-on composer ?\n",
+    "subject": "math",
+    "domain": "discrete",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/comb-rep-glaces-01/"
+  },
+  {
+    "id": "colineaire-parametre-01",
+    "title": "Trouver k",
+    "statement": "Pour quelle valeur de $k$ les vecteurs $\\vec{u}(2\\,;\\,3)$ et $\\vec{v}(4\\,;\\,k)$ sont-ils colinéaires ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/colineaire-parametre-01/"
+  },
+  {
     "id": "distance-plan-choix-02",
     "title": "Trouver la bonne distance",
     "statement": "Dans un repère orthonormé, on donne $A(2\\,;\\,-1)$ et $B(5\\,;\\,3)$.\nCombien vaut $AB$ ?\n",
@@ -1894,6 +3706,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/distance-plan-choix-02/"
+  },
+  {
+    "id": "plan-espace-constante-01",
+    "title": "Trouver la constante d",
+    "statement": "Un plan passe par $A(1\\,;\\,0\\,;\\,0)$ et a pour vecteur normal $\\vec{n}(2\\,;\\,1\\,;\\,-1)$. Son équation est $2x + y - z + d = 0$. Quelle est la valeur de $d$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/plan-espace-constante-01/"
   },
   {
     "id": "moyenne-arithmetique-inverse-04",
@@ -1954,6 +3778,18 @@
     "kind": "qcm",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/tfa-primitive-02/"
+  },
+  {
+    "id": "bezout-coefficient-01",
+    "title": "Trouver v",
+    "statement": "On sait que $252\\,u + 105\\,v = 21$ avec $u = -2$. Quelle est la valeur de $v$ ?\n",
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/bezout-coefficient-01/"
   },
   {
     "id": "loi-cosinus-angle-03",
@@ -2028,6 +3864,18 @@
     "url": "/fr/exercices/binome-coefficient-01/"
   },
   {
+    "id": "adjointe-cofacteur-01",
+    "title": "Un cofacteur",
+    "statement": "Soit $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 5 \\\\ 1 & 0 & 6 \\end{pmatrix}$. Calcule le cofacteur $C_{12}$.\n",
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 6,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/adjointe-cofacteur-01/"
+  },
+  {
     "id": "loi-cosinus-cote-01",
     "title": "Un côté avec la loi des cosinus",
     "statement": "Dans le triangle $ABC$, on a $AC = 5$, $AB = 8$ et $\\widehat{BAC} = 60^\\circ$.\nCalcule $BC$ (on rappelle que $\\cos 60^\\circ = 0{,}5$).\n",
@@ -2038,6 +3886,18 @@
     "kind": "numeric",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/loi-cosinus-cote-01/"
+  },
+  {
+    "id": "loi-sinus-cote-01",
+    "title": "Un côté avec la loi des sinus",
+    "statement": "Dans le triangle $ABC$, on a $\\widehat{A} = 30^\\circ$, $\\widehat{B} = 45^\\circ$ et $a = BC = 10$.\nCalcule $b = AC$, arrondi au centième.\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/loi-sinus-cote-01/"
   },
   {
     "id": "identite-trig-impossible-02",
@@ -2052,6 +3912,54 @@
     "url": "/fr/exercices/identite-trig-impossible-02/"
   },
   {
+    "id": "volume-pave-cube-02",
+    "title": "Un cube en litres",
+    "statement": "Un cube a une arête de $3$ dm. Combien de litres peut-il contenir ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 2,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/volume-pave-cube-02/"
+  },
+  {
+    "id": "det3-calcul-01",
+    "title": "Un déterminant 3×3",
+    "statement": "Calcule le déterminant de $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 5 & 6 & 0 \\end{pmatrix}$.\n",
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 4,
+    "url": "/fr/exercices/det3-calcul-01/"
+  },
+  {
+    "id": "sigmas-pourcentage-02",
+    "title": "Un écart type autour de la moyenne",
+    "statement": "Pour une loi normale, quel pourcentage des valeurs se situe à moins d'**un** écart type de la moyenne ?\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/sigmas-pourcentage-02/"
+  },
+  {
+    "id": "puiss-frac-negatif-02",
+    "title": "Un exposant négatif",
+    "statement": "Que vaut $27^{-1/3}$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/puiss-frac-negatif-02/"
+  },
+  {
     "id": "bayes-spam-02",
     "title": "Un filtre anti-spam",
     "statement": "$20\\,\\%$ des messages reçus sont des spams. Le mot « gratuit » apparaît dans $90\\,\\%$ des spams et dans $2\\,\\%$ des autres messages.\nUn message contient le mot « gratuit ». Quelle est la probabilité que ce soit un spam ?\n",
@@ -2062,6 +3970,162 @@
     "kind": "qcm",
     "estimatedMinutes": 5,
     "url": "/fr/exercices/bayes-spam-02/"
+  },
+  {
+    "id": "repartition-intervalle-02",
+    "title": "Un intervalle",
+    "statement": "Avec $F(1) = 0{,}2$, $F(2) = 0{,}7$ et $F(3) = 1$, que vaut $P(1 < X \\leq 3)$ ?\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/repartition-intervalle-02/"
+  },
+  {
+    "id": "sigmas-borne-01",
+    "title": "Un intervalle à 95 %",
+    "statement": "Une grandeur suit une loi normale de moyenne $100$ et d'écart type $15$. Quelle est la borne supérieure de l'intervalle qui contient environ $95\\,\\%$ des valeurs ?\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/sigmas-borne-01/"
+  },
+  {
+    "id": "loi-uniforme-intervalle-02",
+    "title": "Un intervalle sous la loi uniforme",
+    "statement": "$X$ suit la loi uniforme sur $[0\\,;\\,10]$. Quelle est la valeur de $P(2 \\leq X \\leq 5)$ ?\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/loi-uniforme-intervalle-02/"
+  },
+  {
+    "id": "comb-rep-fruits-02",
+    "title": "Un panier de fruits",
+    "statement": "On compose un panier de $4$ fruits choisis parmi $3$ types (pommes, poires, oranges), avec répétition, sans tenir compte de l'ordre. Combien de paniers différents ?\n",
+    "subject": "math",
+    "domain": "discrete",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/comb-rep-fruits-02/"
+  },
+  {
+    "id": "notation-sci-petit-02",
+    "title": "Un petit nombre",
+    "statement": "Quelle est l'écriture scientifique de $0{,}00032$ ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/notation-sci-petit-02/"
+  },
+  {
+    "id": "arrangements-calcul-01",
+    "title": "Un podium",
+    "statement": "Huit coureurs participent à une course. Combien de podiums différents (1er, 2e, 3e) est-il possible d'obtenir ?\n",
+    "subject": "math",
+    "domain": "discrete",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/arrangements-calcul-01/"
+  },
+  {
+    "id": "droite-espace-point-01",
+    "title": "Un point de la droite",
+    "statement": "Une droite passe par $A(1\\,;\\,2\\,;\\,3)$ et a pour vecteur directeur $\\vec{u}(2\\,;\\,-1\\,;\\,4)$. Quelle est la cote $z$ du point obtenu pour $k = 2$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/droite-espace-point-01/"
+  },
+  {
+    "id": "droite-point-01",
+    "title": "Un point de la droite",
+    "statement": "Le point $M(2\\,;\\,y)$ est sur la droite d'équation $3x + 2y - 12 = 0$. Calcule $y$.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/droite-point-01/"
+  },
+  {
+    "id": "dist-plan-appartient-02",
+    "title": "Un point du plan",
+    "statement": "Si le point $M$ appartient au plan $\\mathcal{P}$, que vaut $\\operatorname{dist}(M, \\mathcal{P})$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/dist-plan-appartient-02/"
+  },
+  {
+    "id": "dist-droite-espace-sur-02",
+    "title": "Un point sur la droite",
+    "statement": "Si $P$ est sur la droite, que vaut $\\overrightarrow{AP} \\wedge \\vec{u}$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 6,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/dist-droite-espace-sur-02/"
+  },
+  {
+    "id": "evolution-pct-solde-01",
+    "title": "Un prix soldé",
+    "statement": "Un article coûte $80$ €. Il est soldé à $-25\\,\\%$. Quel est son nouveau prix, en € ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/evolution-pct-solde-01/"
+  },
+  {
+    "id": "produit-complexes-imag-01",
+    "title": "Un produit de deux complexes",
+    "statement": "On pose $z_{1} = 2\\operatorname{cis}\\dfrac{\\pi}{6}$ et $z_{2} = 3\\operatorname{cis}\\dfrac{\\pi}{3}$. Quelle est la partie imaginaire de $z_{1}z_{2}$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/produit-complexes-imag-01/"
+  },
+  {
+    "id": "simpson-produit-02",
+    "title": "Un produit en somme",
+    "statement": "Quelle égalité est correcte pour tous $x$ et $y$ ?\n",
+    "subject": "math",
+    "domain": "trigonometry",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/simpson-produit-02/"
   },
   {
     "id": "nombre-derive-taux-01",
@@ -2100,6 +4164,186 @@
     "url": "/fr/exercices/perimetre-cercle-diametre-03/"
   },
   {
+    "id": "heron-rectangle-02",
+    "title": "Un triangle 5, 12, 13",
+    "statement": "Un triangle a des côtés de $5$ cm, $12$ cm et $13$ cm. Quelle est son aire ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/heron-rectangle-02/"
+  },
+  {
+    "id": "aire-sinus-isocele-02",
+    "title": "Un triangle isocèle",
+    "statement": "Un triangle isocèle a deux côtés de $5$ cm qui forment un angle de $60^\\circ$. Quelle est son aire ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/aire-sinus-isocele-02/"
+  },
+  {
+    "id": "signe-trinome-valeur-01",
+    "title": "Un trinôme négatif entre ses racines",
+    "statement": "Calcule $f(2{,}5)$ pour $f(x) = x^{2} - 5x + 6$ (les racines sont $2$ et $3$).\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/signe-trinome-valeur-01/"
+  },
+  {
+    "id": "droite-directeur-02",
+    "title": "Un vecteur directeur",
+    "statement": "Quel est un vecteur directeur de la droite d'équation $2x - 5y + 1 = 0$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/droite-directeur-02/"
+  },
+  {
+    "id": "plan-espace-normal-02",
+    "title": "Un vecteur normal",
+    "statement": "Quel est un vecteur normal au plan d'équation $3x - y + 2z - 5 = 0$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/plan-espace-normal-02/"
+  },
+  {
+    "id": "scalaire-orthogonal-02",
+    "title": "Un vecteur orthogonal",
+    "statement": "Quel vecteur est orthogonal à $\\vec{u}(3\\,;\\,2)$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/scalaire-orthogonal-02/"
+  },
+  {
+    "id": "fluctuation-borne-01",
+    "title": "Une borne de l'intervalle de fluctuation",
+    "statement": "Dans une population, $30\\,\\%$ des personnes ont une certaine caractéristique ($p = 0{,}3$). On prélève un échantillon de $n = 400$ personnes.\nQuelle est la borne supérieure de l'intervalle de fluctuation à $95\\,\\%$ (formule $p \\pm \\dfrac{1}{\\sqrt{n}}$) ?\n",
+    "subject": "math",
+    "domain": "statistics",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/fluctuation-borne-01/"
+  },
+  {
+    "id": "vectoriel-composante-01",
+    "title": "Une composante d'un produit vectoriel",
+    "statement": "Soit $\\vec{u}(2\\,;\\,1\\,;\\,3)$ et $\\vec{v}(1\\,;\\,4\\,;\\,2)$. Quelle est la troisième coordonnée de $\\vec{u} \\wedge \\vec{v}$ ?\n",
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/vectoriel-composante-01/"
+  },
+  {
+    "id": "limites-croissances-02",
+    "title": "Une croissance comparée",
+    "statement": "Quelle est la limite de $x\\,e^{-x}$ quand $x$ tend vers $+\\infty$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/limites-croissances-02/"
+  },
+  {
+    "id": "espace-distance-01",
+    "title": "Une distance dans l'espace",
+    "statement": "Dans un repère orthonormé de l'espace, calcule $AB$ pour $A(1\\,;\\,2\\,;\\,3)$ et $B(3\\,;\\,6\\,;\\,7)$.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/espace-distance-01/"
+  },
+  {
+    "id": "droite-deux-points-01",
+    "title": "Une droite par deux points",
+    "statement": "La droite $(AB)$ passe par $A(1\\,;\\,2)$ et $B(3\\,;\\,8)$. Quelle est l'ordonnée du point de cette droite d'abscisse $5$ ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/droite-deux-points-01/"
+  },
+  {
+    "id": "exponentielle-loi-calcul-01",
+    "title": "Une durée de vie",
+    "statement": "La durée de vie $X$ d'un composant (en années) suit la loi exponentielle de paramètre $\\lambda = 0{,}5$.\nCalcule $P(X \\leq 3)$, arrondie au dix-millième.\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/exponentielle-loi-calcul-01/"
+  },
+  {
+    "id": "parite-valeur-01",
+    "title": "Une fonction impaire",
+    "statement": "La fonction $f$ est impaire et $f(2) = 10$. Que vaut $f(-2)$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/parite-valeur-01/"
+  },
+  {
+    "id": "primitives-compl-arctan-01",
+    "title": "Une intégrale avec arctan",
+    "statement": "Calcule $\\displaystyle\\int_{0}^{1}\\frac{dx}{1 + x^{2}}$, arrondie au dix-millième.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 6,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/primitives-compl-arctan-01/"
+  },
+  {
+    "id": "quasi-immediate-ln-01",
+    "title": "Une intégrale en u'/u",
+    "statement": "Calcule $\\displaystyle\\int_{0}^{1}\\frac{2x}{x^{2} + 1}dx$, arrondie au dix-millième.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/quasi-immediate-ln-01/"
+  },
+  {
     "id": "ipp-calcul-01",
     "title": "Une intégration par parties",
     "statement": "Calcule $\\displaystyle\\int_{0}^{1} x\\,e^{x}\\,dx$.\n",
@@ -2110,6 +4354,54 @@
     "kind": "numeric",
     "estimatedMinutes": 5,
     "url": "/fr/exercices/ipp-calcul-01/"
+  },
+  {
+    "id": "independance-produit-01",
+    "title": "Une intersection",
+    "statement": "$A$ et $B$ sont indépendants, avec $P(A) = 0{,}3$ et $P(B) = 0{,}5$. Calcule $P(A \\cap B)$.\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/independance-produit-01/"
+  },
+  {
+    "id": "limite-geo-calcul-01",
+    "title": "Une limite",
+    "statement": "Quelle est la limite de la suite $u_{n} = 5 \\times 0{,}8^{n} + 2$ quand $n$ tend vers $+\\infty$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/limite-geo-calcul-01/"
+  },
+  {
+    "id": "hopital-limite-01",
+    "title": "Une limite avec l'Hôpital",
+    "statement": "Calcule $\\displaystyle\\lim_{x \\to 0}\\frac{1 - \\cos x}{x^{2}}$ (résultat décimal).\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 6,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/hopital-limite-01/"
+  },
+  {
+    "id": "limite-e-t-02",
+    "title": "Une limite en e^2",
+    "statement": "Quelle est la limite de $\\left(1 + \\dfrac{2}{n}\\right)^{n}$ quand $n \\to +\\infty$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/limite-e-t-02/"
   },
   {
     "id": "thales-longueur-inverse-03",
@@ -2134,6 +4426,78 @@
     "kind": "numeric",
     "estimatedMinutes": 2,
     "url": "/fr/exercices/euler-partie-reelle-01/"
+  },
+  {
+    "id": "primitives-inverse-02",
+    "title": "Une primitive de 1/x",
+    "statement": "Quelle est une primitive de $f(x) = \\dfrac{1}{x}$ sur $]0\\,;\\,+\\infty[$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/primitives-inverse-02/"
+  },
+  {
+    "id": "primitives-compl-base-02",
+    "title": "Une primitive de 2^x",
+    "statement": "Quelle est une primitive de $f(x) = 2^{x}$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 6,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/primitives-compl-base-02/"
+  },
+  {
+    "id": "quasi-immediate-exp-02",
+    "title": "Une primitive de 2x e^(x²)",
+    "statement": "Quelle est une primitive de $f(x) = 2x\\,e^{x^{2}}$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/quasi-immediate-exp-02/"
+  },
+  {
+    "id": "densite-proba-01",
+    "title": "Une probabilité avec une densité",
+    "statement": "$X$ a pour densité $f(t) = 2t$ sur $[0\\,;\\,1]$ (et $0$ ailleurs). Calcule $P(0{,}5 \\leq X \\leq 1)$.\n",
+    "subject": "math",
+    "domain": "probability",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/densite-proba-01/"
+  },
+  {
+    "id": "vectoriel-orthogonal-02",
+    "title": "Une propriété du produit vectoriel",
+    "statement": "Que peut-on dire de $\\vec{u} \\wedge \\vec{v}$ par rapport à $\\vec{u}$ et $\\vec{v}$ ?\n",
+    "subject": "math",
+    "domain": "linear-algebra",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/vectoriel-orthogonal-02/"
+  },
+  {
+    "id": "racines-unite-partie-reelle-01",
+    "title": "Une racine sixième de l'unité",
+    "statement": "Pour $n = 6$, quelle est la partie réelle de $z_{1} = e^{\\,2i\\pi/6}$ ? (Résultat décimal.)\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/racines-unite-partie-reelle-01/"
   },
   {
     "id": "pourcentage-remise-03",
@@ -2184,6 +4548,42 @@
     "url": "/fr/exercices/commutativite-somme-maligne-03/"
   },
   {
+    "id": "periode-valeur-01",
+    "title": "Une valeur d'une fonction périodique",
+    "statement": "La fonction $f$ est périodique de période $4$ et $f(1) = 3$. Que vaut $f(9)$ ?\n",
+    "subject": "math",
+    "domain": "algebra",
+    "level": 4,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 1,
+    "url": "/fr/exercices/periode-valeur-01/"
+  },
+  {
+    "id": "eqdiff-valeur-01",
+    "title": "Une valeur de la solution",
+    "statement": "La fonction $y$ vérifie $y' = 2y$ et $y(0) = 3$. Calcule $y(1)$, arrondie au centième.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/eqdiff-valeur-01/"
+  },
+  {
+    "id": "vitesse-calcul-01",
+    "title": "Une vitesse moyenne",
+    "statement": "Une voiture parcourt $150$ km en $2$ h. Quelle est sa vitesse moyenne, en km/h ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 3,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/vitesse-calcul-01/"
+  },
+  {
     "id": "aire-rectangle-unite-04",
     "title": "Unités mélangées",
     "statement": "Un rectangle mesure 2 m de long et 40 cm de large.\nQuelle est son aire ?\n",
@@ -2220,6 +4620,30 @@
     "url": "/fr/exercices/affine-valeur-03/"
   },
   {
+    "id": "valeur-moyenne-affine-02",
+    "title": "Valeur moyenne de 2x sur [1 ; 3]",
+    "statement": "Quelle est la valeur moyenne de $f(x) = 2x$ sur $[1\\,;\\,3]$ ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/valeur-moyenne-affine-02/"
+  },
+  {
+    "id": "valeur-moyenne-carre-01",
+    "title": "Valeur moyenne de x²",
+    "statement": "Calcule la valeur moyenne de la fonction $f(x) = x^{2}$ sur l'intervalle $[0\\,;\\,3]$.\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/valeur-moyenne-carre-01/"
+  },
+  {
     "id": "variance-ecart-type-konig-03",
     "title": "Variance avec la formule de König",
     "statement": "Soit la série $3$, $5$, $7$. Calcule sa variance $V$ (résultat décimal arrondi au millième).\n",
@@ -2232,6 +4656,66 @@
     "url": "/fr/exercices/variance-ecart-type-konig-03/"
   },
   {
+    "id": "espace-orthogonal-02",
+    "title": "Vecteurs orthogonaux",
+    "statement": "Lesquels de ces vecteurs sont orthogonaux ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/espace-orthogonal-02/"
+  },
+  {
+    "id": "relation-addsub-preuve-02",
+    "title": "Vérifier une soustraction",
+    "statement": "Tu as calculé $83 - 29 = 54$. Quelle addition permet de vérifier ce résultat ?\n",
+    "subject": "math",
+    "domain": "arithmetic",
+    "level": 1,
+    "difficulty": 1,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/relation-addsub-preuve-02/"
+  },
+  {
+    "id": "tetraedre-hauteur-02",
+    "title": "Volume avec la hauteur",
+    "statement": "Dans un tétraèdre, $\\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\rVert = 6$ et la hauteur issue de $D$ vaut $4$. Quel est son volume ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/tetraedre-hauteur-02/"
+  },
+  {
+    "id": "volume-cone-calcul-01",
+    "title": "Volume d'un cône",
+    "statement": "Un cône de révolution a pour rayon de base $3$ cm et pour hauteur $4$ cm.\nCalcule son volume en cm³, arrondi au dixième.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/volume-cone-calcul-01/"
+  },
+  {
+    "id": "aire-courbes-revolution-02",
+    "title": "Volume d'un cône par révolution",
+    "statement": "On fait tourner autour de l'axe $Ox$ la courbe de $f(x) = x$ pour $x \\in [0\\,;\\,1]$. Quel est le volume engendré ?\n",
+    "subject": "math",
+    "domain": "calculus",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "qcm",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/aire-courbes-revolution-02/"
+  },
+  {
     "id": "volume-cylindre-calcul-01",
     "title": "Volume d'un cylindre",
     "statement": "Un cylindre a un rayon de base de $3$ cm et une hauteur de $10$ cm.\nCalcule son volume en cm³, arrondi au dixième.\n",
@@ -2242,5 +4726,65 @@
     "kind": "numeric",
     "estimatedMinutes": 3,
     "url": "/fr/exercices/volume-cylindre-calcul-01/"
+  },
+  {
+    "id": "volume-pave-calcul-01",
+    "title": "Volume d'un pavé",
+    "statement": "Un pavé droit mesure $5$ cm de long, $4$ cm de large et $3$ cm de haut.\nCalcule son volume, en cm³.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 2,
+    "difficulty": 1,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/volume-pave-calcul-01/"
+  },
+  {
+    "id": "prisme-volume-01",
+    "title": "Volume d'un prisme",
+    "statement": "Un prisme droit a pour base un triangle rectangle de côtés de l'angle droit $3$ cm et $4$ cm, et pour hauteur $10$ cm.\nCalcule son volume, en cm³.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/prisme-volume-01/"
+  },
+  {
+    "id": "volume-sphere-calcul-01",
+    "title": "Volume d'une boule",
+    "statement": "Une boule a un rayon de $3$ cm. Calcule son volume en cm³, arrondi au dixième.\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/volume-sphere-calcul-01/"
+  },
+  {
+    "id": "volume-pyramide-02",
+    "title": "Volume d'une pyramide",
+    "statement": "Une pyramide a pour base un carré de $6$ cm de côté et pour hauteur $5$ cm.\nQuel est son volume ?\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 3,
+    "difficulty": 2,
+    "kind": "qcm",
+    "estimatedMinutes": 2,
+    "url": "/fr/exercices/volume-pyramide-02/"
+  },
+  {
+    "id": "tetraedre-produit-mixte-01",
+    "title": "Volume du tétraèdre unité",
+    "statement": "On donne $A(0\\,;\\,0\\,;\\,0)$, $B(1\\,;\\,0\\,;\\,0)$, $C(0\\,;\\,1\\,;\\,0)$ et $D(0\\,;\\,0\\,;\\,1)$. Calcule le volume du tétraèdre $ABCD$ (valeur décimale).\n",
+    "subject": "math",
+    "domain": "geometry",
+    "level": 5,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/tetraedre-produit-mixte-01/"
   }
 ]

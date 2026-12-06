@@ -12,4 +12,4 @@ variables:
 prerequisites: [variance-ecart-type, lois-continues-densite]
 related: [integrale-gaussienne, intervalle-fluctuation]
 confusedWith: []
-status: draft
+status: published

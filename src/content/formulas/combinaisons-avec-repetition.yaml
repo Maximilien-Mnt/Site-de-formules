@@ -11,4 +11,4 @@ variables:
 prerequisites: [coefficient-binomial, arrangements-permutations]
 related: [inclusion-exclusion]
 confusedWith: [coefficient-binomial]
-status: draft
+status: published

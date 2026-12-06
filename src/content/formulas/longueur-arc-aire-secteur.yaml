@@ -19,4 +19,4 @@ variables:
 prerequisites: [perimetre-cercle, aire-disque, conversion-radians-degres]
 related: [angles-remarquables]
 confusedWith: []
-status: draft
+status: published

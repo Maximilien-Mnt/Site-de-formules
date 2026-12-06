@@ -13,4 +13,4 @@ variables:
 prerequisites: [discriminant-trinome]
 related: [factorisation-trinome, viete-somme-produit]
 confusedWith: []
-status: draft
+status: published

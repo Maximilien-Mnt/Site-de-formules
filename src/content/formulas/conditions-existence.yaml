@@ -12,7 +12,7 @@ variables:
   - { symbol: 'g' }
   - { symbol: 'h' }
   - { symbol: 'x' }
-prerequisites: [racine-carree-regles]
+prerequisites: [racine-carree-regles, logarithme-proprietes]
 related: [equation-premier-degre, logarithme-proprietes]
 confusedWith: []
-status: draft
+status: published

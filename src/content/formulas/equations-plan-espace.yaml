@@ -22,4 +22,4 @@ variables:
 prerequisites: [equations-droite-espace, determinant-3x3-sarrus, produit-scalaire-norme-espace]
 related: [distance-point-plan, produit-vectoriel]
 confusedWith: []
-status: draft
+status: published

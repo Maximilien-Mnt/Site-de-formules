@@ -20,4 +20,4 @@ variables:
 prerequisites: [division-euclidienne]
 related: [pgcd-euclide, identite-bezout]
 confusedWith: []
-status: draft
+status: published

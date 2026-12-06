@@ -15,4 +15,4 @@ variables:
 prerequisites: []
 related: [equation-droite-cartesienne, determinant-inverse-2x2, produit-scalaire]
 confusedWith: [produit-scalaire]
-status: draft
+status: published

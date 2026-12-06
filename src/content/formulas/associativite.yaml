@@ -16,4 +16,4 @@ variables:
 prerequisites: [commutativite]
 related: [distributivite]
 confusedWith: [commutativite]
-status: draft
+status: published

@@ -16,4 +16,4 @@ variables:
 prerequisites: [aire-rectangle]
 related: [volume-cylindre]
 confusedWith: []
-status: draft
+status: published

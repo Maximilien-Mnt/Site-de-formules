@@ -8,7 +8,7 @@ variants:
   - id: exponential
     latex: 'z = \rho\,e^{i\theta}'
   - id: tangent
-    latex: '\tan\theta = \dfrac{b}{a} \quad (a \neq 0)'
+    latex: '\tan\theta = \dfrac{b}{a} \quad (a \neq 0 \text{, avec le bon quadrant})'
 variables:
   - { symbol: 'z' }
   - { symbol: 'a' }
@@ -18,4 +18,6 @@ variables:
 prerequisites: [module-complexe, euler-formule]
 related: [forme-trigonometrique-moivre, produit-quotient-complexes]
 confusedWith: []
-status: draft
+status: published
+
+

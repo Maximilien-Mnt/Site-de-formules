@@ -17,4 +17,4 @@ variables:
 prerequisites: [primitives-usuelles, derivee-composee]
 related: [integration-par-parties, primitives-complementaires]
 confusedWith: []
-status: draft
+status: published

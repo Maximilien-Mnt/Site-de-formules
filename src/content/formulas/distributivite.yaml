@@ -17,4 +17,4 @@ variables:
 prerequisites: [associativite]
 related: [double-distributivite, identites-remarquables]
 confusedWith: []
-status: draft
+status: published

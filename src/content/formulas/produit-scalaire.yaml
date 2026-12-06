@@ -20,4 +20,4 @@ variables:
 prerequisites: [distance-plan, trigonometrie-triangle-rectangle]
 related: [loi-des-cosinus, colinearite-vecteurs]
 confusedWith: [colinearite-vecteurs]
-status: draft
+status: published

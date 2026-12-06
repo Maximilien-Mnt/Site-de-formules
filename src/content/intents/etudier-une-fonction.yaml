@@ -1,4 +1,4 @@
 order: 13
 domain: calculus
 formulas: [conditions-existence, intersections-axes, parite-fonction, periodicite-fonction, asymptotes-verticale-horizontale, asymptote-oblique, continuite-derivabilite-point, nombre-derive, signe-binome-trinome]
-status: draft
+status: published

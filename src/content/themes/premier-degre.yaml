@@ -4,4 +4,4 @@ domain: algebra
 icon: variable
 levels: [3, 3]
 formulas: [equation-premier-degre, fonction-affine]
-status: draft
+status: published

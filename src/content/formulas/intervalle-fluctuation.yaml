@@ -18,4 +18,4 @@ variables:
 prerequisites: [loi-binomiale, frequence]
 related: [integrale-gaussienne, variance-ecart-type]
 confusedWith: []
-status: draft
+status: published

@@ -18,4 +18,4 @@ variables:
 prerequisites: [produit-scalaire, vecteur-coordonnees-norme]
 related: [produit-vectoriel, equations-plan-espace]
 confusedWith: []
-status: draft
+status: published

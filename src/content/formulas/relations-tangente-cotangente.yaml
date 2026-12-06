@@ -16,4 +16,4 @@ variables:
 prerequisites: [identite-trigonometrique, trigonometrie-triangle-rectangle]
 related: [formules-addition-tangente, formules-angle-moitie]
 confusedWith: []
-status: draft
+status: published

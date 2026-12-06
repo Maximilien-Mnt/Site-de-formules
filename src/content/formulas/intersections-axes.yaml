@@ -11,4 +11,4 @@ variables:
 prerequisites: [fonction-affine]
 related: [equation-premier-degre, discriminant-trinome]
 confusedWith: []
-status: draft
+status: published

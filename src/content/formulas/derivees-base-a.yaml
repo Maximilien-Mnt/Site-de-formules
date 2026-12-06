@@ -16,4 +16,4 @@ variables:
 prerequisites: [derivees-exp-ln-trigo, derivee-composee, logarithmes-base-a]
 related: [exponentielle-proprietes, logarithme-proprietes]
 confusedWith: []
-status: draft
+status: published

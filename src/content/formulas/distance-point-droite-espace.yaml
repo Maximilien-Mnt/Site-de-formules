@@ -12,4 +12,4 @@ variables:
 prerequisites: [produit-vectoriel, equations-droite-espace]
 related: [distance-point-plan, distance-deux-droites-gauches]
 confusedWith: []
-status: draft
+status: published

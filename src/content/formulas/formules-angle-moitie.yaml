@@ -15,4 +15,4 @@ variables:
 prerequisites: [formules-duplication, relations-tangente-cotangente]
 related: [formules-addition-tangente, primitives-complementaires]
 confusedWith: []
-status: draft
+status: published

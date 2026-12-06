@@ -14,4 +14,4 @@ variables:
 prerequisites: [somme-angles-triangle]
 related: [perimetre-polygone]
 confusedWith: []
-status: draft
+status: published

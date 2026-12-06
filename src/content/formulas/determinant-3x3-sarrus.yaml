@@ -14,4 +14,4 @@ variables:
 prerequisites: [determinant-inverse-2x2]
 related: [regle-de-cramer, inverse-matrice-adjointe, produit-vectoriel]
 confusedWith: []
-status: draft
+status: published

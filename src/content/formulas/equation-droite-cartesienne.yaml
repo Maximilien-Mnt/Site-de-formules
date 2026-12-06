@@ -18,4 +18,4 @@ variables:
 prerequisites: [fonction-affine]
 related: [colinearite-vecteurs, distance-point-droite]
 confusedWith: []
-status: draft
+status: published

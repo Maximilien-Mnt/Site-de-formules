@@ -20,4 +20,4 @@ variables:
 prerequisites: [moyenne-arithmetique, variance-ecart-type, probabilite-equiprobable]
 related: [loi-binomiale]
 confusedWith: []
-status: draft
+status: published

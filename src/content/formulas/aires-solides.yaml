@@ -3,7 +3,7 @@ domain: geometry
 topics: [solids, area, cylinder, cone, cube]
 level: 3
 difficulty: 2
-latex: 'A_{\text{lat}} = 2h\,(L + \ell) \qquad A_{\text{tot}} = 2\,(L\ell + Lh + \ell h)'
+latex: 'A_{\text{pavé, lat}} = 2h\,(L + \ell) \qquad A_{\text{pavé, tot}} = 2\,(L\ell + Lh + \ell h)'
 variants:
   - id: cube
     latex: 'A_{\text{lat}} = 4c^{2} \qquad A_{\text{tot}} = 6c^{2}'
@@ -28,4 +28,6 @@ variables:
 prerequisites: [aire-rectangle, aire-disque, volume-pave]
 related: [volume-cylindre, volume-cone-pyramide, volume-sphere]
 confusedWith: []
-status: draft
+status: published
+
+

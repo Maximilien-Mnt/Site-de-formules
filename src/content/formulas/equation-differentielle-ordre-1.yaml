@@ -18,4 +18,4 @@ variables:
 prerequisites: [exponentielle-proprietes, derivee-composee]
 related: [primitives-usuelles, taylor]
 confusedWith: []
-status: draft
+status: published

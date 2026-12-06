@@ -14,4 +14,4 @@ variables:
 prerequisites: [pourcentage]
 related: [moyenne-arithmetique, probabilite-equiprobable]
 confusedWith: []
-status: draft
+status: published

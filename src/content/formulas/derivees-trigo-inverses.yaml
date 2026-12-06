@@ -10,4 +10,4 @@ variables:
 prerequisites: [derivees-exp-ln-trigo, derivee-composee]
 related: [primitives-complementaires]
 confusedWith: []
-status: draft
+status: published

@@ -16,4 +16,4 @@ variables:
 prerequisites: [pgcd-euclide]
 related: [congruences]
 confusedWith: []
-status: draft
+status: published

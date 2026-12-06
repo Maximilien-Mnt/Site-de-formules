@@ -16,4 +16,4 @@ variables:
 prerequisites: [regles-puissances]
 related: [identites-remarquables, pythagore]
 confusedWith: []
-status: draft
+status: published

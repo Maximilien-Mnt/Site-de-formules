@@ -1,4 +1,4 @@
 order: 15
 domain: probability
 formulas: [probabilite-equiprobable, probabilite-reunion, probabilite-conditionnelle, evenements-independants, theoreme-de-bayes, loi-binomiale]
-status: draft
+status: published

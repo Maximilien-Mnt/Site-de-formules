@@ -1,4 +1,4 @@
 order: 14
 domain: calculus
 formulas: [suite-arithmetique, suite-geometrique, somme-premiers-entiers, somme-carres, limite-suite-geometrique, serie-geometrique]
-status: draft
+status: published

@@ -1,6 +1,6 @@
 order: 3
 levels: [5, 5]
-status: draft
+status: published
 steps:
   - id: perimetres-aires-volumes
     formulas: [volume-tetraedre]

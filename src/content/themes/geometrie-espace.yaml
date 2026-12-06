@@ -4,4 +4,4 @@ domain: geometry
 icon: box
 levels: [5, 6]
 formulas: [produit-scalaire-norme-espace, produit-vectoriel, equations-droite-espace, equations-plan-espace, distance-point-plan, distance-point-droite-espace, distance-deux-droites-gauches]
-status: draft
+status: published

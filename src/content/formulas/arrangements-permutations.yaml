@@ -15,4 +15,4 @@ variables:
 prerequisites: [coefficient-binomial]
 related: [coefficient-binomial, somme-premiers-entiers]
 confusedWith: [coefficient-binomial]
-status: draft
+status: published

@@ -8,7 +8,7 @@ variants:
   - id: negative-a
     latex: 'a x + b > 0 \iff x < -\dfrac{b}{a} \quad (a < 0)'
   - id: trinomial
-    latex: 'a x^{2} + b x + c \text{ a le signe de } a \text{ en dehors des racines}'
+    latex: 'a x^{2} + b x + c \text{ a le signe de } a \text{ en dehors des racines }(\Delta > 0)'
 variables:
   - { symbol: 'a' }
   - { symbol: 'b' }
@@ -17,4 +17,5 @@ variables:
 prerequisites: [equation-premier-degre, discriminant-trinome]
 related: [factorisation-trinome, forme-canonique-trinome]
 confusedWith: []
-status: draft
+status: published
+

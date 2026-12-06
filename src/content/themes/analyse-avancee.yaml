@@ -3,4 +3,4 @@ domain: calculus
 icon: pi
 levels: [5, 7]
 formulas: [taylor, integrale-gaussienne, equation-differentielle-ordre-1]
-status: draft
+status: published

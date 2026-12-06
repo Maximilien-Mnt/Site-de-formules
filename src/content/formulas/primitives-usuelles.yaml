@@ -24,4 +24,4 @@ variables:
 prerequisites: [theoreme-fondamental-analyse, derivees-exp-ln-trigo]
 related: [integration-par-parties, derivee-composee]
 confusedWith: []
-status: draft
+status: published

@@ -1,4 +1,4 @@
 order: 18
 domain: geometry
 formulas: [fonction-affine, equations-droite-plan, equation-droite-cartesienne, droites-paralleles-perpendiculaires, colinearite-vecteurs, distance-point-droite, intersections-axes]
-status: draft
+status: published

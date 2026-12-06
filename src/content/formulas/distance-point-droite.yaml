@@ -15,4 +15,4 @@ variables:
 prerequisites: [equation-droite-cartesienne, distance-plan]
 related: [produit-scalaire]
 confusedWith: []
-status: draft
+status: published
