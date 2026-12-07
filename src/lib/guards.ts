@@ -150,11 +150,11 @@ export function validateOpenExerciseStatement(
   const issues: string[] = []
 
   // Vérifier les racines carrées de nombres négatifs
-  const sqrtPattern = /sqrt[^a-zA-Z]*\{?([\w]+)\}/gi
+  const sqrtPattern = /sqrt[^a-zA-Z]*[\({]?([\w]+)[\)}]?/gi
   const sqrtMatches = statement.match(sqrtPattern)
   if (sqrtMatches) {
     for (const match of sqrtMatches) {
-      const varName = match.replace('sqrt', '').replace('{', '').replace('}', '').trim()
+      const varName = match.replace('sqrt', '').replace(/[(){}]/g, '').trim()
       if (generatedValues[varName] !== undefined && generatedValues[varName] < 0) {
         issues.push(`Racine carrée de ${varName} = ${generatedValues[varName]}`)
       }
@@ -162,11 +162,11 @@ export function validateOpenExerciseStatement(
   }
 
   // Vérifier les logarithmes d'arguments non positifs
-  const logPattern = /log[^a-zA-Z]*\{?([\w]+)\}/gi
+  const logPattern = /log[^a-zA-Z]*[\({]?([\w]+)[\)}]?/gi
   const logMatches = statement.match(logPattern)
   if (logMatches) {
     for (const match of logMatches) {
-      const varName = match.replace('log', '').replace('{', '').replace('}', '').trim()
+      const varName = match.replace('log', '').replace(/[(){}]/g, '').trim()
       if (generatedValues[varName] !== undefined && generatedValues[varName] <= 0) {
         issues.push(`Logarithme de ${varName} = ${generatedValues[varName]}`)
       }
@@ -182,6 +182,16 @@ export function validateOpenExerciseStatement(
       if (generatedValues[afterSlash] === 0) {
         issues.push(`Division par zéro par ${afterSlash}`)
       }
+    }
+  }
+
+  // Divisions implicites : « par X », « sur X » avec X = 0
+  const implicitDivPattern = /\b(?:par|sur)\s+([\w]+)/gi
+  const implicitMatches = statement.match(implicitDivPattern) || []
+  for (const match of implicitMatches) {
+    const varName = match.split(/\s+/).pop()?.trim()
+    if (varName && generatedValues[varName] !== undefined && generatedValues[varName] === 0) {
+      issues.push(`Division par zéro par ${varName}`)
     }
   }
 

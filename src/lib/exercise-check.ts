@@ -26,14 +26,14 @@ export type NumericCheck =
   | { ok: false; reason: 'invalid' | 'wrong'; parsed?: number }
 
  // Espace normal, espace fine (U+2009), espace fine insécable (U+202F), espace insécable (U+00A0).
- const SPACE_RE = /[\\s\\u2009\\u202f\\u00a0]/g
+ const SPACE_RE = /[\s\u2009\u202f\u00a0]/g
 
  // Décimale : signe optionnel, partie entière (avec virgule finale possible),
  // partie fractionnaire (avec virgule initiale possible).
- const DECIMAL_RE = /^[+-]?\\d+(\\.\\d*)?$|^[+-]?\\.\\d+$/
+ const DECIMAL_RE = /^[+-]?\d+(\.\d*)?$|^[+-]?\.\d+$/
 
  // Groupes de milliers : « 1 000 », « 12 345 », « 1 234,5 ».
- const GROUPED_RE = /^[+-]?\\d{1,3}(?:[ \\u2009\\u202f\\u00a0]\\d{3})+(?:\\.\\d+)?$/
+ const GROUPED_RE = /^[+-]?\d{1,3}(?:[ \u2009\u202f\u00a0]\d{3})+(?:\.\d+)?$/
 
 /** Analyse une réponse numérique libre. Renvoie `{ ok: true, value }` ou
  * `{ ok: false }` pour tout ce qui n'est pas un nombre reconnaissable.

@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import katex from 'katex'
 import { useStore } from '@nanostores/react'
 import { t, type TranslationKey } from '@/i18n/index'
 import type { Lang } from '@/i18n/config'
@@ -28,11 +27,7 @@ const escapeHtml = (s: string): string =>
   s.replace(/</g, '&' + 'lt;').replace(/>/g, '&' + 'gt;')
 
 function renderLatex(latex: string): string {
-  try {
-    return katex.renderToString(latex, { displayMode: false, throwOnError: false })
-  } catch {
-    return `<code class="font-mono text-xs text-muted">${escapeHtml(String(latex))}</code>`
-  }
+  return `<code class="font-mono text-xs text-muted">${escapeHtml(String(latex))}</code>`
 }
 
 function FormulaCardClient({ formula, lang }: { formula: SearchFormula; lang: Lang }) {
