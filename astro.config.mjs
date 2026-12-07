@@ -10,7 +10,15 @@ import path from 'node:path';
 export default defineConfig({
   output: 'static',
   site: import.meta.env.SITE_URL ?? 'https://example.com',
-  integrations: [react(), mdx(), sitemap(), icon()],
+  integrations: [
+    react(),
+    mdx({
+      remarkPlugins: [remarkMath],
+      rehypePlugins: [rehypeKatex],
+    }),
+    sitemap(),
+    icon(),
+  ],
   markdown: {
     remarkPlugins: [remarkMath],
     rehypePlugins: [rehypeKatex],
