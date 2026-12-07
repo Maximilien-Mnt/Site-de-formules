@@ -17,7 +17,7 @@ variables:
   - { symbol: '\Delta' }
   - { symbol: 'x' }
 prerequisites: []
-related: []
+related: [factorisation-trinome, forme-canonique-trinome]
 confusedWith: []
 graph:
   kind: function

@@ -19,7 +19,7 @@ variables:
   - { symbol: '\beta' }
   - { symbol: '\Delta' }
 prerequisites: [discriminant-trinome, identites-remarquables]
-related: [viete-somme-produit]
+related: [viete-somme-produit, discriminant-trinome]
 confusedWith: []
 graph:
   kind: function

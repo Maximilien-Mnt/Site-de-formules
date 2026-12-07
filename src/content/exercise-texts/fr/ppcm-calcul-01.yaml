@@ -1,0 +1,8 @@
+title: Calculer un PPCM
+statement: |
+  Calculez le PPCM de 12 et 18. $\operatorname{ppcm}(12, 18)$.
+hints:
+  - 'D''abord trouvez le PGCD de 12 et 18 : il vaut 6. $\\gcd(12, 18) = 6$.'
+  - 'Puis appliquez PPCM(12, 18) = (12 × 18) / 6. $\\operatorname{ppcm}(12, 18) = \\dfrac{12 \\times 18}{6}$.'
+solution: |
+  $\gcd(12, 18) = 6$, donc PPCM(12, 18) = 36. $\operatorname{ppcm}(12, 18) = \\dfrac{12 \\times 18}{6} = \\dfrac{216}{6} = 36$.

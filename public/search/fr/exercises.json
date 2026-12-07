@@ -48,6 +48,18 @@
     "url": "/fr/exercices/fractions-ops-somme-01/"
   },
   {
+    "id": "ppcm-fraction-02",
+    "title": "Additionner deux fractions",
+    "statement": "Pour additionner $\\\\dfrac{1}{12} + \\\\dfrac{1}{18}$, il faut mettre au dénominateur commun $\\\\operatorname{ppcm}(12, 18)$. Quelle est la valeur de ce dénominateur ?\n",
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 4,
+    "difficulty": 3,
+    "kind": "numeric",
+    "estimatedMinutes": 4,
+    "url": "/fr/exercices/ppcm-fraction-02/"
+  },
+  {
     "id": "aire-sinus-calcul-01",
     "title": "Aire avec deux côtés et un angle",
     "statement": "Un triangle a deux côtés de $6$ cm et $8$ cm qui forment un angle de $30^\\circ$ (on rappelle que $\\sin 30^\\circ = 0{,}5$).\nCalcule son aire, en cm².\n",
@@ -598,6 +610,18 @@
     "kind": "numeric",
     "estimatedMinutes": 4,
     "url": "/fr/exercices/variance-ecart-type-calcul-01/"
+  },
+  {
+    "id": "ppcm-calcul-01",
+    "title": "Calculer un PPCM",
+    "statement": "Calculez le PPCM de 12 et 18. $\\operatorname{ppcm}(12, 18)$.\n",
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 4,
+    "difficulty": 2,
+    "kind": "numeric",
+    "estimatedMinutes": 3,
+    "url": "/fr/exercices/ppcm-calcul-01/"
   },
   {
     "id": "scalaire-calcul-01",

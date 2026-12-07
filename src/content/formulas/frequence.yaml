@@ -12,6 +12,6 @@ variables:
   - { symbol: 'n' }
   - { symbol: 'N' }
 prerequisites: [pourcentage]
-related: [moyenne-arithmetique, probabilite-equiprobable]
+related: [moyenne-arithmetique, probabilite-equiprobable, pourcentage]
 confusedWith: []
 status: published

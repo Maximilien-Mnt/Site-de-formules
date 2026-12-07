@@ -19,5 +19,5 @@ variables:
   - { symbol: 'y^{\prime}' }
 prerequisites: [distance-plan, trigonometrie-triangle-rectangle]
 related: [loi-des-cosinus, colinearite-vecteurs]
-confusedWith: [colinearite-vecteurs]
+confusedWith: [colinearite-vecteurs, produit-vectoriel]
 status: published

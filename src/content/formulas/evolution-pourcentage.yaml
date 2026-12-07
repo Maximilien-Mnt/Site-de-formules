@@ -15,6 +15,6 @@ variables:
   - { symbol: 't' }
   - { symbol: 'CM' }
 prerequisites: [pourcentage]
-related: [suite-geometrique]
+related: [suite-geometrique, pourcentage]
 confusedWith: []
 status: published

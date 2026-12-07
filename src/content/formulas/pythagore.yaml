@@ -16,8 +16,8 @@ variables:
   - { symbol: 'b' }
   - { symbol: 'c' }
 prerequisites: []
-related: [identite-trigonometrique]
-confusedWith: []
+related: [identite-trigonometrique, thales]
+confusedWith: [thales]
 graph:
   kind: preset
   preset: right-triangle

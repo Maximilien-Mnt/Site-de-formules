@@ -12,7 +12,7 @@ variants:
 variables:
   - { symbol: '\theta' }
 prerequisites: [pythagore]
-related: []
+related: [pythagore]
 confusedWith: []
 graph:
   kind: preset

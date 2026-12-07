@@ -15,6 +15,6 @@ variables:
   - { symbol: 'a' }
   - { symbol: 'b' }
 prerequisites: [associativite]
-related: [double-distributivite, identites-remarquables]
+related: [double-distributivite, identites-remarquables, commutativite]
 confusedWith: []
 status: published

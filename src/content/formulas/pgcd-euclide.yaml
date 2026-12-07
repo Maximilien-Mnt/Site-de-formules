@@ -15,5 +15,5 @@ variables:
   - { symbol: 'b' }
 prerequisites: [division-euclidienne]
 related: [identite-bezout, congruences]
-confusedWith: []
+confusedWith: [ppcm]
 status: published

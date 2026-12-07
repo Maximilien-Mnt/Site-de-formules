@@ -15,5 +15,5 @@ variables:
   - { symbol: 'k' }
 prerequisites: []
 related: [binome-newton, loi-binomiale, somme-premiers-entiers]
-confusedWith: []
+confusedWith: [arrangements-permutations, combinaisons-avec-repetition]
 status: published

@@ -1,0 +1,15 @@
+subject: math
+domain: number-theory
+topics: [gcd, lcm, division]
+level: 4
+difficulty: 2
+originYear: -300 # approximatif : Éléments d'Euclide, livre VII
+latex: '\\operatorname{ppcm}(a,\\,b) = \\dfrac{a \\times b}{\\gcd(a,\\,b)}'
+variants: []
+variables:
+  - { symbol: 'a' }
+  - { symbol: 'b' }
+prerequisites: [division-euclidienne]
+related: [pgcd-euclide]
+confusedWith: [pgcd-euclide]
+status: published

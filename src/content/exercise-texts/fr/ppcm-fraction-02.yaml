@@ -1,0 +1,8 @@
+title: Additionner deux fractions
+statement: |
+  Pour additionner $\\dfrac{1}{12} + \\dfrac{1}{18}$, il faut mettre au dénominateur commun $\\operatorname{ppcm}(12, 18)$. Quelle est la valeur de ce dénominateur ?
+hints:
+  - '$\gcd(12, 18) = 6$.'
+  - '$\\operatorname{ppcm}(12, 18) = \\dfrac{12 \\times 18}{6} = 36$.'
+solution: |
+  Le dénominateur commun est $36$. On a $\\dfrac{1}{12} + \\dfrac{1}{18} = \\dfrac{3}{36} + \\dfrac{2}{36} = \\dfrac{5}{36}$.

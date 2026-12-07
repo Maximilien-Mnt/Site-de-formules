@@ -14,6 +14,6 @@ variables:
   - { symbol: 'b' }
   - { symbol: 'c' }
 prerequisites: [commutativite]
-related: [distributivite]
+related: [distributivite, commutativite]
 confusedWith: [commutativite]
 status: published

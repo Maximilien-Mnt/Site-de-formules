@@ -3465,6 +3465,39 @@
     "url": "/fr/formules/periodicite-fonction/"
   },
   {
+    "id": "ppcm",
+    "title": "Plus petit commun multiple (PPCM)",
+    "summary": "Le PPCM de a et b est le plus petit entier positif divisible par a et b. Il se calcule avec le PGCD et la formule ppcm(a,b) × pgcd(a,b) = a × b.",
+    "keywords": [
+      "PPCM",
+      "multiple commun",
+      "PGCD",
+      "fraction",
+      "dénominateur commun"
+    ],
+    "aliases": [
+      "PPCM",
+      "plus petit commun multiple",
+      "plus petit commun dénominateur"
+    ],
+    "subject": "math",
+    "domain": "number-theory",
+    "level": 4,
+    "difficulty": 2,
+    "topics": [
+      "gcd",
+      "lcm",
+      "division"
+    ],
+    "latex": "\\\\operatorname{ppcm}(a,\\\\,b) = \\\\dfrac{a \\\\times b}{\\\\gcd(a,\\\\,b)}",
+    "originYear": -300,
+    "graph": false,
+    "hasProof": true,
+    "hasHistory": true,
+    "hasExercises": true,
+    "url": "/fr/formules/ppcm/"
+  },
+  {
     "id": "primitives-complementaires",
     "title": "Primitives complémentaires",
     "summary": "Primitives de a^x, de 1/cos², de 1/sin², de 1/√(1−x²) et de 1/(1+x²), obtenues en lisant à l'envers les dérivées correspondantes.",

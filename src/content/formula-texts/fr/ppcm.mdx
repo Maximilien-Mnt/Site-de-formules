@@ -1,0 +1,67 @@
+---
+title: Plus petit commun multiple (PPCM)
+summary: Le PPCM de a et b est le plus petit entier positif divisible par a et b. Il se calcule avec le PGCD et la formule ppcm(a,b) × pgcd(a,b) = a × b.
+aliases: [PPCM, plus petit commun multiple, plus petit commun dénominateur]
+keywords: [PPCM, multiple commun, PGCD, fraction, dénominateur commun]
+variableNames:
+  a: Un entier naturel non nul
+  b: Un entier naturel non nul
+---
+
+<Section kind="intuition">
+
+Les multiples de $a$ et les multiples de $b$ ont des **multiples communs** (par exemple $a \times b$ est toujours un multiple commun). Le PPCM est le **plus petit** d'entre eux, celui qu'on utilise comme dénominateur commun pour additionner des fractions.
+
+</Section>
+
+<Section kind="explanation">
+
+$$\operatorname{ppcm}(a,\\,b) = \\dfrac{a \\times b}{\\gcd(a,\\,b)}$$
+
+Le produit des deux nombres se décompose en leur PGCD (ce qu'ils partagent) multiplié par leur PPCM (ce qui reste à couvrir).
+
+**Exemple.** $\operatorname{ppcm}(12, 18)$ : $\gcd(12, 18) = 6$, donc $\operatorname{ppcm}(12, 18) = \\dfrac{12 \\times 18}{6} = 36$.
+
+**Lien avec le PGCD.** $\operatorname{ppcm}(a, b) \\times \\gcd(a, b) = a \\times b$.
+
+</Section>
+
+<Section kind="proof">
+
+Tout multiple commun de $a$ et de $b$ est de la forme $k \\cdot \\operatorname{ppcm}(a, b)$ pour un entier $k$. Comme $a$ et $b$ divisent tous deux $\\dfrac{a \\times b}{\\gcd(a, b)}$, ce quotient est un multiple commun. Il est le plus petit car tout multiple commun $m$ vérifie $\\dfrac{m}{\\gcd(a,b)}$ divisible par $\\dfrac{a}{\\gcd(a,b)}$ et $\\dfrac{b}{\\gcd(a,b)}$ qui sont premiers entre eux, donc $\\dfrac{m}{\\gcd(a,b)}$ est divisible par $\\dfrac{ab}{\\gcd(a,b)^2}$, ce qui donne $m \\geq \\dfrac{ab}{\\gcd(a,b)}$. ∎
+
+</Section>
+
+<Section kind="history">
+
+Le lien PGCD × PPCM = a × b est connu depuis l'antiquité et figure implicitement dans les *Éléments* d'Euclide. Le terme « plus petit commun multiple » est standardisé à l'époque moderne.
+
+</Section>
+
+<Section kind="methods">
+
+1. Calculer le PGCD de $a$ et $b$ avec l'algorithme d'Euclide.
+2. Appliquer $\\operatorname{ppcm}(a, b) = \\dfrac{a \\times b}{\\gcd(a, b)}$.
+3. Pour additionner deux fractions $\\dfrac{x}{a} + \\dfrac{y}{b}$, mettre au dénominateur commun $\operatorname{ppcm}(a, b)$.
+
+</Section>
+
+<Section kind="applications">
+
+- **Fractions** : trouver le plus petit dénominateur commun pour additionner ou comparer des fractions.
+- **Périodique** : deux événements de périodes $a$ et $b$ se recoupent tous les $\operatorname{ppcm}(a, b)$ unités de temps.
+- **Problèmes d'arrangements** : carrelage, engrenages, répétitions de motifs.
+
+</Section>
+
+<Section kind="mistakes">
+
+<Callout type="warning" title="Les pièges classiques">
+
+- Confondre **PPCM** (plus petit multiple commun) et **PGCD** (plus grand diviseur commun).
+- Ouvrir le produit $a \\times b$ sans diviser par le PGCD : on obtient un multiple commun, mais pas forcément le plus petit.
+- Appliquer la formule à des nombres non entiers ou nuls.
+
+</Callout>
+
+</Section>

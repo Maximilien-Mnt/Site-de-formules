@@ -13,6 +13,6 @@ variables:
   - { symbol: 'a' }
   - { symbol: 'b' }
 prerequisites: []
-related: []
-confusedWith: []
+related: [associativite, distributivite]
+confusedWith: [associativite]
 status: published

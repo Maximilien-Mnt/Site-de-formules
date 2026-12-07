@@ -11,6 +11,6 @@ variables:
   - { symbol: 'b' }
   - { symbol: 'h' }
 prerequisites: [aire-rectangle]
-related: [pythagore]
+related: [pythagore, aire-rectangle]
 confusedWith: []
 status: published

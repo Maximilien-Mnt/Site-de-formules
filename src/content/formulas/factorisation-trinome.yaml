@@ -15,6 +15,6 @@ variables:
   - { symbol: 'x_{2}' }
   - { symbol: 'x_{0}' }
 prerequisites: [discriminant-trinome]
-related: [viete-somme-produit, forme-canonique-trinome, signe-binome-trinome]
+related: [viete-somme-produit, forme-canonique-trinome, signe-binome-trinome, discriminant-trinome]
 confusedWith: []
 status: published

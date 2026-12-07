@@ -1,0 +1,11 @@
+subject: math
+domain: number-theory
+level: 4
+difficulty: 2
+formulas: [ppcm]
+kind: numeric
+estimatedMinutes: 3
+answer:
+  value: 36
+  tolerance: 0
+status: published

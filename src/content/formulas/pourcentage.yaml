@@ -14,6 +14,6 @@ variables:
   - { symbol: 'T' }
   - { symbol: 'p' }
 prerequisites: []
-related: []
+related: [evolution-pourcentage, frequence]
 confusedWith: []
 status: published

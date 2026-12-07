@@ -15,5 +15,5 @@ variables:
   - { symbol: '\pi' }
 prerequisites: []
 related: []
-confusedWith: []
+confusedWith: [perimetre-cercle]
 status: published
