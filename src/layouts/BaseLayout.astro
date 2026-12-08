@@ -72,6 +72,8 @@ const aboutPath = localizedPath(lang, 'about');
     <meta name="twitter:description" content={description || siteName} />
     <meta name="twitter:image" content="/default-og-image.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- CSS KaTeX : rendu des formules mathématiques (chargé sur toutes les pages). -->
+    <link rel="stylesheet" href="/styles/katex.min.css" />
     <ViewTransitions />
     <style is:global>
       ::view-transition-old(root),
