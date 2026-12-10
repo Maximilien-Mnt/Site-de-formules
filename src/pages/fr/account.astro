@@ -1,0 +1,18 @@
+---
+import { DEFAULT_LANG } from '@/i18n/config';
+import { t } from '@/i18n/index';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+
+export const prerender = true;
+---
+<BaseLayout lang={DEFAULT_LANG} title={t(DEFAULT_LANG, 'auth.account')} description={t(DEFAULT_LANG, 'auth.account')}>
+  <div class='mx-auto max-w-2xl px-4 sm:px-6 lg:px-8 py-10'>
+    <h1 class='text-2xl font-serif font-semibold text-text mb-8'>{t(DEFAULT_LANG, 'auth.account')}</h1>
+    <div class='bg-surface border border-border rounded-lg p-6'>
+      <h2 class='text-lg font-medium text-text mb-4'>{t(DEFAULT_LANG, 'auth.profile')}</h2>
+      <p class='text-sm text-muted mb-6'>{t(DEFAULT_LANG, 'auth.cloudNotice')}</p>
+      <a href='/' class='px-4 py-2 bg-primary text-surface rounded font-medium hover:bg-primary/90 transition-colors'>{t(DEFAULT_LANG, 'common.back')}</a>
+    </div>
+  </div>
+</BaseLayout>
+

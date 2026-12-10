@@ -1,0 +1,151 @@
+
+> formulo@0.1.0 check
+> astro check && npm run check:content && npm run audit:content
+
+[2m16:16:28[22m [34m[content][39m Syncing content
+[2m16:16:28[22m [34m[content][39m Synced content
+[2m16:16:28[22m [34m[types][39m Generated [2m772ms[22m
+[2m16:16:28[22m [34m[check][39m Getting diagnostics for Astro files in C:\Users\maxim\Site-de-formules...
+[96msrc/components/islands/DeckBuilder.tsx[0m:[93m8[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'cardKey' is declared but its value is never read.
+
+[7m8[0m import { cardKey, type Deck, type Direction } from '@/lib/srs'
+[7m [0m [93m         ~~~~~~~[0m
+
+[96msrc/components/islands/ErrorReportForm.tsx[0m:[93m49[0m:[93m15[0m - [93mwarning[0m[90m ts(6385): [0m'FormEvent' is deprecated.
+
+[7m49[0m     (e: React.FormEvent) => {
+[7m  [0m [93m              ~~~~~~~~~[0m
+
+[96msrc/components/islands/FormulaSummaryApp.tsx[0m:[93m14[0m:[93m51[0m - [93mwarning[0m[90m ts(6133): [0m'itemIds' is declared but its value is never read.
+
+[7m14[0m export default function FormulaSummaryApp({ lang, itemIds }: Props) {
+[7m  [0m [93m                                                  ~~~~~~~[0m
+[96msrc/components/islands/FormulaSummaryApp.tsx[0m:[93m5[0m:[93m30[0m - [93mwarning[0m[90m ts(6133): [0m'FormulaStatus' is declared but its value is never read.
+
+[7m5[0m import { progressStore, type FormulaStatus } from '@/lib/progress'
+[7m [0m [93m                             ~~~~~~~~~~~~~[0m
+
+[96msrc/components/islands/QuizApp.tsx[0m:[93m134[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'retryQuiz' is declared but its value is never read.
+
+[7m134[0m   const retryQuiz = () => {
+[7m   [0m [93m        ~~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m106[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'nextQuestion' is declared but its value is never read.
+
+[7m106[0m   const nextQuestion = () => {
+[7m   [0m [93m        ~~~~~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m65[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'startQuiz' is declared but its value is never read.
+
+[7m65[0m   const startQuiz = () => {
+[7m  [0m [93m        ~~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m56[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'toggleDomain' is declared but its value is never read.
+
+[7m56[0m   const toggleDomain = (domain: string) => {
+[7m  [0m [93m        ~~~~~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m47[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'toggleLevel' is declared but its value is never read.
+
+[7m47[0m   const toggleLevel = (level: number) => {
+[7m  [0m [93m        ~~~~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m45[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'kindLabel' is declared but its value is never read.
+
+[7m45[0m   const kindLabel = (k: 'qcm' | 'numeric') => t(lang, `exercise.kind.${k}` as never)
+[7m  [0m [93m        ~~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m43[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'isMultiple' is declared but its value is never read.
+
+[7m43[0m   const isMultiple = current ? current.correct.length > 1 : false
+[7m  [0m [93m        ~~~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m39[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'timeLeft' is declared but its value is never read.
+
+[7m39[0m   const [timeLeft, setTimeLeft] = useState(0)
+[7m  [0m [93m         ~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m35[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'result' is declared but its value is never read.
+
+[7m35[0m   const [result, setResult] = useState<ReturnType<typeof grade> | null>(null)
+[7m  [0m [93m         ~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m24[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'phase' is declared but its value is never read.
+
+[7m24[0m   const [phase, setPhase] = useState('configure')
+[7m  [0m [93m         ~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m23[0m:[93m74[0m - [93mwarning[0m[90m ts(6133): [0m'catalogUrl' is declared but its value is never read.
+
+[7m23[0m export default function QuizApp({ lang, questions: allQuestions, hubUrl, catalogUrl }: Props) {
+[7m  [0m [93m                                                                         ~~~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m23[0m:[93m66[0m - [93mwarning[0m[90m ts(6133): [0m'hubUrl' is declared but its value is never read.
+
+[7m23[0m export default function QuizApp({ lang, questions: allQuestions, hubUrl, catalogUrl }: Props) {
+[7m  [0m [93m                                                                 ~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m10[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'formatTimeLeft' is declared but its value is never read.
+
+[7m10[0m function formatTimeLeft(seconds: number): string {
+[7m  [0m [93m         ~~~~~~~~~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m8[0m:[93m6[0m - [93mwarning[0m[90m ts(6196): [0m'Phase' is declared but never used.
+
+[7m8[0m type Phase = 'configure' | 'empty' | 'question' | 'results'
+[7m [0m [93m     ~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m6[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'COUNTS' is declared but its value is never read.
+
+[7m6[0m const COUNTS: (5 | 10 | 20)[] = [5, 10, 20]
+[7m [0m [93m      ~~~~~~[0m
+[96msrc/components/islands/QuizApp.tsx[0m:[93m3[0m:[93m25[0m - [93mwarning[0m[90m ts(6133): [0m'failedFormulas' is declared but its value is never read.
+
+[7m3[0m import { drawQuestions, failedFormulas, grade, type QuizQuestion } from '@/lib/quiz'
+[7m [0m [93m                        ~~~~~~~~~~~~~~[0m
+
+[96msrc/components/islands/SearchPalette.tsx[0m:[93m17[0m:[93m25[0m - [93mwarning[0m[90m ts(6133): [0m'setSearchHistory' is declared but its value is never read.
+
+[7m17[0m   const [searchHistory, setSearchHistory] = useState<string[]>(() => {
+[7m  [0m [93m                        ~~~~~~~~~~~~~~~~[0m
+
+[96msrc/components/ui/Callout.astro[0m:[93m23[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'bgColor' is declared but its value is never read.
+
+[7m23[0m const bgColor: Record<string, string> = {
+[7m  [0m [93m      ~~~~~~~[0m
+[96msrc/components/ui/Callout.astro[0m:[93m18[0m:[93m7[0m - [93mwarning[0m[90m ts(6133): [0m'borderColor' is declared but its value is never read.
+
+[7m18[0m const borderColor: Record<string, string> = {
+[7m  [0m [93m      ~~~~~~~~~~~[0m
+
+[96msrc/layouts/BaseLayout.astro[0m:[93m77[0m:[93m6[0m - [93mwarning[0m[90m ts(6385): [0m'ViewTransitions' is deprecated.
+
+[7m77[0m     <ViewTransitions />
+[7m  [0m [93m     ~~~~~~~~~~~~~~~[0m
+[96msrc/layouts/BaseLayout.astro[0m:[93m3[0m:[93m10[0m - [93mwarning[0m[90m ts(6385): [0m'ViewTransitions' is deprecated.
+
+[7m3[0m import { ViewTransitions } from 'astro:transitions';
+[7m [0m [93m         ~~~~~~~~~~~~~~~[0m
+
+[96msrc/lib/guards.test.ts[0m:[93m7[0m:[93m8[0m - [93mwarning[0m[90m ts(6133): [0m'NumericGuardContext' is declared but its value is never read.
+
+[7m7[0m   type NumericGuardContext,
+[7m [0m [93m       ~~~~~~~~~~~~~~~~~~~[0m
+[96msrc/lib/guards.test.ts[0m:[93m6[0m:[93m8[0m - [93mwarning[0m[90m ts(6133): [0m'GuardResult' is declared but its value is never read.
+
+[7m6[0m   type GuardResult,
+[7m [0m [93m       ~~~~~~~~~~~[0m
+
+[96msrc/views/FormulaSummary.astro[0m:[93m3[0m:[93m44[0m - [93mwarning[0m[90m ts(6133): [0m'Lang' is declared but its value is never read.
+
+[7m3[0m import { localizedPath, DEFAULT_LANG, type Lang } from '@/i18n/config'
+[7m [0m [93m                                           ~~~~[0m
+
+Result (108 files): 
+- 0 errors
+- 0 warnings
+- 28 hints
+
+
+> formulo@0.1.0 check:content
+> node scripts/check-content.mjs
+
+
+154 formules, 403 exercices ÔÇö 0 erreur(s), 0 avertissement(s).
+
+> formulo@0.1.0 audit:content
+> node scripts/audit-content.mjs
+
+ÔÜá  formulas/derivee-inverse: 0 exercice(s) li├®(s) (minimum 2)
+
+154 formules ┬À 403 exercices ┬À 120 topics
+Par niveau : 1:5  2:7  3:31  4:50  5:51  6:9  7:1
+Par domaine : algebra:26  arithmetic:12  calculus:31  discrete:6  geometry:41  linear-algebra:6  number-theory:4  probability:11  statistics:4  trigonometry:13
+Par statut : draft:2  published:152
+0 erreur(s), 1 avertissement(s).

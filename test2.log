@@ -1,0 +1,37 @@
+
+> formulo@0.1.0 test
+> vitest run
+
+
+[1m[46m RUN [49m[22m [36mv3.2.7 [39m[90mC:/Users/maxim/Site-de-formules[39m
+
+ [32mÔ£ô[39m src/lib/graph.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 39[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/exercise-next.test.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 24[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/neighbors.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 25[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/exercise-filters.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 27[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/filters.test.ts [2m([22m[2m23 tests[22m[2m)[22m[32m 33[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/quiz.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 13[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/exercise-check.test.ts [2m([22m[2m46 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/error-report.test.ts [2m([22m[2m20 tests[22m[2m)[22m[32m 19[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/search.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/srs.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 18[2mms[22m[39m
+ [32mÔ£ô[39m src/i18n/index.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/progress.test.ts [2m([22m[2m15 tests[22m[2m)[22m[32m 41[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/guards.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/summary.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/md.test.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 47[2mms[22m[39m
+ [32mÔ£ô[39m src/lib/content.test.ts [2m([22m[2m16 tests[22m[2m)[22m[33m 1825[2mms[22m[39m
+   [33m[2mÔ£ô[22m[39m getFormulas / getFormula[2m > [22mretourne toutes les formules en fran├ºais (brouillons inclus hors prod) [33m 1441[2mms[22m[39m
+   [33m[2mÔ£ô[22m[39m getExercises / getExercise[2m > [22mretourne tous les exercices avec texte [33m 343[2mms[22m[39m
+ÔÜá  formulas/derivee-inverse: 0 exercice(s) li├®(s) (minimum 2)
+Usage : node scripts/content-status.mjs <draft|published> (--all | id1 id2 ÔÇª) [--dry]
+Formule inconnue : n-existe-pas
+ [32mÔ£ô[39m src/lib/content-audit.test.ts [2m([22m[2m4 tests[22m[2m)[22m[33m 4637[2mms[22m[39m
+   [33m[2mÔ£ô[22m[39m content-audit[2m > [22maudit-content se termine avec le code de sortie 0 [33m 2526[2mms[22m[39m
+   [33m[2mÔ£ô[22m[39m content-audit[2m > [22mcontent-status[2m > [22mpublished --all --dry ne modifie aucun fichier de src/content [33m 1839[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m17 passed[39m[22m[90m (17)[39m
+[2m      Tests [22m [1m[32m241 passed[39m[22m[90m (241)[39m
+[2m   Start at [22m 16:16:41
+[2m   Duration [22m 5.74s[2m (transform 1.27s, setup 0ms, collect 4.78s, tests 6.82s, environment 6ms, prepare 6.03s)[22m
+

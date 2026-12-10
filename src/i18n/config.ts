@@ -29,6 +29,8 @@ export const ROUTE_SEGMENTS = {
     about: 'a-propos',
     legal: 'mentions-legales',
     privacy: 'confidentialite',
+    login: 'connexion',
+    account: 'compte',
   },
 } as const;
 

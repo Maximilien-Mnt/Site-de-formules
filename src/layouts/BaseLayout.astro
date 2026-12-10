@@ -13,6 +13,7 @@ import Button from '@/components/ui/Button.astro';
 import ErrorReportTrigger from '@/components/ui/ErrorReportTrigger.astro';
 import SearchPalette from '@/components/islands/SearchPalette.tsx'
 import ThemeToggle from '@/components/islands/ThemeToggle.tsx';
+import ProfileDropdown from '@/components/islands/ProfileDropdown.tsx';
 
 interface Props {
   lang?: Lang;
@@ -30,6 +31,8 @@ const exercicesPath = localizedPath(lang, 'exercises');
 const reviserPath = localizedPath(lang, 'review');
 const progressionPath = localizedPath(lang, 'progress');
 const aboutPath = localizedPath(lang, 'about');
+const loginPath = localizedPath(lang, 'login');
+const accountPath = localizedPath(lang, 'account');
 ---
 <!DOCTYPE html>
 <html lang={lang} dir={dir}>
@@ -218,6 +221,7 @@ const aboutPath = localizedPath(lang, 'about');
             <span>{t(lang, 'nav.search')}</span>
           </Button>
           <SearchPalette client:visible lang={lang} aria-label={t(lang, 'nav.search')} />
+          <ProfileDropdown lang={lang} />
           <ThemeToggle client:idle lang={lang} aria-label={t(lang, 'theme.toggle')} />
           {SUPPORTED_LANGS.length > 1 ? (
             <button class="hidden" aria-label={t(lang, 'lang.switch')}>
@@ -270,3 +274,4 @@ const aboutPath = localizedPath(lang, 'about');
     </footer>
   </body>
 </html>
+

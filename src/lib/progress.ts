@@ -379,3 +379,45 @@ export const progressStore: WritableAtom<ProgressState> = persistentAtom<Progres
   },
 )
 
+
+
+// ————————————————————————————————————————————————
+// Synchronisation progression ↔ Supabase (à la demande, utilisateur connecté)
+// ————————————————————————————————————————————————
+import { getSupabase } from './auth'
+
+export function isSyncAvailable(): boolean {
+  return Boolean(import.meta.env.SUPABASE_URL && import.meta.env.SUPABASE_ANON_KEY)
+}
+
+export async function syncProgressToServer(state: ProgressState, userId: string): Promise<{ ok: boolean; error: string | null }> {
+  const sb = getSupabase()
+  if (!sb) return { ok: false, error: 'auth.error.network' }
+  const json = JSON.stringify(normalizeState(state))
+  const { error } = await sb
+    .from('user_progress')
+    .upsert({ user_id: userId, state: json, synced_at: new Date().toISOString() }, { onConflict: 'user_id' })
+  if (error) return { ok: false, error: error.message }
+  return { ok: true, error: null }
+}
+
+export async function fetchProgressFromServer(userId: string): Promise<{ state: ProgressState | null; error: string | null }> {
+  const sb = getSupabase()
+  if (!sb) return { state: null, error: 'auth.error.network' }
+  const { data, error } = await sb
+    .from('user_progress')
+    .select('state')
+    .eq('user_id', userId)
+    .single()
+  if (error) return { state: null, error: error.message }
+  if (!data?.state) return { state: null, error: null }
+  try {
+    const parsed = JSON.parse(data.state as string)
+    const v2 = toV2(parsed)
+    if (!v2) return { state: null, error: 'progress.invalidSchema' }
+    return { state: v2, error: null }
+  } catch {
+    return { state: null, error: 'progress.invalidJson' }
+  }
+}
+

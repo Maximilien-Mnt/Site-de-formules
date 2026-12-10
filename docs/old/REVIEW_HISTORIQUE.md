@@ -27,7 +27,7 @@ Pour chaque formule : la date `originYear` (approximative) puis le paragraphe d'
 
 ## Aire d'un triangle (`aire-triangle`)
 
-- [ ] `originYear: -1650` — approximatif : papyrus Rhind, problème du champ triangulaire
+- [x] `originYear: -1650` — approximatif : papyrus Rhind, problème du champ triangulaire
 - [ ] Histoire :
 
 > Un papyrus égyptien, le papyrus Rhind (vers 1650 av. J.-C.), calcule l'aire d'un champ triangulaire. Plus tard, Euclide démontre dans les *Éléments* (livre I) qu'un parallélogramme a une aire double de celle d'un triangle de même base et de même hauteur.
