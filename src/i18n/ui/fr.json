@@ -533,5 +533,11 @@
   "auth.error.invalidCredentials": "E‑mail ou mot de passe incorrect.",
   "auth.error.emailExists": "Un compte existe déjà avec cet e‑mail.",
   "auth.error.weakPassword": "Le mot de passe doit contenir au moins 8 caractères.",
-  "auth.error.network": "Erreur de connexion. Vérifiez votre réseau."
+  "auth.error.network": "Erreur de connexion. Vérifiez votre réseau.",
+  "auth.passwordRules": "Règles du mot de passe",
+  "auth.passwordRule.length": "Au moins 8 caractères",
+  "auth.passwordRule.uppercase": "Au moins une majuscule",
+  "auth.passwordRule.lowercase": "Au moins une minuscule",
+  "auth.passwordRule.digit": "Au moins un chiffre",
+  "auth.passwordRule.special": "Au moins un caractère spécial"
 }

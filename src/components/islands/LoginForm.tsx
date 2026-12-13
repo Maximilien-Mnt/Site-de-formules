@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { t } from '@/i18n/index';
 import type { Lang } from '@/i18n/config';
-import { setAuthUser, setAuthLoading, setAuthError, authStore } from '@/lib/auth-store';
 import { signIn as doSignIn } from '@/lib/auth';
+import { setAuthUser, setAuthLoading, setAuthError, authStore } from '@/lib/auth-store';
 
 interface Props {
   lang: Lang;
@@ -12,13 +12,14 @@ interface Props {
 export default function LoginForm({ lang, onSuccess }: Props) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setLoading(true);
     setError(null);
+    setLoading(true);
     try {
       const { user, error: err } = await doSignIn(email, password);
       if (err || !user) {
@@ -44,6 +45,7 @@ export default function LoginForm({ lang, onSuccess }: Props) {
         <label className='block text-sm font-medium text-text mb-1'>{t(lang, 'auth.email')}</label>
         <input
           type='email'
+          autoComplete='email'
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           required
@@ -51,15 +53,24 @@ export default function LoginForm({ lang, onSuccess }: Props) {
           placeholder='prenom.nom@example.com'
         />
       </div>
-      <div>
+      <div className='relative'>
         <label className='block text-sm font-medium text-text mb-1'>{t(lang, 'auth.password')}</label>
         <input
-          type='password'
+          type={showPassword ? 'text' : 'password'}
+          autoComplete='current-password'
           value={password}
           onChange={(e) => setPassword(e.target.value)}
           required
-          className='w-full px-3 py-2 border border-border rounded bg-surface text-text focus:outline-none focus:ring-2 focus:ring-focus-ring'
+          className='w-full px-3 py-2 border border-border rounded bg-surface text-text focus:outline-none focus:ring-2 focus:ring-focus-ring pr-10'
         />
+        <button
+          type='button'
+          onClick={() => setShowPassword(!showPassword)}
+          className='absolute right-3 top-1/2 -mt-2 text-muted hover:text-text transition-colors'
+          aria-label={showPassword ? t(lang, 'auth.password') + ' masquer' : t(lang, 'auth.password') + ' afficher'}
+        >
+          {showPassword ? '🙈' : '👁'}
+        </button>
       </div>
       {error && (
         <div className='text-sm text-error' role='alert'>{t(lang, error as any)}</div>
@@ -77,4 +88,3 @@ export default function LoginForm({ lang, onSuccess }: Props) {
     </form>
   );
 }
-
