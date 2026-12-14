@@ -2,10 +2,14 @@ subject: math
 domain: calculus
 level: 5
 difficulty: 3
-formulas: [aire-volume-integrales]
+formulas:
+  - aire-volume-integrales
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 0.1667
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: analyse
+  subtheme: integration

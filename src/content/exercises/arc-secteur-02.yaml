@@ -2,9 +2,17 @@ subject: math
 domain: geometry
 level: 4
 difficulty: 2
-formulas: [longueur-arc-aire-secteur]
+formulas:
+  - longueur-arc-aire-secteur
 kind: qcm
 estimatedMinutes: 2
-choices: [a, b, c, d]
-correct: [a]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - a
 status: published
+taxonomy:
+  theme: geometrie

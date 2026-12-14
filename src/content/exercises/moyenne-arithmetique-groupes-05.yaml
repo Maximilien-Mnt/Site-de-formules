@@ -2,9 +2,17 @@ subject: math
 domain: statistics
 level: 3
 difficulty: 3
-formulas: [moyenne-arithmetique]
+formulas:
+  - moyenne-arithmetique
 kind: qcm
 estimatedMinutes: 3
-choices: [a, b, c, d]
-correct: [b]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - b
 status: published
+taxonomy:
+  theme: statistiques

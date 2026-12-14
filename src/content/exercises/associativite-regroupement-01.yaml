@@ -2,10 +2,13 @@ subject: math
 domain: arithmetic
 level: 1
 difficulty: 1
-formulas: [associativite]
+formulas:
+  - associativite
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 97
   tolerance: 0
 status: published
+taxonomy:
+  theme: nombres-calcul

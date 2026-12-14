@@ -2,9 +2,17 @@ subject: math
 domain: trigonometry
 level: 4
 difficulty: 2
-formulas: [formules-addition-tangente]
+formulas:
+  - formules-addition-tangente
 kind: qcm
 estimatedMinutes: 2
-choices: [a, b, c, d]
-correct: [a]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - a
 status: published
+taxonomy:
+  theme: trigonometrie

@@ -1,17 +1,23 @@
 subject: math
 domain: geometry
-topics: [polygons, angles]
+topics:
+  - polygons
+  - angles
 level: 3
 difficulty: 2
-latex: 'S = (n - 2) \times 180^{\circ}'
+latex: S = (n - 2) \times 180^{\circ}
 variants:
   - id: regular
-    latex: '\alpha = \dfrac{(n - 2) \times 180^{\circ}}{n}'
+    latex: \alpha = \dfrac{(n - 2) \times 180^{\circ}}{n}
 variables:
-  - { symbol: 'S' }
-  - { symbol: 'n' }
-  - { symbol: '\alpha' }
-prerequisites: [somme-angles-triangle]
-related: [perimetre-polygone]
+  - symbol: S
+  - symbol: n
+  - symbol: \alpha
+prerequisites:
+  - somme-angles-triangle
+related:
+  - perimetre-polygone
 confusedWith: []
 status: published
+taxonomy:
+  theme: geometrie

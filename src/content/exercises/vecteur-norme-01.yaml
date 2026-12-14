@@ -2,10 +2,14 @@ subject: math
 domain: geometry
 level: 4
 difficulty: 1
-formulas: [vecteur-coordonnees-norme]
+formulas:
+  - vecteur-coordonnees-norme
 kind: numeric
 estimatedMinutes: 1
 answer:
   value: 13
   tolerance: 0
 status: published
+taxonomy:
+  theme: geometrie
+  subtheme: geometrie-analytique

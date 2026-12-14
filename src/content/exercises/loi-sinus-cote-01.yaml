@@ -2,10 +2,14 @@ subject: math
 domain: trigonometry
 level: 4
 difficulty: 3
-formulas: [loi-des-sinus]
+formulas:
+  - loi-des-sinus
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 14.14
   tolerance: 0.01
 status: published
+taxonomy:
+  theme: geometrie
+  subtheme: triangles

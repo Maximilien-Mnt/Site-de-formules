@@ -1,18 +1,26 @@
 subject: math
 domain: arithmetic
-topics: [addition, multiplication, properties]
+topics:
+  - addition
+  - multiplication
+  - properties
 level: 1
 difficulty: 1
-latex: 'a + b = b + a \qquad a \times b = b \times a'
+latex: a + b = b + a \qquad a \times b = b \times a
 variants:
   - id: addition
-    latex: 'a + b = b + a'
+    latex: a + b = b + a
   - id: multiplication
-    latex: 'a \times b = b \times a'
+    latex: a \times b = b \times a
 variables:
-  - { symbol: 'a' }
-  - { symbol: 'b' }
+  - symbol: a
+  - symbol: b
 prerequisites: []
-related: [associativite, distributivite]
-confusedWith: [associativite]
+related:
+  - associativite
+  - distributivite
+confusedWith:
+  - associativite
 status: published
+taxonomy:
+  theme: nombres-calcul

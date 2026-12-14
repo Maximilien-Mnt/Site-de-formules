@@ -2,10 +2,13 @@ subject: math
 domain: discrete
 level: 4
 difficulty: 2
-formulas: [coefficient-binomial]
+formulas:
+  - coefficient-binomial
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 56
   tolerance: 0
 status: published
+taxonomy:
+  theme: denombrement

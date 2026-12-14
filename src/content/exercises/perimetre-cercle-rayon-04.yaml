@@ -2,9 +2,17 @@ subject: math
 domain: geometry
 level: 3
 difficulty: 3
-formulas: [perimetre-cercle]
+formulas:
+  - perimetre-cercle
 kind: qcm
 estimatedMinutes: 3
-choices: [a, b, c, d]
-correct: [a]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - a
 status: published
+taxonomy:
+  theme: mesures-grandeurs

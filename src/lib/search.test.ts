@@ -99,6 +99,20 @@ describe('createSearchIndex / searchFormulas', () => {
     const index = createSearchIndex(formulas)
     expect(searchFormulas(index, 'zzz')).toEqual([])
   })
+
+  it('recherche par synonyme français (discriminant ↔ delta)', () => {
+    const formulas = [makeFormula({ id: 'a', title: 'Discriminant', aliases: [] })]
+    const index = createSearchIndex(formulas)
+    expect(searchFormulas(index, 'delta').map((f) => f.id)).toEqual(['a'])
+    expect(searchFormulas(index, 'discriminant').map((f) => f.id)).toEqual(['a'])
+  })
+
+  it('recherche par nom de symbole', () => {
+    const formulas = [makeFormula({ id: 'a', title: 'Aire disque', symbolNames: ['\\pi', 'r'] })]
+    const index = createSearchIndex(formulas)
+    expect(searchFormulas(index, 'pi').map((f) => f.id)).toEqual(['a'])
+    expect(searchFormulas(index, 'r').map((f) => f.id)).toEqual(['a'])
+  })
 })
 
 describe('createExerciseSearchIndex / searchExercises', () => {

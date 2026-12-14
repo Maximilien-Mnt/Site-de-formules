@@ -1,4 +1,5 @@
 import MiniSearch from "minisearch"
+import { SYNONYMS_FR } from "@/data/synonyms-fr"
 import type { SearchFormula } from "./filters"
 import type { SearchExercise } from "./exercise-filters"
 
@@ -21,7 +22,7 @@ export function normalizeText(text: string): string {
 
 export function createSearchIndex(formulas: readonly SearchFormula[]): MiniSearch<SearchFormula> {
   const index = new MiniSearch<SearchFormula>({
-    fields: ["title", "aliases", "keywords", "summary"],
+    fields: ["title", "aliases", "keywords", "summary", "tags", "symbolNames"],
     storeFields: [
       "id",
       "title",
@@ -33,6 +34,8 @@ export function createSearchIndex(formulas: readonly SearchFormula[]): MiniSearc
       "level",
       "difficulty",
       "topics",
+      "tags",
+      "symbolNames",
       "latex",
       "originYear",
       "graph",
@@ -41,6 +44,7 @@ export function createSearchIndex(formulas: readonly SearchFormula[]): MiniSearc
       "hasExercises",
       "url",
     ],
+    synonyms: SYNONYMS_FR,
     processTerm: (term) => normalizeText(term),
     searchOptions: {
       prefix: true,
@@ -54,11 +58,26 @@ export function createSearchIndex(formulas: readonly SearchFormula[]): MiniSearc
 export function searchFormulas(index: MiniSearch<SearchFormula>, q: string): SearchFormula[] {
   const normalized = normalizeText(q)
   if (!normalized) return []
-  const results = index.search(normalized, {
-    prefix: true,
-    fuzzy: 0,
-  })
-  return results as unknown as SearchFormula[]
+  const seen = new Set<string>()
+  const out: SearchFormula[] = []
+  const add = (res: unknown[]) => {
+    for (const r of res as unknown as SearchFormula[]) {
+      if (!seen.has(r.id)) {
+        seen.add(r.id)
+        out.push(r)
+      }
+    }
+  }
+  // Recherche sur le query normalisé (ET entre les termes), puis expansion
+  // avec les synonymes français (OR) pour retrouver p. ex. 'delta' depuis
+  // 'discriminant' et inversement.
+  add(index.search(normalized, { prefix: true, fuzzy: 0 }))
+  for (const term of normalized.split(' ')) {
+    for (const syn of SYNONYMS_FR[term] ?? []) {
+      add(index.search(syn, { prefix: true, fuzzy: 0 }))
+    }
+  }
+  return out
 }
 
 // ---------------------------------------------------------------------------
@@ -93,9 +112,21 @@ export function createExerciseSearchIndex(exercises: readonly SearchExercise[]):
 export function searchExercises(index: MiniSearch<SearchExercise>, q: string): SearchExercise[] {
   const normalized = normalizeText(q)
   if (!normalized) return []
-  const results = index.search(normalized, {
-    prefix: true,
-    fuzzy: 0,
-  })
-  return results as unknown as SearchExercise[]
+  const seen = new Set<string>()
+  const out: SearchExercise[] = []
+  const add = (res: unknown[]) => {
+    for (const r of res as unknown as SearchExercise[]) {
+      if (!seen.has(r.id)) {
+        seen.add(r.id)
+        out.push(r)
+      }
+    }
+  }
+  add(index.search(normalized, { prefix: true, fuzzy: 0 }))
+  for (const term of normalized.split(' ')) {
+    for (const syn of SYNONYMS_FR[term] ?? []) {
+      add(index.search(syn, { prefix: true, fuzzy: 0 }))
+    }
+  }
+  return out
 }

@@ -2,10 +2,13 @@ subject: math
 domain: arithmetic
 level: 2
 difficulty: 1
-formulas: [distributivite]
+formulas:
+  - distributivite
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 714
   tolerance: 0
 status: published
+taxonomy:
+  theme: nombres-calcul

@@ -2,10 +2,13 @@ subject: math
 domain: geometry
 level: 5
 difficulty: 3
-formulas: [volume-tetraedre]
+formulas:
+  - volume-tetraedre
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 0.1667
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: mesures-grandeurs

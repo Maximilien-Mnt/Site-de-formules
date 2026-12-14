@@ -2,10 +2,13 @@ subject: math
 domain: statistics
 level: 3
 difficulty: 2
-formulas: [moyenne-arithmetique]
+formulas:
+  - moyenne-arithmetique
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 7
   tolerance: 0
 status: published
+taxonomy:
+  theme: statistiques

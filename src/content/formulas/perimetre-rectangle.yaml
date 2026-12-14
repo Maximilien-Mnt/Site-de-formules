@@ -1,18 +1,25 @@
 subject: math
 domain: geometry
-topics: [rectangle, perimeter]
+topics:
+  - rectangle
+  - perimeter
 level: 1
 difficulty: 1
-latex: 'P = 2 \times (L + \ell)'
+latex: P = 2 \times (L + \ell)
 variants:
   - id: square
-    latex: 'P = 4 \times c'
+    latex: P = 4 \times c
 variables:
-  - { symbol: 'P' }
-  - { symbol: 'L' }
-  - { symbol: '\ell' }
-  - { symbol: 'c' }
+  - symbol: P
+  - symbol: L
+  - symbol: \ell
+  - symbol: c
 prerequisites: []
-related: [aire-rectangle, perimetre-cercle]
-confusedWith: [aire-rectangle]
+related:
+  - aire-rectangle
+  - perimetre-cercle
+confusedWith:
+  - aire-rectangle
 status: published
+taxonomy:
+  theme: mesures-grandeurs

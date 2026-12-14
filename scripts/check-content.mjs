@@ -4,6 +4,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, basename, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
+import { THEME_SUBTHEMES } from '../src/data/theme-taxonomy.js';
 
 const ROOT = fileURLToPath(new URL('../src/content/', import.meta.url));
 const LANGS = ['fr']; // ajouter les langues ici quand elles existent
@@ -61,6 +62,18 @@ for (const [id, d] of formulas) {
   if (new Set(vids).size !== vids.length) err(`formulas/${id}: identifiants de variantes en double`);
   const symbols = (d.variables ?? []).map((v) => v.symbol);
 
+  // Taxonomie : le slug de thème (et sous-thème) doit exister dans la taxonomie.
+  if (d.taxonomy) {
+    const validThemes = THEME_SUBTHEMES[d.subject] ?? {}
+    if (!validThemes[d.taxonomy.theme]) {
+      err(`formulas/${id}: taxonomy.theme « ${d.taxonomy.theme} » invalide pour le subject « ${d.subject} »`)
+    } else if (d.taxonomy.subtheme && !validThemes[d.taxonomy.theme].includes(d.taxonomy.subtheme)) {
+      err(`formulas/${id}: taxonomy.subtheme « ${d.taxonomy.subtheme} » invalide pour le thème « ${d.taxonomy.theme} »`)
+    }
+  } else {
+    warn(`formulas/${id}: taxonomy.theme/subtheme manquant (migration des catégories en cours)`)
+  }
+
   for (const lang of LANGS) {
     const p = join(ROOT, 'formula-texts', lang, `${id}.mdx`);
     if (!existsSync(p)) {
@@ -96,6 +109,18 @@ for (const [id, d] of exercises) {
     if (!d.correct?.length) err(`exercises/${id}: correct requis`);
   }
   if (!['numeric', 'qcm', 'open'].includes(d.kind)) err(`exercises/${id}: kind invalide « ${d.kind} »`);
+
+  // Taxonomie : le slug de thème (et sous-thème) doit exister dans la taxonomie.
+  if (d.taxonomy) {
+    const validThemes = THEME_SUBTHEMES[d.subject] ?? {}
+    if (!validThemes[d.taxonomy.theme]) {
+      err(`exercises/${id}: taxonomy.theme « ${d.taxonomy.theme} » invalide pour le subject « ${d.subject} »`)
+    } else if (d.taxonomy.subtheme && !validThemes[d.taxonomy.theme].includes(d.taxonomy.subtheme)) {
+      err(`exercises/${id}: taxonomy.subtheme « ${d.taxonomy.subtheme} » invalide pour le thème « ${d.taxonomy.theme} »`)
+    }
+  } else {
+    warn(`exercises/${id}: taxonomy.theme/subtheme manquant (migration des catégories en cours)`)
+  }
 
   for (const lang of LANGS) {
     const p = join(ROOT, 'exercise-texts', lang, `${id}.yaml`);

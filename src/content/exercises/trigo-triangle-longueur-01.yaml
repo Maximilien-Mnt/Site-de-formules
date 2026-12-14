@@ -2,7 +2,8 @@ subject: math
 domain: trigonometry
 level: 3
 difficulty: 2
-formulas: [trigonometrie-triangle-rectangle]
+formulas:
+  - trigonometrie-triangle-rectangle
 kind: numeric
 estimatedMinutes: 3
 answer:
@@ -10,3 +11,6 @@ answer:
   tolerance: 0
   unit: cm
 status: published
+taxonomy:
+  theme: trigonometrie
+  subtheme: rapports-trigonometriques

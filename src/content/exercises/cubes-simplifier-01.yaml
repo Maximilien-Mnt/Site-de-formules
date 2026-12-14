@@ -2,10 +2,14 @@ subject: math
 domain: algebra
 level: 4
 difficulty: 2
-formulas: [identites-cubes]
+formulas:
+  - identites-cubes
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 19
   tolerance: 0
 status: draft
+taxonomy:
+  theme: algebre
+  subtheme: identites-remarquables

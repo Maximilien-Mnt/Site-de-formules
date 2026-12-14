@@ -1,19 +1,29 @@
 subject: math
 domain: arithmetic
-topics: [associativity, properties, addition, multiplication]
+topics:
+  - associativity
+  - properties
+  - addition
+  - multiplication
 level: 1
 difficulty: 2
-latex: '(a + b) + c = a + (b + c) \qquad (a \times b) \times c = a \times (b \times c)'
+latex: (a + b) + c = a + (b + c) \qquad (a \times b) \times c = a \times (b \times c)
 variants:
   - id: addition
-    latex: '(a + b) + c = a + (b + c)'
+    latex: (a + b) + c = a + (b + c)
   - id: multiplication
-    latex: '(a \times b) \times c = a \times (b \times c)'
+    latex: (a \times b) \times c = a \times (b \times c)
 variables:
-  - { symbol: 'a' }
-  - { symbol: 'b' }
-  - { symbol: 'c' }
-prerequisites: [commutativite]
-related: [distributivite, commutativite]
-confusedWith: [commutativite]
+  - symbol: a
+  - symbol: b
+  - symbol: c
+prerequisites:
+  - commutativite
+related:
+  - distributivite
+  - commutativite
+confusedWith:
+  - commutativite
 status: published
+taxonomy:
+  theme: nombres-calcul

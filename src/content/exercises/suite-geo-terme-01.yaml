@@ -2,10 +2,13 @@ subject: math
 domain: calculus
 level: 4
 difficulty: 1
-formulas: [suite-geometrique]
+formulas:
+  - suite-geometrique
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 96
   tolerance: 0
 status: published
+taxonomy:
+  theme: suites

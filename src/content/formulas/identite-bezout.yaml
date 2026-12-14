@@ -1,19 +1,25 @@
 subject: math
 domain: number-theory
-topics: [gcd, division]
+topics:
+  - gcd
+  - division
 level: 5
 difficulty: 3
-originYear: 1624 # approximatif : Bachet de Méziriac, Problèmes plaisans et délectables
-latex: 'a\,u + b\,v = \gcd(a,\,b)'
+originYear: 1624
+latex: a\,u + b\,v = \gcd(a,\,b)
 variants:
   - id: coprime
-    latex: 'a\,u + b\,v = 1 \iff \gcd(a,\,b) = 1'
+    latex: a\,u + b\,v = 1 \iff \gcd(a,\,b) = 1
 variables:
-  - { symbol: 'a' }
-  - { symbol: 'b' }
-  - { symbol: 'u' }
-  - { symbol: 'v' }
-prerequisites: [pgcd-euclide]
-related: [congruences]
+  - symbol: a
+  - symbol: b
+  - symbol: u
+  - symbol: v
+prerequisites:
+  - pgcd-euclide
+related:
+  - congruences
 confusedWith: []
 status: published
+taxonomy:
+  theme: arithmetique

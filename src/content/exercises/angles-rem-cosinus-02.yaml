@@ -2,9 +2,17 @@ subject: math
 domain: trigonometry
 level: 4
 difficulty: 2
-formulas: [angles-remarquables]
+formulas:
+  - angles-remarquables
 kind: qcm
 estimatedMinutes: 2
-choices: [a, b, c, d]
-correct: [b]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - b
 status: published
+taxonomy:
+  theme: trigonometrie

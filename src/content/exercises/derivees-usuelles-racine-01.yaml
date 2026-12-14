@@ -2,10 +2,14 @@ subject: math
 domain: calculus
 level: 4
 difficulty: 3
-formulas: [derivees-usuelles]
+formulas:
+  - derivees-usuelles
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 1.25
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: analyse
+  subtheme: derivation

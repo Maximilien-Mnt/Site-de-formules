@@ -1,23 +1,33 @@
 subject: math
 domain: probability
-topics: [expectation, random-variables, variance]
+topics:
+  - expectation
+  - random-variables
+  - variance
 level: 5
 difficulty: 3
-originYear: 1657 # approximatif : Huygens, De ratiociniis in ludo aleae
-latex: 'E(X) = \sum_{i=1}^{n} x_{i}\,p_{i}'
+originYear: 1657
+latex: E(X) = \sum_{i=1}^{n} x_{i}\,p_{i}
 variants:
   - id: variance
-    latex: 'V(X) = \sum_{i=1}^{n} p_{i}\,\bigl(x_{i} - E(X)\bigr)^{2} = E(X^{2}) - E(X)^{2}'
+    latex: V(X) = \sum_{i=1}^{n} p_{i}\,\bigl(x_{i} - E(X)\bigr)^{2} = E(X^{2}) -
+      E(X)^{2}
   - id: standard-deviation
-    latex: '\sigma(X) = \sqrt{V(X)}'
+    latex: \sigma(X) = \sqrt{V(X)}
   - id: linearity
-    latex: 'E(aX + b) = a\,E(X) + b \qquad V(aX + b) = a^{2}\,V(X)'
+    latex: E(aX + b) = a\,E(X) + b \qquad V(aX + b) = a^{2}\,V(X)
 variables:
-  - { symbol: 'X' }
-  - { symbol: 'x_{i}' }
-  - { symbol: 'p_{i}' }
-  - { symbol: 'n' }
-prerequisites: [moyenne-arithmetique, variance-ecart-type, probabilite-equiprobable]
-related: [loi-binomiale]
+  - symbol: X
+  - symbol: x_{i}
+  - symbol: p_{i}
+  - symbol: n
+prerequisites:
+  - moyenne-arithmetique
+  - variance-ecart-type
+  - probabilite-equiprobable
+related:
+  - loi-binomiale
 confusedWith: []
 status: published
+taxonomy:
+  theme: statistiques

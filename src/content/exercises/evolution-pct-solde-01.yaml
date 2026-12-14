@@ -2,7 +2,9 @@ subject: math
 domain: arithmetic
 level: 3
 difficulty: 1
-formulas: [evolution-pourcentage, pourcentage]
+formulas:
+  - evolution-pourcentage
+  - pourcentage
 kind: numeric
 estimatedMinutes: 2
 answer:
@@ -10,3 +12,5 @@ answer:
   tolerance: 0
   unit: €
 status: published
+taxonomy:
+  theme: nombres-calcul

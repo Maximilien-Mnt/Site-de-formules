@@ -2,9 +2,17 @@ subject: math
 domain: probability
 level: 5
 difficulty: 3
-formulas: [esperance-variance-discrete]
+formulas:
+  - esperance-variance-discrete
 kind: qcm
 estimatedMinutes: 3
-choices: [a, b, c, d]
-correct: [a]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - a
 status: published
+taxonomy:
+  theme: statistiques

@@ -2,10 +2,13 @@ subject: math
 domain: algebra
 level: 3
 difficulty: 2
-formulas: [conditions-existence]
+formulas:
+  - conditions-existence
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 3
   tolerance: 0
 status: published
+taxonomy:
+  theme: fonctions

@@ -2,7 +2,8 @@ subject: math
 domain: geometry
 level: 4
 difficulty: 2
-formulas: [longueur-arc-aire-secteur]
+formulas:
+  - longueur-arc-aire-secteur
 kind: numeric
 estimatedMinutes: 3
 answer:
@@ -10,3 +11,5 @@ answer:
   tolerance: 0.01
   unit: cm
 status: published
+taxonomy:
+  theme: geometrie

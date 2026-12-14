@@ -2,10 +2,13 @@ subject: math
 domain: arithmetic
 level: 2
 difficulty: 2
-formulas: [pourcentage]
+formulas:
+  - pourcentage
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 140
   tolerance: 0
 status: published
+taxonomy:
+  theme: nombres-calcul

@@ -2,9 +2,17 @@ subject: math
 domain: probability
 level: 3
 difficulty: 2
-formulas: [probabilite-equiprobable]
+formulas:
+  - probabilite-equiprobable
 kind: qcm
 estimatedMinutes: 3
-choices: [a, b, c, d]
-correct: [a]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - a
 status: published
+taxonomy:
+  theme: probabilites

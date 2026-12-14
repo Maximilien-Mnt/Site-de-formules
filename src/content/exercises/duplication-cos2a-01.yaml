@@ -2,10 +2,13 @@ subject: math
 domain: trigonometry
 level: 4
 difficulty: 2
-formulas: [formules-duplication]
+formulas:
+  - formules-duplication
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: -0.28
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: trigonometrie

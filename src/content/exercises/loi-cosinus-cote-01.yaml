@@ -2,10 +2,14 @@ subject: math
 domain: trigonometry
 level: 4
 difficulty: 3
-formulas: [loi-des-cosinus]
+formulas:
+  - loi-des-cosinus
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 7
   tolerance: 0
 status: published
+taxonomy:
+  theme: geometrie
+  subtheme: triangles

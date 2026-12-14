@@ -1,18 +1,27 @@
 subject: math
 domain: discrete
-topics: [combinatorics, counting, permutations]
+topics:
+  - combinatorics
+  - counting
+  - permutations
 level: 4
 difficulty: 2
-latex: 'A_{n}^{k} = \dfrac{n!}{(n - k)!}'
+latex: A_{n}^{k} = \dfrac{n!}{(n - k)!}
 variants:
   - id: permutations
-    latex: 'P_{n} = n!'
+    latex: P_{n} = n!
   - id: with-repetition
-    latex: 'n^{k}'
+    latex: n^{k}
 variables:
-  - { symbol: 'n' }
-  - { symbol: 'k' }
-prerequisites: [coefficient-binomial]
-related: [coefficient-binomial, somme-premiers-entiers]
-confusedWith: [coefficient-binomial]
+  - symbol: n
+  - symbol: k
+prerequisites:
+  - coefficient-binomial
+related:
+  - coefficient-binomial
+  - somme-premiers-entiers
+confusedWith:
+  - coefficient-binomial
 status: published
+taxonomy:
+  theme: denombrement

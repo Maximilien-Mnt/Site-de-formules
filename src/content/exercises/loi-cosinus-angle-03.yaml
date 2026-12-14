@@ -2,7 +2,8 @@ subject: math
 domain: trigonometry
 level: 4
 difficulty: 4
-formulas: [loi-des-cosinus]
+formulas:
+  - loi-des-cosinus
 kind: numeric
 estimatedMinutes: 4
 answer:
@@ -10,3 +11,6 @@ answer:
   tolerance: 0.5
   unit: degre
 status: published
+taxonomy:
+  theme: geometrie
+  subtheme: triangles

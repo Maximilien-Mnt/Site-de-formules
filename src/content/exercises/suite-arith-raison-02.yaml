@@ -2,9 +2,17 @@ subject: math
 domain: calculus
 level: 4
 difficulty: 2
-formulas: [suite-arithmetique]
+formulas:
+  - suite-arithmetique
 kind: qcm
 estimatedMinutes: 2
-choices: [a, b, c, d]
-correct: [b]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - b
 status: published
+taxonomy:
+  theme: suites

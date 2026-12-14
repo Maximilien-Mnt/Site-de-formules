@@ -2,7 +2,8 @@ subject: math
 domain: geometry
 level: 2
 difficulty: 3
-formulas: [aire-triangle]
+formulas:
+  - aire-triangle
 kind: numeric
 estimatedMinutes: 3
 answer:
@@ -10,3 +11,5 @@ answer:
   tolerance: 0
   unit: cm
 status: published
+taxonomy:
+  theme: mesures-grandeurs

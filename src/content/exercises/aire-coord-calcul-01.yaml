@@ -2,10 +2,14 @@ subject: math
 domain: geometry
 level: 5
 difficulty: 2
-formulas: [aire-triangle-coordonnees]
+formulas:
+  - aire-triangle-coordonnees
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 6
   tolerance: 0
 status: published
+taxonomy:
+  theme: geometrie
+  subtheme: geometrie-analytique

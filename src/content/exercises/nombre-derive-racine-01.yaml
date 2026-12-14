@@ -2,10 +2,14 @@ subject: math
 domain: calculus
 level: 4
 difficulty: 2
-formulas: [nombre-derive]
+formulas:
+  - nombre-derive
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 0.25
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: analyse
+  subtheme: derivation

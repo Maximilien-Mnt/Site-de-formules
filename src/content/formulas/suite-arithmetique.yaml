@@ -1,28 +1,36 @@
 subject: math
 domain: calculus
-topics: [sequences, arithmetic-sequence]
+topics:
+  - sequences
+  - arithmetic-sequence
 level: 4
 difficulty: 2
-originYear: -1650 # approximatif : papyrus Rhind (partage en progression arithmétique)
-latex: 'u_{n} = u_{0} + n \times r'
+originYear: -1650
+latex: u_{n} = u_{0} + n \times r
 variants:
   - id: general
-    latex: 'u_{n} = u_{p} + (n - p) \times r'
+    latex: u_{n} = u_{p} + (n - p) \times r
   - id: sum
-    latex: 'S = (n + 1) \times \dfrac{u_{0} + u_{n}}{2}'
+    latex: S = (n + 1) \times \dfrac{u_{0} + u_{n}}{2}
   - id: sum-count
-    latex: 'S = \dfrac{N\,(u_{\text{premier}} + u_{\text{dernier}})}{2}'
+    latex: S = \dfrac{N\,(u_{\text{premier}} + u_{\text{dernier}})}{2}
 variables:
-  - { symbol: 'u_{n}' }
-  - { symbol: 'u_{0}' }
-  - { symbol: 'u_{p}' }
-  - { symbol: 'r' }
-  - { symbol: 'n' }
-  - { symbol: 'S' }
-  - { symbol: 'N' }
-  - { symbol: 'u_{\text{premier}}' }
-  - { symbol: 'u_{\text{dernier}}' }
-prerequisites: [fonction-affine]
-related: [somme-premiers-entiers, suite-geometrique]
-confusedWith: [suite-geometrique]
+  - symbol: u_{n}
+  - symbol: u_{0}
+  - symbol: u_{p}
+  - symbol: r
+  - symbol: n
+  - symbol: S
+  - symbol: N
+  - symbol: u_{\text{premier}}
+  - symbol: u_{\text{dernier}}
+prerequisites:
+  - fonction-affine
+related:
+  - somme-premiers-entiers
+  - suite-geometrique
+confusedWith:
+  - suite-geometrique
 status: published
+taxonomy:
+  theme: suites

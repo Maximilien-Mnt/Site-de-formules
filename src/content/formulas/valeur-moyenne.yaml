@@ -1,18 +1,26 @@
 subject: math
 domain: calculus
-topics: [integral, mean]
+topics:
+  - integral
+  - mean
 level: 5
 difficulty: 3
-latex: '\mu = \dfrac{1}{b - a}\int_{a}^{b} f(x)\,dx'
+latex: \mu = \dfrac{1}{b - a}\int_{a}^{b} f(x)\,dx
 variants:
   - id: rectangle
-    latex: '\int_{a}^{b} f(x)\,dx = \mu\,(b - a)'
+    latex: \int_{a}^{b} f(x)\,dx = \mu\,(b - a)
 variables:
-  - { symbol: '\mu' }
-  - { symbol: 'a' }
-  - { symbol: 'b' }
-  - { symbol: 'f' }
-prerequisites: [theoreme-fondamental-analyse, moyenne-arithmetique]
-related: [integrale-gaussienne]
+  - symbol: \mu
+  - symbol: a
+  - symbol: b
+  - symbol: f
+prerequisites:
+  - theoreme-fondamental-analyse
+  - moyenne-arithmetique
+related:
+  - integrale-gaussienne
 confusedWith: []
 status: published
+taxonomy:
+  theme: analyse
+  subtheme: integration

@@ -70,6 +70,8 @@ for (const [id, d] of Object.entries(formulas)) {
     level: d.level,
     difficulty: d.difficulty,
     topics: d.topics ?? [],
+    tags: d.topics ?? [],
+    symbolNames: (d.variables ?? []).map((v) => v.symbol).filter(Boolean),
     latex: d.latex,
     originYear: d.originYear === undefined ? undefined : d.originYear,
     graph: !!d.graph,

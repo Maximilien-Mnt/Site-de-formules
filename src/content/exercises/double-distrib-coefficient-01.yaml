@@ -2,10 +2,14 @@ subject: math
 domain: algebra
 level: 3
 difficulty: 1
-formulas: [double-distributivite]
+formulas:
+  - double-distributivite
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 5
   tolerance: 0
 status: published
+taxonomy:
+  theme: algebre
+  subtheme: identites-remarquables

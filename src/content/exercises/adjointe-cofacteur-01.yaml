@@ -2,10 +2,14 @@ subject: math
 domain: linear-algebra
 level: 6
 difficulty: 3
-formulas: [inverse-matrice-adjointe]
+formulas:
+  - inverse-matrice-adjointe
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 5
   tolerance: 0
 status: published
+taxonomy:
+  theme: algebre-lineaire
+  subtheme: matrices

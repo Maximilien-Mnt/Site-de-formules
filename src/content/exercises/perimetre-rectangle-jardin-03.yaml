@@ -2,7 +2,8 @@ subject: math
 domain: geometry
 level: 1
 difficulty: 2
-formulas: [perimetre-rectangle]
+formulas:
+  - perimetre-rectangle
 kind: numeric
 estimatedMinutes: 3
 answer:
@@ -10,3 +11,5 @@ answer:
   tolerance: 0
   unit: m
 status: published
+taxonomy:
+  theme: mesures-grandeurs

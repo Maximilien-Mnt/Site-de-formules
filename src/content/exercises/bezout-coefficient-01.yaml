@@ -2,10 +2,13 @@ subject: math
 domain: number-theory
 level: 5
 difficulty: 2
-formulas: [identite-bezout]
+formulas:
+  - identite-bezout
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 5
   tolerance: 0
 status: published
+taxonomy:
+  theme: arithmetique

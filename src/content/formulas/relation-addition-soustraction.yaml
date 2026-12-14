@@ -1,17 +1,23 @@
 subject: math
 domain: arithmetic
-topics: [addition, subtraction, properties]
+topics:
+  - addition
+  - subtraction
+  - properties
 level: 1
 difficulty: 1
-latex: 'a + b = c \iff c - b = a \iff c - a = b'
+latex: a + b = c \iff c - b = a \iff c - a = b
 variants:
   - id: check-subtraction
-    latex: 'a - b = c \iff c + b = a'
+    latex: a - b = c \iff c + b = a
 variables:
-  - { symbol: 'a' }
-  - { symbol: 'b' }
-  - { symbol: 'c' }
+  - symbol: a
+  - symbol: b
+  - symbol: c
 prerequisites: []
-related: [commutativite]
+related:
+  - commutativite
 confusedWith: []
 status: published
+taxonomy:
+  theme: nombres-calcul

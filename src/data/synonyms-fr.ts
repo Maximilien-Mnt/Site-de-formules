@@ -1,0 +1,41 @@
+// Table de synonymes français pour la recherche.
+// Chaque entrée : un terme → liste de synonymes. Utilisée pour élargir les
+// requêtes de l'index MiniSearch (ex. 'discriminant' ↔ 'delta').
+// Les entrées sont conservées en minuscules, sans accents (voir normalizeText).
+
+export const SYNONYMS_FR: Record<string, string[]> = {
+  discriminant: ['delta'],
+  delta: ['discriminant'],
+  pythagore: ['pythagorique', 'theoreme de pythagore'],
+  theoreme: ['theoreme'],
+  fonction: ['fonctions'],
+  equation: ['equations'],
+  inéquation: ['inequation'],
+  inequation: ['inequations'],
+  derivee: ['dérivée', 'dérivation'],
+  derivation: ['dérivée', 'dériver'],
+  integrale: ['intégrale', 'intégration'],
+  integration: ['intégrale', 'intégrer'],
+  limite: ['limites'],
+  suite: ['suites'],
+  vecteur: ['vecteurs'],
+  matrice: ['matrices'],
+  determinant: ['déterminant'],
+  probabilite: ['probabilités'],
+  statistique: ['statistiques'],
+  trigonometrie: ['trigonométrie'],
+  logarithme: ['logarithmes'],
+  exponentielle: ['exponentielles'],
+  polynome: ['polynômes'],
+  racine: ['racines'],
+  puissance: ['puissances'],
+  fraction: ['fractions'],
+  pourcentage: ['pourcentages'],
+  proportionnalite: ['proportionnalité'],
+  aire: ['aires'],
+  volume: ['volumes'],
+  perimetre: ['périmètre', 'périmètres'],
+  moyenne: ['moyennes'],
+  variance: ['écart-type'],
+  'ecart-type': ['variance'],
+}

@@ -31,7 +31,7 @@ describe('parseExerciseFilters / serializeExerciseFilters', () => {
   it('ignore les valeurs de type invalide', () => {
     const state = parseExerciseFilters(new URLSearchParams('kind=open,inconnu&sort=truc'))
     expect(state.kind).toEqual(['open'])
-    expect(state.sort).toBe('alpha')
+    expect(state.sort).toBe('rank')
   })
 
   it('est stable par sérialisation (round-trip)', () => {

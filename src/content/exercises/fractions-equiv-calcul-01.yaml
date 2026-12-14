@@ -2,10 +2,13 @@ subject: math
 domain: arithmetic
 level: 3
 difficulty: 1
-formulas: [fractions-equivalentes]
+formulas:
+  - fractions-equivalentes
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 15
   tolerance: 0
 status: published
+taxonomy:
+  theme: nombres-calcul

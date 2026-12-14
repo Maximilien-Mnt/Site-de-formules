@@ -2,10 +2,14 @@ subject: math
 domain: calculus
 level: 5
 difficulty: 2
-formulas: [limites-definissant-e]
+formulas:
+  - limites-definissant-e
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 2.7169
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: fonctions
+  subtheme: exponentielle-logarithme

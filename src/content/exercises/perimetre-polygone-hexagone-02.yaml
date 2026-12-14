@@ -2,9 +2,17 @@ subject: math
 domain: geometry
 level: 1
 difficulty: 1
-formulas: [perimetre-polygone]
+formulas:
+  - perimetre-polygone
 kind: qcm
 estimatedMinutes: 2
-choices: [a, b, c, d]
-correct: [b]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - b
 status: published
+taxonomy:
+  theme: mesures-grandeurs

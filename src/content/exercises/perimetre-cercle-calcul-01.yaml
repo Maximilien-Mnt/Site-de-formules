@@ -2,7 +2,8 @@ subject: math
 domain: geometry
 level: 3
 difficulty: 1
-formulas: [perimetre-cercle]
+formulas:
+  - perimetre-cercle
 kind: numeric
 estimatedMinutes: 2
 answer:
@@ -10,3 +11,5 @@ answer:
   tolerance: 0.05
   unit: cm
 status: published
+taxonomy:
+  theme: mesures-grandeurs

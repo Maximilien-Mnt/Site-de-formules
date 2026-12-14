@@ -2,9 +2,17 @@ subject: math
 domain: probability
 level: 4
 difficulty: 3
-formulas: [probabilite-conditionnelle]
+formulas:
+  - probabilite-conditionnelle
 kind: qcm
 estimatedMinutes: 3
-choices: [a, b, c, d]
-correct: [b]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - b
 status: published
+taxonomy:
+  theme: probabilites

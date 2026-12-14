@@ -2,9 +2,18 @@ subject: math
 domain: calculus
 level: 5
 difficulty: 1
-formulas: [derivees-exp-ln-trigo]
+formulas:
+  - derivees-exp-ln-trigo
 kind: qcm
 estimatedMinutes: 1
-choices: [a, b, c, d]
-correct: [c]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - c
 status: published
+taxonomy:
+  theme: analyse
+  subtheme: derivation

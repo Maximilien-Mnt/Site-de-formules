@@ -2,10 +2,13 @@ subject: math
 domain: discrete
 level: 4
 difficulty: 2
-formulas: [arrangements-permutations]
+formulas:
+  - arrangements-permutations
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 336
   tolerance: 0
 status: published
+taxonomy:
+  theme: denombrement

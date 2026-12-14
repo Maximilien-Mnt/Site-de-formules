@@ -2,7 +2,8 @@ subject: math
 domain: geometry
 level: 1
 difficulty: 1
-formulas: [perimetre-polygone]
+formulas:
+  - perimetre-polygone
 kind: numeric
 estimatedMinutes: 2
 answer:
@@ -10,3 +11,5 @@ answer:
   tolerance: 0
   unit: cm
 status: published
+taxonomy:
+  theme: mesures-grandeurs

@@ -2,9 +2,18 @@ subject: math
 domain: calculus
 level: 5
 difficulty: 2
-formulas: [primitives-usuelles]
+formulas:
+  - primitives-usuelles
 kind: qcm
 estimatedMinutes: 2
-choices: [a, b, c, d]
-correct: [a]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - a
 status: published
+taxonomy:
+  theme: analyse
+  subtheme: integration

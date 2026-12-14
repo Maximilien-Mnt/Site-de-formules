@@ -2,10 +2,14 @@ subject: math
 domain: calculus
 level: 7
 difficulty: 3
-formulas: [integrale-gaussienne]
+formulas:
+  - integrale-gaussienne
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 1.7725
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: analyse
+  subtheme: equations-differentielles

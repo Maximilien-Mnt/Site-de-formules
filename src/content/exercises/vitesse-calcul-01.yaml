@@ -2,7 +2,8 @@ subject: math
 domain: arithmetic
 level: 3
 difficulty: 1
-formulas: [vitesse-moyenne]
+formulas:
+  - vitesse-moyenne
 kind: numeric
 estimatedMinutes: 2
 answer:
@@ -10,3 +11,5 @@ answer:
   tolerance: 0
   unit: km/h
 status: published
+taxonomy:
+  theme: nombres-calcul

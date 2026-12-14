@@ -2,10 +2,14 @@ subject: math
 domain: calculus
 level: 6
 difficulty: 3
-formulas: [regle-hopital]
+formulas:
+  - regle-hopital
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 0.5
   tolerance: 0
 status: published
+taxonomy:
+  theme: analyse
+  subtheme: limites

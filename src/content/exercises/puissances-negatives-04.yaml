@@ -2,9 +2,18 @@ subject: math
 domain: algebra
 level: 3
 difficulty: 1
-formulas: [regles-puissances]
+formulas:
+  - regles-puissances
 kind: qcm
 estimatedMinutes: 1
-choices: [a, b, c, d]
-correct: [a]
+choices:
+  - a
+  - b
+  - c
+  - d
+correct:
+  - a
 status: published
+taxonomy:
+  theme: nombres-calcul
+  subtheme: puissances-racines

@@ -1,18 +1,25 @@
 subject: math
 domain: algebra
-topics: [expansion, polynomials]
+topics:
+  - expansion
+  - polynomials
 level: 3
 difficulty: 2
-latex: '(a + b)(c + d) = ac + ad + bc + bd'
+latex: (a + b)(c + d) = ac + ad + bc + bd
 variants:
   - id: difference
-    latex: '(a - b)(c + d) = ac + ad - bc - bd'
+    latex: (a - b)(c + d) = ac + ad - bc - bd
 variables:
-  - { symbol: 'a' }
-  - { symbol: 'b' }
-  - { symbol: 'c' }
-  - { symbol: 'd' }
-prerequisites: [distributivite]
-related: [identites-remarquables]
+  - symbol: a
+  - symbol: b
+  - symbol: c
+  - symbol: d
+prerequisites:
+  - distributivite
+related:
+  - identites-remarquables
 confusedWith: []
 status: published
+taxonomy:
+  theme: algebre
+  subtheme: identites-remarquables

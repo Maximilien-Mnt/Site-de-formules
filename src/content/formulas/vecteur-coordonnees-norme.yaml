@@ -1,18 +1,29 @@
 subject: math
 domain: geometry
-topics: [vectors, coordinates]
+topics:
+  - vectors
+  - coordinates
 level: 4
 difficulty: 1
-latex: '\overrightarrow{AB}\begin{pmatrix} x_{B} - x_{A} \\ y_{B} - y_{A} \end{pmatrix} \qquad \lVert\vec{u}\rVert = \sqrt{x_{u}^{2} + y_{u}^{2}}'
+latex: \overrightarrow{AB}\begin{pmatrix} x_{B} - x_{A} \\ y_{B} - y_{A}
+  \end{pmatrix} \qquad \lVert\vec{u}\rVert = \sqrt{x_{u}^{2} + y_{u}^{2}}
 variants:
   - id: length
-    latex: 'AB = \lVert\overrightarrow{AB}\rVert = \sqrt{(x_{B} - x_{A})^{2} + (y_{B} - y_{A})^{2}}'
+    latex: AB = \lVert\overrightarrow{AB}\rVert = \sqrt{(x_{B} - x_{A})^{2} + (y_{B}
+      - y_{A})^{2}}
 variables:
-  - { symbol: '\overrightarrow{AB}' }
-  - { symbol: '\vec{u}' }
-  - { symbol: 'x_{u}' }
-  - { symbol: 'y_{u}' }
-prerequisites: [pythagore]
-related: [distance-plan, milieu-segment, colinearite-vecteurs]
+  - symbol: \overrightarrow{AB}
+  - symbol: \vec{u}
+  - symbol: x_{u}
+  - symbol: y_{u}
+prerequisites:
+  - pythagore
+related:
+  - distance-plan
+  - milieu-segment
+  - colinearite-vecteurs
 confusedWith: []
 status: published
+taxonomy:
+  theme: geometrie
+  subtheme: geometrie-analytique

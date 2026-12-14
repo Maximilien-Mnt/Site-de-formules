@@ -2,10 +2,13 @@ subject: math
 domain: probability
 level: 5
 difficulty: 3
-formulas: [theoreme-de-bayes]
+formulas:
+  - theoreme-de-bayes
 kind: numeric
 estimatedMinutes: 5
 answer:
   value: 0.326
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: probabilites

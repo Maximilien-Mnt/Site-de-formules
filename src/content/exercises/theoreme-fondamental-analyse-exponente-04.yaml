@@ -2,10 +2,14 @@ subject: math
 domain: calculus
 level: 5
 difficulty: 3
-formulas: [theoreme-fondamental-analyse]
+formulas:
+  - theoreme-fondamental-analyse
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 1.718
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: analyse
+  subtheme: integration

@@ -4,6 +4,7 @@ import {
   serializeFilters,
   filterFormulas,
   sortFormulas,
+  facetCounts,
   parseLevelRange,
   type FilterState,
   type SearchFormula,
@@ -59,14 +60,20 @@ describe('parseFilters / serializeFilters', () => {
       q: '',
       subject: [],
       domain: [],
+      theme: [],
+      subtheme: [],
       level: null,
       difficulty: [],
+      type: [],
+      tags: [],
       hasGraph: false,
       hasProof: false,
       hasHistory: false,
       hasExercises: false,
+      mastery: [],
+      kind: [],
       progress: false,
-      sort: 'alpha',
+      sort: 'rank',
     })
   })
 
@@ -91,7 +98,7 @@ describe('parseFilters / serializeFilters', () => {
 
   it('ignore les valeurs de tri invalides', () => {
     const state = parseFilters(new URLSearchParams('sort=inconnu'))
-    expect(state.sort).toBe('alpha')
+    expect(state.sort).toBe('rank')
   })
 
   it('est stable par sérialisation (round-trip)', () => {
@@ -160,7 +167,7 @@ describe('filterFormulas', () => {
   it('filtre par progression (ensemble d\'ids)', () => {
     const state = parseFilters(new URLSearchParams('progress=1'))
     const progressIds = new Set(['a', 'c'])
-    expect(filterFormulas(formulas, state, progressIds).map((f) => f.id)).toEqual(['a', 'c'])
+    expect(filterFormulas(formulas, state, { progressIds }).map((f) => f.id)).toEqual(['a', 'c'])
   })
 
   it('ne retourne rien si aucun ne correspond', () => {
@@ -195,5 +202,57 @@ describe('sortFormulas', () => {
 
   it('tri oldest : formules sans année en dernier', () => {
     expect(sortFormulas(formulas, 'oldest').map((f) => f.id)).toEqual(['b', 'd', 'a', 'c'])
+  })
+})
+
+describe('sortFormulas (nouveaux tris)', () => {
+  const formulas: SearchFormula[] = [
+    makeFormula({ id: 'a', title: 'Zeta', level: 5, difficulty: 2, taxonomy: { theme: 'algebre' } }),
+    makeFormula({ id: 'b', title: 'Alpha', level: 2, difficulty: 1, taxonomy: { theme: 'geometrie' } }),
+    makeFormula({ id: 'c', title: 'Bêta', level: 2, difficulty: 3, taxonomy: { theme: 'geometrie', subtheme: 'triangles' } }),
+  ]
+
+  it('tri par rang (niveau puis difficulté)', () => {
+    expect(sortFormulas(formulas, 'rank').map((f) => f.id)).toEqual(['b', 'c', 'a'])
+  })
+
+  it('tri par rang décroissant', () => {
+    expect(sortFormulas(formulas, 'rankDesc').map((f) => f.id)).toEqual(['a', 'c', 'b'])
+  })
+
+  it('tri par thème puis titre', () => {
+    expect(sortFormulas(formulas, 'theme').map((f) => f.id)).toEqual(['a', 'b', 'c'])
+  })
+})
+
+describe('facetCounts', () => {
+  const formulas: SearchFormula[] = [
+    makeFormula({ id: 'a', title: 'A', subject: 'math', level: 2, difficulty: 1, taxonomy: { theme: 'geometrie' }, tags: ['cercle'], kind: undefined, graph: false, hasProof: false, hasHistory: false, hasExercises: false }),
+    makeFormula({ id: 'b', title: 'B', subject: 'math', level: 2, difficulty: 2, taxonomy: { theme: 'geometrie', subtheme: 'triangles' }, tags: ['triangles'], kind: undefined, graph: false, hasProof: false, hasHistory: false, hasExercises: false }),
+    makeFormula({ id: 'c', title: 'C', subject: 'math', level: 4, difficulty: 3, taxonomy: { theme: 'algebre' }, tags: ['cercle'], kind: undefined, graph: false, hasProof: false, hasHistory: false, hasExercises: false }),
+  ]
+
+  const state = parseFilters(new URLSearchParams(''))
+
+  it('sans filtre, chaque facette compte tous les items', () => {
+    const c = facetCounts(formulas, state)
+    expect(c.subject).toEqual({ math: 3 })
+    expect(c.theme).toEqual({ geometrie: 2, algebre: 1 })
+    expect(c.level).toEqual({ '2': 2, '4': 1 })
+    expect(c.tags).toEqual({ cercle: 2, triangles: 1 })
+  })
+
+  it('filtre par thème : les autres facettes ne comptent que ce thème', () => {
+    const s = parseFilters(new URLSearchParams('theme=geometrie'))
+    const c = facetCounts(formulas, s)
+    expect(c.subtheme).toEqual({ triangles: 1 })
+    expect(c.level).toEqual({ '2': 2 })
+  })
+
+  it('filtre par thème : la facette niveau montre la répartition des niveaux de ce thème', () => {
+    const s = parseFilters(new URLSearchParams('theme=geometrie'))
+    const c = facetCounts(formulas, s)
+    expect(c.level).toEqual({ '2': 2 })
+    expect(c.theme).toEqual({ geometrie: 2 })
   })
 })

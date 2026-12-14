@@ -2,7 +2,9 @@ subject: math
 domain: geometry
 level: 3
 difficulty: 2
-formulas: [volume-cylindre, aire-disque]
+formulas:
+  - volume-cylindre
+  - aire-disque
 kind: numeric
 estimatedMinutes: 3
 answer:
@@ -10,3 +12,5 @@ answer:
   tolerance: 0.5
   unit: cm³
 status: published
+taxonomy:
+  theme: mesures-grandeurs

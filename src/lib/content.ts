@@ -28,6 +28,10 @@ export interface FormulaLight {
   rank?: number
   latex: string
   status: 'draft' | 'published'
+  taxonomy?: { theme: string; subtheme?: string }
+  kind?: 'par-coeur' | 'a-retrouver'
+  tags?: string[]
+  createdAt?: string
 }
 
 export interface FormulaText {
@@ -68,6 +72,9 @@ export interface ExerciseLight {
   kind: 'numeric' | 'qcm' | 'open'
   estimatedMinutes: number
   status: 'draft' | 'published'
+  taxonomy?: { theme: string; subtheme?: string }
+  tags?: string[]
+  createdAt?: string
 }
 
 export interface ExerciseText {
@@ -117,6 +124,10 @@ interface FormulaShared extends FormulaLight {
   prerequisites: string[]
   related: string[]
   confusedWith: string[]
+  taxonomy?: { theme: string; subtheme?: string }
+  kind?: 'par-coeur' | 'a-retrouver'
+  tags?: string[]
+  createdAt?: string
   /** Valeur brute YAML : normalisée par normalizeGraph au moment de la vue. */
   graph: unknown
 }
@@ -256,6 +267,10 @@ function toFormulaLight(f: FormulaShared): FormulaLight {
     rank: f.stage && f.difficulty ? computeRank(f.stage, f.difficulty) : undefined,
     latex: f.latex,
     status: f.status,
+    taxonomy: f.taxonomy,
+    kind: f.kind,
+    tags: f.tags,
+    createdAt: f.createdAt,
   }
 }
 
@@ -334,6 +349,9 @@ function buildExerciseView(e: ExerciseShared, lang: string): ExerciseView {
         : undefined,
     correct: e.correct,
     isMultiple: (e.correct?.length ?? 0) > 1,
+    taxonomy: e.taxonomy,
+    tags: e.tags ?? [],
+    createdAt: e.createdAt,
   }
 }
 

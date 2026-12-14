@@ -2,10 +2,14 @@ subject: math
 domain: geometry
 level: 5
 difficulty: 2
-formulas: [distance-point-droite]
+formulas:
+  - distance-point-droite
 kind: numeric
 estimatedMinutes: 3
 answer:
   value: 0.8
   tolerance: 0.001
 status: published
+taxonomy:
+  theme: geometrie
+  subtheme: geometrie-analytique

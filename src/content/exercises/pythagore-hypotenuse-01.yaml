@@ -2,7 +2,8 @@ subject: math
 domain: geometry
 level: 3
 difficulty: 1
-formulas: [pythagore]
+formulas:
+  - pythagore
 kind: numeric
 estimatedMinutes: 2
 answer:
@@ -10,3 +11,6 @@ answer:
   tolerance: 0
   unit: cm
 status: published
+taxonomy:
+  theme: trigonometrie
+  subtheme: rapports-trigonometriques

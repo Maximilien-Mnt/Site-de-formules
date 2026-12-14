@@ -2,10 +2,13 @@ subject: math
 domain: arithmetic
 level: 2
 difficulty: 1
-formulas: [division-euclidienne]
+formulas:
+  - division-euclidienne
 kind: numeric
 estimatedMinutes: 2
 answer:
   value: 7
   tolerance: 0
 status: published
+taxonomy:
+  theme: nombres-calcul
