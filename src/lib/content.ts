@@ -2,6 +2,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs'
 import { join, basename, extname } from 'node:path'
 import YAML from 'yaml'
 import { DEFAULT_LANG } from '@/i18n/config'
+import { rank as computeRank } from '@/lib/levels'
 import {
   SECTION_KINDS,
   type SectionKind,
@@ -23,6 +24,8 @@ export interface FormulaLight {
   topics: string[]
   level: number
   difficulty: number
+  stage?: number
+  rank?: number
   latex: string
   status: 'draft' | 'published'
 }
@@ -59,6 +62,8 @@ export interface ExerciseLight {
   domain: Domain
   level: number
   difficulty: number
+  stage?: number
+  rank?: number
   formulas: string[]
   kind: 'numeric' | 'qcm' | 'open'
   estimatedMinutes: number
@@ -247,6 +252,8 @@ function toFormulaLight(f: FormulaShared): FormulaLight {
     topics: f.topics,
     level: f.level,
     difficulty: f.difficulty,
+    stage: f.stage,
+    rank: f.stage && f.difficulty ? computeRank(f.stage, f.difficulty) : undefined,
     latex: f.latex,
     status: f.status,
   }
@@ -302,6 +309,8 @@ function buildExerciseView(e: ExerciseShared, lang: string): ExerciseView {
     domain: e.domain,
     level: e.level,
     difficulty: e.difficulty,
+    stage: e.stage,
+    rank: e.stage && e.difficulty ? computeRank(e.stage, e.difficulty) : undefined,
     formulas: e.formulas,
     kind: e.kind,
     estimatedMinutes: e.estimatedMinutes ?? 3,

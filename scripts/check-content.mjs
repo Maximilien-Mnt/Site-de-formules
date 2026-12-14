@@ -122,6 +122,53 @@ for (const lang of LANGS) {
   }
 }
 
+// --- Schémas : bornes stage/difficulty et unicité id/slug ---
+const allIds = new Map();
+const allSlugs = new Map();
+
+function registerId(file, kind, id) {
+  const key = kind + '/' + id;
+  if (allIds.has(key)) {
+    const prev = allIds.get(key);
+    err(file + ': identifiant « ' + id + ' » dupliqué (déjà dans ' + prev.file + ')');
+  } else {
+    allIds.set(key, { file });
+  }
+}
+
+function registerSlug(file, kind, slug, source) {
+  if (slug === undefined || slug === null) return;
+  const key = kind + '/' + slug;
+  if (allSlugs.has(key)) {
+    const prev = allSlugs.get(key);
+    err(file + ': slug « ' + slug + ' » dupliqué (' + source + ', déjà dans ' + prev.file + ' via ' + prev.source + ')');
+  } else {
+    allSlugs.set(key, { file, source });
+  }
+}
+
+// Formules
+for (const [id, d] of formulas) {
+  const file = 'formulas/' + id + '.yaml';
+  registerId(file, 'formula', id);
+  if (d.stage !== undefined && !(d.stage >= 1 && d.stage <= 16)) err(file + ': stage doit être entre 1 et 16 (valeur ' + d.stage + ')');
+  if (d.difficulty !== undefined && !(d.difficulty >= 1 && d.difficulty <= 7)) err(file + ': difficulty doit être entre 1 et 7 (valeur ' + d.difficulty + ')');
+  const slug = d.slug ?? id;
+  registerSlug(file, 'formula', slug, 'slug');
+  for (const ps of d.previousSlugs ?? []) registerSlug(file, 'formula', ps, 'previousSlugs');
+}
+
+// Exercices
+for (const [id, d] of exercises) {
+  const file = 'exercises/' + id + '.yaml';
+  registerId(file, 'exercise', id);
+  if (d.stage !== undefined && !(d.stage >= 1 && d.stage <= 16)) err(file + ': stage doit être entre 1 et 16 (valeur ' + d.stage + ')');
+  if (d.difficulty !== undefined && !(d.difficulty >= 1 && d.difficulty <= 7)) err(file + ': difficulty doit être entre 1 et 7 (valeur ' + d.difficulty + ')');
+  const slug = d.slug ?? id;
+  registerSlug(file, 'exercise', slug, 'slug');
+  for (const ps of d.previousSlugs ?? []) registerSlug(file, 'exercise', ps, 'previousSlugs');
+}
+
 // --- Rapport ---
 for (const w of warnings) console.warn(`⚠  ${w}`);
 for (const e of errors) console.error(`✖  ${e}`);
