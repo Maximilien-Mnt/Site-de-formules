@@ -1,6 +1,6 @@
-// Schémas des collections de contenu (Astro Content Layer).
-// NOTE : adapter les imports à la version d'Astro installée. Si `z` n'est plus exporté par 'astro:content'
-// (déprécié dans les versions récentes), utiliser : import { z } from 'astro/zod';
+// Schemas des collections de contenu (Astro Content Layer).
+// NOTE : adapter les imports a la version d'Astro installee. Si `z` n'est plus exporte par 'astro:content'
+// (deprecie dans les versions recentes), utiliser : import { z } from 'astro/zod';
 import { defineCollection } from 'astro:content';
 import { z } from 'astro/zod';
 import { glob } from 'astro/loaders';
@@ -10,6 +10,19 @@ const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
 const status = z.enum(['draft', 'published']).default('draft');
 const level = z.number().int().min(1).max(7);
 const difficulty = z.number().int().min(1).max(5);
+
+// Familles de symboles (F1). L'ordre = ordre de navigation (getAdjacentSymbols).
+const SYMBOL_FAMILIES = [
+  'operateurs',
+  'relations',
+  'ensembles',
+  'logique',
+  'analyse',
+  'geometrie',
+  'grec',
+  'probabilites',
+  'fonctions',
+] as const;
 
 const graphParam = z.object({
   name: z.string(),
@@ -22,7 +35,7 @@ const graphParam = z.object({
 const graph = z.discriminatedUnion('kind', [
   z.object({
     kind: z.literal('function'),
-    expressions: z.array(z.string()).min(1), // évaluables par mathjs, variable x + paramètres
+    expressions: z.array(z.string()).min(1), // evaluables par mathjs, variable x + parametres
     params: z.array(graphParam).default([]),
     viewport: z.object({
       x: z.tuple([z.number(), z.number()]),
@@ -32,7 +45,7 @@ const graph = z.discriminatedUnion('kind', [
   z.object({ kind: z.literal('preset'), preset: z.enum(GRAPH_PRESETS) }),
 ]);
 
-// --- Formules : données partagées (fichier = identifiant) ---
+// --- Formules : donnees partagees (fichier = identifiant) ---
 const formulas = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './src/content/formulas' }),
   schema: z.object({
@@ -41,19 +54,19 @@ const formulas = defineCollection({
     topics: z.array(slug).default([]),
     level,
     difficulty,
-    originYear: z.number().int().optional(), // négatif = av. J.-C. ; approximatif (plus ancienne trace connue)
+    originYear: z.number().int().optional(), // negatif = av. J.-C. ; approximatif (plus ancienne trace connue)
     latex: z.string(),
     variants: z.array(z.object({ id: slug, latex: z.string() })).default([]),
     variables: z.array(z.object({ symbol: z.string(), unit: z.string().optional() })),
     prerequisites: z.array(slug).default([]),
-    related: z.array(slug).default([]),
+    related: z.array(z.union([slug, z.object({ id: slug })])).default([]),
     confusedWith: z.array(slug).default([]),
     graph: graph.optional(),
     status,
   }),
 });
 
-// --- Formules : textes localisés (id = "<lang>/<id>") ---
+// --- Formules : textes localises (id = "<lang>/<id>") ---
 const formulaTexts = defineCollection({
   loader: glob({ pattern: '**/*.mdx', base: './src/content/formula-texts' }),
   schema: z.object({
@@ -66,13 +79,13 @@ const formulaTexts = defineCollection({
   }),
 });
 
-// --- Exercices : données partagées ---
+// --- Exercices : donnees partagees ---
 const exerciseBase = z.object({
   subject: z.enum(SUBJECTS),
   domain: z.enum(ALL_DOMAINS),
   level,
   difficulty,
-  formulas: z.array(slug).min(1),
+  formulas: z.array(z.union([slug, z.object({ id: slug })])).min(1),
   estimatedMinutes: z.number().int().min(1).default(3),
   status,
 });
@@ -90,14 +103,14 @@ const exercises = defineCollection({
     }),
     exerciseBase.extend({
       kind: z.literal('qcm'),
-      choices: z.array(slug).min(2), // identifiants ; libellés dans le texte localisé
+      choices: z.array(slug).min(2), // identifiants ; libelles dans le texte localise
       correct: z.array(slug).min(1),
     }),
     exerciseBase.extend({ kind: z.literal('open') }),
   ]),
 });
 
-// --- Exercices : textes localisés (champs en Markdown + LaTeX) ---
+// --- Exercices : textes localises (champs en Markdown + LaTeX) ---
 const exerciseTexts = defineCollection({
   loader: glob({ pattern: '**/*.yaml', base: './src/content/exercise-texts' }),
   schema: z.object({
@@ -109,4 +122,51 @@ const exerciseTexts = defineCollection({
   }),
 });
 
-export const collections = { formulas, formulaTexts, exercises, exerciseTexts };
+// --- Symboles (F1) : catalogue de symboles et notations ---
+const symbolConfusion = z.object({ symbol: slug, note: z.string().default('') });
+const symbols = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/symbols' }),
+  schema: z.object({
+    slug,
+    previousSlugs: z.array(slug).default([]),
+    glyph: z.string().min(1),
+    latex: z.string().min(1),
+    macros: z.array(z.string()).default([]),
+    unicode: z.string().regex(/^U\+[0-9A-Fa-f]{4,6}$/),
+    name: z.string().min(1),
+    family: z.enum(SYMBOL_FAMILIES),
+    reading: z.string().min(1),
+    aliases: z.array(z.string()).default([]),
+    usage: z.string().min(1),
+    examples: z.array(z.string()).min(1).max(3).default([]),
+    confusions: z.array(symbolConfusion).default([]),
+    related: z.array(slug).default([]),
+    status,
+    reviewed: z.boolean().default(false),
+    source: z.string().optional(),
+  }),
+});
+
+// --- Termes du vocabulaire (F1) ---
+const terms = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/terms' }),
+  schema: z.object({
+    slug,
+    previousSlugs: z.array(slug).default([]),
+    term: z.string().min(1),
+    definition: z.string().min(1),
+    domain: z.enum(ALL_DOMAINS),
+    related: z.array(slug).default([]),
+    status,
+    reviewed: z.boolean().default(false),
+  }),
+});
+
+export const collections = {
+  formulas,
+  formulaTexts,
+  exercises,
+  exerciseTexts,
+  symbols,
+  terms,
+};

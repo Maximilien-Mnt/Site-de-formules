@@ -1,0 +1,18 @@
+slug: ensemble-vide
+glyph: '∅'
+latex: '\emptyset'
+macros:
+  - '\emptyset'
+unicode: U+2205
+name: Ensemble vide
+family: ensembles
+reading: "l'ensemble vide"
+aliases: []
+usage: "Désigne l'ensemble qui ne contient aucun élément."
+examples:
+  - '\emptyset'
+confusions: []
+related:
+  - appartient
+status: draft
+reviewed: false

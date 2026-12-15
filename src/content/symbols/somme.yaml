@@ -1,0 +1,22 @@
+slug: somme
+glyph: '∑'
+latex: '\sum'
+macros:
+  - '\sum'
+unicode: U+2211
+name: Somme
+family: operateurs
+reading: "la somme des termes"
+aliases:
+  - sigma
+  - sommation
+usage: "Indique qu'on additionne les termes d'une suite ou d'une série."
+examples:
+  - '\sum_{i=1}^{n} i'
+confusions:
+  - symbol: integrale
+    note: "Les deux glyphes se ressemblent et désignent un « accumulateur », mais sur des objets distincts."
+related:
+  - integrale
+status: draft
+reviewed: false

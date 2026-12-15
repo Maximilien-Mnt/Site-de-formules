@@ -25,6 +25,16 @@
       "subtraction",
       "properties"
     ],
+    "tags": [
+      "addition",
+      "subtraction",
+      "properties"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c"
+    ],
     "latex": "a + b = c \\iff c - b = a \\iff c - a = b",
     "graph": false,
     "hasProof": false,
@@ -56,6 +66,15 @@
     "topics": [
       "fractions"
     ],
+    "tags": [
+      "fractions"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
     "latex": "\\dfrac{a}{b} + \\dfrac{c}{d} = \\dfrac{a \\times d + c \\times b}{b \\times d}",
     "graph": false,
     "hasProof": false,
@@ -86,6 +105,16 @@
       "circle",
       "area"
     ],
+    "tags": [
+      "circle",
+      "area"
+    ],
+    "symbolNames": [
+      "A",
+      "r",
+      "d",
+      "\\pi"
+    ],
     "latex": "A = \\pi r^{2}",
     "originYear": -1650,
     "graph": false,
@@ -115,6 +144,17 @@
     "topics": [
       "rhombus",
       "area"
+    ],
+    "tags": [
+      "rhombus",
+      "area"
+    ],
+    "symbolNames": [
+      "A",
+      "D",
+      "d",
+      "c",
+      "h"
     ],
     "latex": "A = \\dfrac{D \\times d}{2}",
     "graph": false,
@@ -147,6 +187,15 @@
       "parallelogram",
       "area"
     ],
+    "tags": [
+      "parallelogram",
+      "area"
+    ],
+    "symbolNames": [
+      "A",
+      "b",
+      "h"
+    ],
     "latex": "A = b \\times h",
     "graph": false,
     "hasProof": false,
@@ -178,6 +227,16 @@
       "rectangle",
       "area"
     ],
+    "tags": [
+      "rectangle",
+      "area"
+    ],
+    "symbolNames": [
+      "A",
+      "L",
+      "\\ell",
+      "c"
+    ],
     "latex": "A = L \\times \\ell",
     "graph": false,
     "hasProof": false,
@@ -207,6 +266,16 @@
     "topics": [
       "trapezoid",
       "area"
+    ],
+    "tags": [
+      "trapezoid",
+      "area"
+    ],
+    "symbolNames": [
+      "A",
+      "B",
+      "b",
+      "h"
     ],
     "latex": "A = \\dfrac{(B + b) \\times h}{2}",
     "originYear": -1650,
@@ -238,6 +307,15 @@
     "topics": [
       "triangles",
       "area"
+    ],
+    "tags": [
+      "triangles",
+      "area"
+    ],
+    "symbolNames": [
+      "A",
+      "b",
+      "h"
     ],
     "latex": "A = \\dfrac{b \\times h}{2}",
     "originYear": -1650,
@@ -273,6 +351,16 @@
       "area",
       "vectors"
     ],
+    "tags": [
+      "triangles",
+      "area",
+      "vectors"
+    ],
+    "symbolNames": [
+      "A",
+      "\\overrightarrow{AB}",
+      "\\overrightarrow{AC}"
+    ],
     "latex": "A = \\dfrac{1}{2}\\,\\bigl\\lvert \\det\\bigl(\\overrightarrow{AB},\\,\\overrightarrow{AC}\\bigr) \\bigr\\rvert",
     "graph": false,
     "hasProof": false,
@@ -304,6 +392,17 @@
       "triangles",
       "area",
       "sine"
+    ],
+    "tags": [
+      "triangles",
+      "area",
+      "sine"
+    ],
+    "symbolNames": [
+      "A",
+      "a",
+      "b",
+      "C"
     ],
     "latex": "A = \\dfrac{1}{2}\\,a\\,b\\,\\sin C",
     "graph": false,
@@ -339,6 +438,19 @@
       "integral",
       "area",
       "volume"
+    ],
+    "tags": [
+      "integral",
+      "area",
+      "volume"
+    ],
+    "symbolNames": [
+      "A",
+      "V",
+      "f",
+      "g",
+      "a",
+      "b"
     ],
     "latex": "A = \\int_{a}^{b} \\lvert f(x) - g(x) \\rvert\\,dx \\qquad V = \\pi \\int_{a}^{b} \\bigl(f(x)\\bigr)^{2}\\,dx",
     "graph": false,
@@ -378,6 +490,24 @@
       "cone",
       "cube"
     ],
+    "tags": [
+      "solids",
+      "area",
+      "cylinder",
+      "cone",
+      "cube"
+    ],
+    "symbolNames": [
+      "A_{\\text{lat}}",
+      "A_{\\text{tot}}",
+      "L",
+      "\\ell",
+      "h",
+      "c",
+      "r",
+      "g",
+      "\\pi"
+    ],
     "latex": "A_{\\text{pavé, lat}} = 2h\\,(L + \\ell) \\qquad A_{\\text{pavé, tot}} = 2\\,(L\\ell + Lh + \\ell h)",
     "graph": false,
     "hasProof": false,
@@ -410,6 +540,14 @@
     "topics": [
       "gcd",
       "division"
+    ],
+    "tags": [
+      "gcd",
+      "division"
+    ],
+    "symbolNames": [
+      "a",
+      "b"
     ],
     "latex": "\\gcd(a,\\,b) = \\gcd(b,\\ a \\bmod b)",
     "originYear": -300,
@@ -448,6 +586,15 @@
       "counting",
       "permutations"
     ],
+    "tags": [
+      "combinatorics",
+      "counting",
+      "permutations"
+    ],
+    "symbolNames": [
+      "n",
+      "k"
+    ],
     "latex": "A_{n}^{k} = \\dfrac{n!}{(n - k)!}",
     "graph": false,
     "hasProof": false,
@@ -481,6 +628,17 @@
       "properties",
       "addition",
       "multiplication"
+    ],
+    "tags": [
+      "associativity",
+      "properties",
+      "addition",
+      "multiplication"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c"
     ],
     "latex": "(a + b) + c = a + (b + c) \\qquad (a \\times b) \\times c = a \\times (b \\times c)",
     "graph": false,
@@ -516,6 +674,17 @@
       "graphs",
       "asymptotes"
     ],
+    "tags": [
+      "limits",
+      "graphs",
+      "asymptotes"
+    ],
+    "symbolNames": [
+      "f",
+      "a",
+      "b",
+      "x"
+    ],
     "latex": "y = a\\,x + b \\quad\\text{avec}\\quad a = \\lim_{x \\to \\pm\\infty}\\dfrac{f(x)}{x} \\quad\\text{et}\\quad b = \\lim_{x \\to \\pm\\infty}\\bigl(f(x) - a\\,x\\bigr)",
     "graph": false,
     "hasProof": false,
@@ -550,6 +719,17 @@
       "graphs",
       "asymptotes"
     ],
+    "tags": [
+      "limits",
+      "graphs",
+      "asymptotes"
+    ],
+    "symbolNames": [
+      "f",
+      "a",
+      "b",
+      "x"
+    ],
     "latex": "x = a \\text{ asymptote verticale} \\iff \\lim_{x \\to a} f(x) = \\pm\\infty \\qquad y = b \\text{ asymptote horizontale} \\iff \\lim_{x \\to \\pm\\infty} f(x) = b",
     "graph": false,
     "hasProof": false,
@@ -581,6 +761,15 @@
     "topics": [
       "percentages",
       "proportionality"
+    ],
+    "tags": [
+      "percentages",
+      "proportionality"
+    ],
+    "symbolNames": [
+      "V",
+      "T",
+      "p"
     ],
     "latex": "V = \\dfrac{p}{100} \\times T",
     "graph": false,
@@ -615,6 +804,15 @@
       "sets",
       "counting"
     ],
+    "tags": [
+      "sets",
+      "counting"
+    ],
+    "symbolNames": [
+      "A",
+      "B",
+      "C"
+    ],
     "latex": "\\lvert A \\cup B \\rvert = \\lvert A \\rvert + \\lvert B \\rvert - \\lvert A \\cap B \\rvert",
     "graph": false,
     "hasProof": false,
@@ -647,6 +845,16 @@
       "triangles",
       "coordinates",
       "vectors"
+    ],
+    "tags": [
+      "triangles",
+      "coordinates",
+      "vectors"
+    ],
+    "symbolNames": [
+      "G",
+      "x_{A}",
+      "y_{A}"
     ],
     "latex": "G\\left(\\dfrac{x_{A} + x_{B} + x_{C}}{3}\\ ;\\ \\dfrac{y_{A} + y_{B} + y_{C}}{3}\\right)",
     "graph": false,
@@ -682,6 +890,15 @@
       "pascal-triangle",
       "counting"
     ],
+    "tags": [
+      "combinatorics",
+      "pascal-triangle",
+      "counting"
+    ],
+    "symbolNames": [
+      "n",
+      "k"
+    ],
     "latex": "\\binom{n}{k} = \\dfrac{n!}{k!\\,(n - k)!}",
     "originYear": -200,
     "graph": false,
@@ -715,6 +932,16 @@
       "vectors",
       "lines"
     ],
+    "tags": [
+      "vectors",
+      "lines"
+    ],
+    "symbolNames": [
+      "x",
+      "y",
+      "x^{\\prime}",
+      "y^{\\prime}"
+    ],
     "latex": "x\\,y^{\\prime} - x^{\\prime}\\,y = 0",
     "graph": false,
     "hasProof": false,
@@ -747,6 +974,14 @@
       "combinatorics",
       "counting"
     ],
+    "tags": [
+      "combinatorics",
+      "counting"
+    ],
+    "symbolNames": [
+      "n",
+      "p"
+    ],
     "latex": "D_{n}^{p} = \\dbinom{n + p - 1}{p} = \\dfrac{(n + p - 1)!}{p!\\,(n - 1)!}",
     "graph": false,
     "hasProof": false,
@@ -777,6 +1012,15 @@
       "addition",
       "multiplication",
       "properties"
+    ],
+    "tags": [
+      "addition",
+      "multiplication",
+      "properties"
+    ],
+    "symbolNames": [
+      "a",
+      "b"
     ],
     "latex": "a + b = b + a \\qquad a \\times b = b \\times a",
     "graph": false,
@@ -811,6 +1055,16 @@
       "functions",
       "equations"
     ],
+    "tags": [
+      "functions",
+      "equations"
+    ],
+    "symbolNames": [
+      "f",
+      "g",
+      "h",
+      "x"
+    ],
     "latex": "f(x) = \\dfrac{g(x)}{h(x)} \\Rightarrow h(x) \\neq 0 \\qquad f(x) = \\sqrt{g(x)} \\Rightarrow g(x) \\geq 0",
     "graph": false,
     "hasProof": false,
@@ -844,6 +1098,18 @@
     "topics": [
       "congruences",
       "division"
+    ],
+    "tags": [
+      "congruences",
+      "division"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "n",
+      "c",
+      "d",
+      "k"
     ],
     "latex": "a \\equiv b \\pmod{n} \\iff n \\mid (a - b)",
     "originYear": 1801,
@@ -881,6 +1147,15 @@
       "continuity",
       "derivative"
     ],
+    "tags": [
+      "limits",
+      "continuity",
+      "derivative"
+    ],
+    "symbolNames": [
+      "f",
+      "a"
+    ],
     "latex": "f \\text{ continue en } a \\iff \\lim_{x \\to a^{-}} f(x) = \\lim_{x \\to a^{+}} f(x) = f(a)",
     "graph": false,
     "hasProof": false,
@@ -912,6 +1187,18 @@
     "topics": [
       "coordinates",
       "midpoint"
+    ],
+    "tags": [
+      "coordinates",
+      "midpoint"
+    ],
+    "symbolNames": [
+      "x_{M}",
+      "y_{M}",
+      "x_{A}",
+      "y_{A}",
+      "x_{B}",
+      "y_{B}"
     ],
     "latex": "x_{M} = \\dfrac{x_{A} + x_{B}}{2} \\qquad y_{M} = \\dfrac{y_{A} + y_{B}}{2}",
     "graph": false,
@@ -946,6 +1233,16 @@
       "vectors",
       "coordinates"
     ],
+    "tags": [
+      "vectors",
+      "coordinates"
+    ],
+    "symbolNames": [
+      "\\overrightarrow{AB}",
+      "\\vec{u}",
+      "x_{u}",
+      "y_{u}"
+    ],
     "latex": "\\overrightarrow{AB}\\begin{pmatrix} x_{B} - x_{A} \\\\ y_{B} - y_{A} \\end{pmatrix} \\qquad \\lVert\\vec{u}\\rVert = \\sqrt{x_{u}^{2} + y_{u}^{2}}",
     "graph": false,
     "hasProof": false,
@@ -977,6 +1274,15 @@
       "derivative",
       "product",
       "quotient"
+    ],
+    "tags": [
+      "derivative",
+      "product",
+      "quotient"
+    ],
+    "symbolNames": [
+      "u",
+      "v"
     ],
     "latex": "(uv)^{\\prime} = u^{\\prime}v + uv^{\\prime}",
     "originYear": 1675,
@@ -1012,6 +1318,17 @@
       "derivative",
       "chain-rule"
     ],
+    "tags": [
+      "derivative",
+      "chain-rule"
+    ],
+    "symbolNames": [
+      "f",
+      "g",
+      "u",
+      "n",
+      "x"
+    ],
     "latex": "(g \\circ f)^{\\prime}(x) = f^{\\prime}(x) \\times g^{\\prime}\\bigl(f(x)\\bigr)",
     "graph": false,
     "hasProof": false,
@@ -1045,6 +1362,16 @@
       "derivative",
       "exponential",
       "logarithm"
+    ],
+    "tags": [
+      "derivative",
+      "exponential",
+      "logarithm"
+    ],
+    "symbolNames": [
+      "a",
+      "x",
+      "f"
     ],
     "latex": "(a^{x})^{\\prime} = a^{x}\\ln a \\qquad (\\log_{a} x)^{\\prime} = \\dfrac{1}{x\\ln a}",
     "graph": false,
@@ -1083,6 +1410,15 @@
       "logarithm",
       "trigonometry"
     ],
+    "tags": [
+      "derivative",
+      "exponential",
+      "logarithm",
+      "trigonometry"
+    ],
+    "symbolNames": [
+      "x"
+    ],
     "latex": "(e^{x})^{\\prime} = e^{x} \\quad (\\ln x)^{\\prime} = \\dfrac{1}{x} \\quad (\\sin x)^{\\prime} = \\cos x \\quad (\\cos x)^{\\prime} = -\\sin x",
     "graph": false,
     "hasProof": false,
@@ -1117,6 +1453,13 @@
       "derivative",
       "trigonometry"
     ],
+    "tags": [
+      "derivative",
+      "trigonometry"
+    ],
+    "symbolNames": [
+      "x"
+    ],
     "latex": "(\\arcsin x)^{\\prime} = \\dfrac{1}{\\sqrt{1 - x^{2}}} \\qquad (\\arccos x)^{\\prime} = -\\dfrac{1}{\\sqrt{1 - x^{2}}} \\qquad (\\arctan x)^{\\prime} = \\dfrac{1}{1 + x^{2}}",
     "graph": false,
     "hasProof": false,
@@ -1150,6 +1493,15 @@
       "derivative",
       "powers"
     ],
+    "tags": [
+      "derivative",
+      "powers"
+    ],
+    "symbolNames": [
+      "x",
+      "n",
+      "k"
+    ],
     "latex": "(x^{n})^{\\prime} = n\\,x^{n-1}",
     "originYear": 1670,
     "graph": false,
@@ -1182,6 +1534,15 @@
     "topics": [
       "matrices",
       "determinant"
+    ],
+    "tags": [
+      "matrices",
+      "determinant"
+    ],
+    "symbolNames": [
+      "A",
+      "a_{ij}",
+      "C_{ij}"
     ],
     "latex": "\\det A = (a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32}) - (a_{31}a_{22}a_{13} + a_{32}a_{23}a_{11} + a_{33}a_{21}a_{12})",
     "graph": false,
@@ -1219,6 +1580,18 @@
       "determinant",
       "inverse"
     ],
+    "tags": [
+      "matrices",
+      "determinant",
+      "inverse"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "A"
+    ],
     "latex": "\\det\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix} = ad - bc",
     "originYear": 1683,
     "graph": false,
@@ -1252,6 +1625,17 @@
       "quadratic-equations",
       "polynomials"
     ],
+    "tags": [
+      "quadratic-equations",
+      "polynomials"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "\\Delta",
+      "x"
+    ],
     "latex": "\\Delta = b^{2} - 4ac",
     "originYear": -1800,
     "graph": true,
@@ -1284,6 +1668,16 @@
       "quadratic-equations",
       "roots"
     ],
+    "tags": [
+      "quadratic-equations",
+      "roots"
+    ],
+    "symbolNames": [
+      "a",
+      "c",
+      "b^{\\prime}",
+      "\\Delta^{\\prime}"
+    ],
     "latex": "\\Delta^{\\prime} = (b^{\\prime})^{2} - a c \\qquad x_{1,2} = \\dfrac{-b^{\\prime} \\pm \\sqrt{\\Delta^{\\prime}}}{a} \\quad (b = 2b^{\\prime})",
     "graph": false,
     "hasProof": false,
@@ -1315,6 +1709,20 @@
       "planes",
       "distances",
       "coordinates"
+    ],
+    "tags": [
+      "planes",
+      "distances",
+      "coordinates"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "x_{M}",
+      "y_{M}",
+      "z_{M}"
     ],
     "latex": "\\operatorname{dist}(M, \\mathcal{P}) = \\dfrac{\\lvert a\\,x_{M} + b\\,y_{M} + c\\,z_{M} + d \\rvert}{\\sqrt{a^{2} + b^{2} + c^{2}}}",
     "graph": false,
@@ -1349,6 +1757,19 @@
       "distances",
       "coordinates"
     ],
+    "tags": [
+      "lines",
+      "distances",
+      "coordinates"
+    ],
+    "symbolNames": [
+      "d",
+      "a",
+      "b",
+      "c",
+      "x_{0}",
+      "y_{0}"
+    ],
     "latex": "d(M, \\mathcal{D}) = \\dfrac{\\lvert a\\,x_{0} + b\\,y_{0} + c \\rvert}{\\sqrt{a^{2} + b^{2}}}",
     "graph": false,
     "hasProof": true,
@@ -1380,6 +1801,16 @@
       "lines",
       "distances",
       "vectors"
+    ],
+    "tags": [
+      "lines",
+      "distances",
+      "vectors"
+    ],
+    "symbolNames": [
+      "A",
+      "P",
+      "\\vec{u}"
     ],
     "latex": "\\operatorname{dist}(P, d) = \\dfrac{\\lVert \\overrightarrow{AP} \\wedge \\vec{u} \\rVert}{\\lVert \\vec{u} \\rVert}",
     "graph": false,
@@ -1413,6 +1844,19 @@
       "distances",
       "vectors"
     ],
+    "tags": [
+      "lines",
+      "distances",
+      "vectors"
+    ],
+    "symbolNames": [
+      "d_{1}",
+      "d_{2}",
+      "A_{1}",
+      "A_{2}",
+      "\\vec{u}_{1}",
+      "\\vec{u}_{2}"
+    ],
     "latex": "\\operatorname{dist}(d_{1}, d_{2}) = \\dfrac{\\bigl\\lvert \\overrightarrow{A_{1}A_{2}} \\cdot (\\vec{u}_{1} \\wedge \\vec{u}_{2}) \\bigr\\rvert}{\\lVert \\vec{u}_{1} \\wedge \\vec{u}_{2} \\rVert}",
     "graph": false,
     "hasProof": false,
@@ -1444,6 +1888,18 @@
     "topics": [
       "coordinates",
       "distances"
+    ],
+    "tags": [
+      "coordinates",
+      "distances"
+    ],
+    "symbolNames": [
+      "AB",
+      "OA",
+      "x_{A}",
+      "y_{A}",
+      "x_{B}",
+      "y_{B}"
     ],
     "latex": "AB = \\sqrt{(x_{B} - x_{A})^{2} + (y_{B} - y_{A})^{2}}",
     "originYear": 1637,
@@ -1480,6 +1936,16 @@
       "properties",
       "multiplication"
     ],
+    "tags": [
+      "distributivity",
+      "properties",
+      "multiplication"
+    ],
+    "symbolNames": [
+      "k",
+      "a",
+      "b"
+    ],
     "latex": "k \\times (a + b) = k \\times a + k \\times b",
     "originYear": -300,
     "graph": false,
@@ -1512,6 +1978,17 @@
       "division",
       "remainder",
       "integers"
+    ],
+    "tags": [
+      "division",
+      "remainder",
+      "integers"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "q",
+      "r"
     ],
     "latex": "a = b \\times q + r \\quad\\text{avec } b > 0 \\text{ et } 0 \\leq r < b",
     "originYear": -300,
@@ -1546,6 +2023,16 @@
       "expansion",
       "polynomials"
     ],
+    "tags": [
+      "expansion",
+      "polynomials"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
     "latex": "(a + b)(c + d) = ac + ad + bc + bd",
     "graph": false,
     "hasProof": false,
@@ -1578,6 +2065,18 @@
     "topics": [
       "lines",
       "slope"
+    ],
+    "tags": [
+      "lines",
+      "slope"
+    ],
+    "symbolNames": [
+      "d_{1}",
+      "d_{2}",
+      "m_{1}",
+      "m_{2}",
+      "a",
+      "\\theta"
     ],
     "latex": "d_{1} \\parallel d_{2} \\iff m_{1} = m_{2} \\qquad d_{1} \\perp d_{2} \\iff m_{1}\\,m_{2} = -1 \\quad \\text{(droites non verticales)}",
     "graph": false,
@@ -1612,6 +2111,17 @@
       "lines",
       "coordinates"
     ],
+    "tags": [
+      "lines",
+      "coordinates"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "x",
+      "y"
+    ],
     "latex": "a\\,x + b\\,y + c = 0 \\quad ((a\\,;\\,b) \\neq (0\\,;\\,0))",
     "graph": false,
     "hasProof": false,
@@ -1643,6 +2153,17 @@
     "topics": [
       "circle",
       "coordinates"
+    ],
+    "tags": [
+      "circle",
+      "coordinates"
+    ],
+    "symbolNames": [
+      "x",
+      "y",
+      "a",
+      "b",
+      "r"
     ],
     "latex": "(x - a)^{2} + (y - b)^{2} = r^{2}",
     "graph": false,
@@ -1676,6 +2197,17 @@
     "topics": [
       "differential-equations",
       "exponential"
+    ],
+    "tags": [
+      "differential-equations",
+      "exponential"
+    ],
+    "symbolNames": [
+      "y",
+      "a",
+      "b",
+      "C",
+      "x"
     ],
     "latex": "y^{\\prime} = a\\,y + b \\iff y(x) = C\\,e^{ax} - \\dfrac{b}{a} \\quad (a \\neq 0)",
     "graph": false,
@@ -1711,6 +2243,20 @@
       "vectors",
       "coordinates"
     ],
+    "tags": [
+      "planes",
+      "vectors",
+      "coordinates"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "x",
+      "y",
+      "z"
+    ],
     "latex": "a\\,x + b\\,y + c\\,z + d = 0 \\quad ((a\\,;\\,b\\,;\\,c) \\neq (0\\,;\\,0\\,;\\,0))",
     "graph": false,
     "hasProof": false,
@@ -1743,6 +2289,17 @@
       "lines",
       "vectors",
       "coordinates"
+    ],
+    "tags": [
+      "lines",
+      "vectors",
+      "coordinates"
+    ],
+    "symbolNames": [
+      "A",
+      "X",
+      "\\vec{u}",
+      "k"
     ],
     "latex": "\\overrightarrow{AX} = k\\,\\vec{u} \\iff \\begin{cases} x = x_{A} + k\\,x_{u} \\\\ y = y_{A} + k\\,y_{u} \\\\ z = z_{A} + k\\,z_{u} \\end{cases}",
     "graph": false,
@@ -1777,6 +2334,19 @@
       "lines",
       "vectors",
       "coordinates"
+    ],
+    "tags": [
+      "lines",
+      "vectors",
+      "coordinates"
+    ],
+    "symbolNames": [
+      "A",
+      "X",
+      "\\vec{u}",
+      "k",
+      "x_{A}",
+      "y_{A}"
     ],
     "latex": "\\overrightarrow{AX} = k\\,\\vec{u} \\quad (k \\in \\mathbb{R})",
     "graph": false,
@@ -1814,6 +2384,17 @@
       "random-variables",
       "variance"
     ],
+    "tags": [
+      "expectation",
+      "random-variables",
+      "variance"
+    ],
+    "symbolNames": [
+      "X",
+      "x_{i}",
+      "p_{i}",
+      "n"
+    ],
     "latex": "E(X) = \\sum_{i=1}^{n} x_{i}\\,p_{i}",
     "originYear": 1657,
     "graph": false,
@@ -1846,6 +2427,14 @@
     "topics": [
       "events",
       "conditional-probability"
+    ],
+    "tags": [
+      "events",
+      "conditional-probability"
+    ],
+    "symbolNames": [
+      "A",
+      "B"
     ],
     "latex": "P(A \\cap B) = P(A)\\,P(B) \\iff P_{B}(A) = P(A)",
     "graph": false,
@@ -1881,6 +2470,16 @@
       "percentages",
       "proportionality"
     ],
+    "tags": [
+      "percentages",
+      "proportionality"
+    ],
+    "symbolNames": [
+      "V_{f}",
+      "V_{i}",
+      "t",
+      "CM"
+    ],
     "latex": "V_{f} = V_{i} \\times \\left(1 + \\dfrac{t}{100}\\right)",
     "graph": false,
     "hasProof": false,
@@ -1912,6 +2511,19 @@
       "quadratic-equations",
       "factorisation",
       "roots"
+    ],
+    "tags": [
+      "quadratic-equations",
+      "factorisation",
+      "roots"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "x_{1}",
+      "x_{2}",
+      "x_{0}"
     ],
     "latex": "a x^{2} + b x + c = a\\,(x - x_{1})(x - x_{2})",
     "graph": false,
@@ -1947,6 +2559,18 @@
       "lines",
       "slope"
     ],
+    "tags": [
+      "linear-functions",
+      "lines",
+      "slope"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "x",
+      "x_{1}",
+      "x_{2}"
+    ],
     "latex": "f(x) = ax + b",
     "originYear": 1637,
     "graph": true,
@@ -1980,6 +2604,16 @@
       "random-variables",
       "probability"
     ],
+    "tags": [
+      "random-variables",
+      "probability"
+    ],
+    "symbolNames": [
+      "F",
+      "X",
+      "x",
+      "x_{i}"
+    ],
     "latex": "F(x) = P(X \\leq x) = \\sum_{x_{i} \\leq x} P(X = x_{i})",
     "graph": false,
     "hasProof": false,
@@ -2012,6 +2646,16 @@
     "topics": [
       "exponential",
       "functions"
+    ],
+    "tags": [
+      "exponential",
+      "functions"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "n",
+      "x"
     ],
     "latex": "e^{a + b} = e^{a} \\times e^{b}",
     "originYear": 1683,
@@ -2047,6 +2691,20 @@
       "parabola",
       "polynomials"
     ],
+    "tags": [
+      "quadratic-equations",
+      "parabola",
+      "polynomials"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "x",
+      "\\alpha",
+      "\\beta",
+      "\\Delta"
+    ],
     "latex": "ax^{2} + bx + c = a\\,(x - \\alpha)^{2} + \\beta",
     "originYear": 820,
     "graph": true,
@@ -2081,6 +2739,16 @@
     "topics": [
       "complex-numbers",
       "trigonometry"
+    ],
+    "tags": [
+      "complex-numbers",
+      "trigonometry"
+    ],
+    "symbolNames": [
+      "r",
+      "\\theta",
+      "n",
+      "z"
     ],
     "latex": "(\\cos\\theta + i\\sin\\theta)^{n} = \\cos(n\\theta) + i\\sin(n\\theta)",
     "originYear": 1722,
@@ -2119,6 +2787,15 @@
       "exponential",
       "trigonometry"
     ],
+    "tags": [
+      "complex-numbers",
+      "exponential",
+      "trigonometry"
+    ],
+    "symbolNames": [
+      "\\theta",
+      "i"
+    ],
     "latex": "e^{i\\theta} = \\cos\\theta + i\\sin\\theta",
     "originYear": 1748,
     "graph": true,
@@ -2151,6 +2828,17 @@
     "topics": [
       "triangles",
       "area"
+    ],
+    "tags": [
+      "triangles",
+      "area"
+    ],
+    "symbolNames": [
+      "A",
+      "a",
+      "b",
+      "c",
+      "p"
     ],
     "latex": "A = \\sqrt{p\\,(p - a)\\,(p - b)\\,(p - c)} \\quad\\text{avec}\\quad p = \\dfrac{a + b + c}{2}",
     "graph": false,
@@ -2186,6 +2874,19 @@
       "approximation",
       "series"
     ],
+    "tags": [
+      "taylor-series",
+      "approximation",
+      "series"
+    ],
+    "symbolNames": [
+      "f",
+      "a",
+      "x",
+      "n",
+      "k",
+      "R_{n}"
+    ],
     "latex": "f(x) = \\sum_{k=0}^{n}\\dfrac{f^{(k)}(a)}{k!}\\,(x - a)^{k} + R_{n}(x)",
     "originYear": 1400,
     "graph": true,
@@ -2219,6 +2920,17 @@
       "binomial-theorem",
       "combinatorics"
     ],
+    "tags": [
+      "expansion",
+      "binomial-theorem",
+      "combinatorics"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "n",
+      "k"
+    ],
     "latex": "(a + b)^{n} = \\sum_{k=0}^{n}\\binom{n}{k}\\,a^{\\,n-k}\\,b^{\\,k}",
     "graph": false,
     "hasProof": true,
@@ -2249,6 +2961,14 @@
     "topics": [
       "trigonometry",
       "tangent"
+    ],
+    "tags": [
+      "trigonometry",
+      "tangent"
+    ],
+    "symbolNames": [
+      "x",
+      "y"
     ],
     "latex": "\\tan(x + y) = \\dfrac{\\tan x + \\tan y}{1 - \\tan x \\tan y}",
     "graph": false,
@@ -2284,6 +3004,15 @@
       "sine",
       "cosine"
     ],
+    "tags": [
+      "trigonometry",
+      "sine",
+      "cosine"
+    ],
+    "symbolNames": [
+      "a",
+      "b"
+    ],
     "latex": "\\cos(a + b) = \\cos a \\cos b - \\sin a \\sin b",
     "graph": false,
     "hasProof": true,
@@ -2318,6 +3047,14 @@
       "sine",
       "cosine"
     ],
+    "tags": [
+      "trigonometry",
+      "sine",
+      "cosine"
+    ],
+    "symbolNames": [
+      "a"
+    ],
     "latex": "\\cos 2a = \\cos^{2} a - \\sin^{2} a = 2\\cos^{2} a - 1 = 1 - 2\\sin^{2} a",
     "graph": false,
     "hasProof": false,
@@ -2349,6 +3086,14 @@
     "topics": [
       "trigonometry",
       "tangent"
+    ],
+    "tags": [
+      "trigonometry",
+      "tangent"
+    ],
+    "symbolNames": [
+      "x",
+      "t"
     ],
     "latex": "t = \\tan\\dfrac{x}{2} \\Rightarrow \\cos x = \\dfrac{1 - t^{2}}{1 + t^{2}} \\quad \\sin x = \\dfrac{2t}{1 + t^{2}} \\quad \\tan x = \\dfrac{2t}{1 - t^{2}}",
     "graph": false,
@@ -2382,6 +3127,14 @@
       "trigonometry",
       "sine",
       "cosine"
+    ],
+    "tags": [
+      "trigonometry",
+      "sine",
+      "cosine"
+    ],
+    "symbolNames": [
+      "x"
     ],
     "latex": "\\sin 3x = 3\\sin x - 4\\sin^{3} x \\qquad \\cos 3x = 4\\cos^{3} x - 3\\cos x",
     "graph": false,
@@ -2417,6 +3170,17 @@
       "sine",
       "cosine"
     ],
+    "tags": [
+      "trigonometry",
+      "sine",
+      "cosine"
+    ],
+    "symbolNames": [
+      "p",
+      "q",
+      "x",
+      "y"
+    ],
     "latex": "\\sin p + \\sin q = 2\\sin\\dfrac{p + q}{2}\\cos\\dfrac{p - q}{2}",
     "graph": false,
     "hasProof": false,
@@ -2448,6 +3212,17 @@
     "topics": [
       "fractions",
       "proportionality"
+    ],
+    "tags": [
+      "fractions",
+      "proportionality"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "k"
     ],
     "latex": "\\dfrac{a}{b} = \\dfrac{k \\times a}{k \\times b} \\quad (b \\neq 0,\\ k \\neq 0)",
     "originYear": -1650,
@@ -2484,6 +3259,16 @@
       "data",
       "percentages"
     ],
+    "tags": [
+      "frequency",
+      "data",
+      "percentages"
+    ],
+    "symbolNames": [
+      "f",
+      "n",
+      "N"
+    ],
     "latex": "f = \\dfrac{n}{N}",
     "graph": false,
     "hasProof": false,
@@ -2516,6 +3301,16 @@
     "topics": [
       "gcd",
       "division"
+    ],
+    "tags": [
+      "gcd",
+      "division"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "u",
+      "v"
     ],
     "latex": "a\\,u + b\\,v = \\gcd(a,\\,b)",
     "originYear": 1624,
@@ -2551,6 +3346,15 @@
       "expansion",
       "factorisation",
       "polynomials"
+    ],
+    "tags": [
+      "expansion",
+      "factorisation",
+      "polynomials"
+    ],
+    "symbolNames": [
+      "a",
+      "b"
     ],
     "latex": "(a + b)^{2} = a^{2} + 2ab + b^{2}",
     "originYear": -300,
@@ -2589,6 +3393,16 @@
       "gaussian",
       "probability"
     ],
+    "tags": [
+      "integral",
+      "gaussian",
+      "probability"
+    ],
+    "symbolNames": [
+      "x",
+      "\\mu",
+      "\\sigma"
+    ],
     "latex": "\\int_{-\\infty}^{+\\infty} e^{-x^{2}}\\,dx = \\sqrt{\\pi}",
     "graph": true,
     "hasProof": true,
@@ -2618,6 +3432,17 @@
     "topics": [
       "integral",
       "product"
+    ],
+    "tags": [
+      "integral",
+      "product"
+    ],
+    "symbolNames": [
+      "u",
+      "v",
+      "a",
+      "b",
+      "x"
     ],
     "latex": "\\int_{a}^{b} u(x)\\,v^{\\prime}(x)\\,dx = \\Big[u(x)\\,v(x)\\Big]_{a}^{b} - \\int_{a}^{b} u^{\\prime}(x)\\,v(x)\\,dx",
     "originYear": 1715,
@@ -2654,6 +3479,17 @@
       "antiderivative",
       "chain-rule"
     ],
+    "tags": [
+      "integral",
+      "antiderivative",
+      "chain-rule"
+    ],
+    "symbolNames": [
+      "f",
+      "n",
+      "x",
+      "C"
+    ],
     "latex": "\\int f^{\\prime}(x)\\,\\bigl(f(x)\\bigr)^{n}\\,dx = \\dfrac{\\bigl(f(x)\\bigr)^{n+1}}{n+1} + C \\quad (n \\neq -1)",
     "graph": false,
     "hasProof": false,
@@ -2686,6 +3522,14 @@
     "topics": [
       "functions",
       "graphs"
+    ],
+    "tags": [
+      "functions",
+      "graphs"
+    ],
+    "symbolNames": [
+      "f",
+      "x"
     ],
     "latex": "C_{f} \\cap Ox : f(x) = 0 \\qquad C_{f} \\cap Oy : \\bigl(0\\,;\\,f(0)\\bigr)",
     "graph": false,
@@ -2721,6 +3565,18 @@
       "sampling",
       "frequency"
     ],
+    "tags": [
+      "confidence-intervals",
+      "sampling",
+      "frequency"
+    ],
+    "symbolNames": [
+      "I",
+      "IC",
+      "p",
+      "f",
+      "n"
+    ],
     "latex": "I = \\left[\\,p - \\dfrac{1}{\\sqrt{n}}\\ ;\\ p + \\dfrac{1}{\\sqrt{n}}\\,\\right]",
     "graph": false,
     "hasProof": false,
@@ -2755,6 +3611,16 @@
       "determinant",
       "inverse"
     ],
+    "tags": [
+      "matrices",
+      "determinant",
+      "inverse"
+    ],
+    "symbolNames": [
+      "A",
+      "C_{ij}",
+      "M_{ij}"
+    ],
     "latex": "A^{-1} = \\dfrac{1}{\\det A}\\,\\operatorname{Adj}(A) \\quad (\\det A \\neq 0)",
     "graph": false,
     "hasProof": false,
@@ -2788,6 +3654,15 @@
       "limits",
       "geometric-sequence"
     ],
+    "tags": [
+      "sequences",
+      "limits",
+      "geometric-sequence"
+    ],
+    "symbolNames": [
+      "q",
+      "n"
+    ],
     "latex": "q^{n} \\xrightarrow[n \\to +\\infty]{} 0 \\quad\\text{si}\\quad -1 < q < 1",
     "graph": false,
     "hasProof": false,
@@ -2819,6 +3694,16 @@
     "topics": [
       "limits",
       "exponential"
+    ],
+    "tags": [
+      "limits",
+      "exponential"
+    ],
+    "symbolNames": [
+      "x",
+      "e",
+      "t",
+      "n"
     ],
     "latex": "\\lim_{x \\to 0}(1 + x)^{1/x} = e \\qquad \\lim_{x \\to +\\infty}\\left(1 + \\dfrac{1}{x}\\right)^{x} = e",
     "originYear": 1683,
@@ -2856,6 +3741,15 @@
       "exponential",
       "logarithm"
     ],
+    "tags": [
+      "limits",
+      "exponential",
+      "logarithm"
+    ],
+    "symbolNames": [
+      "x",
+      "n"
+    ],
     "latex": "\\lim_{x \\to +\\infty} \\dfrac{e^{x}}{x^{n}} = +\\infty \\qquad \\lim_{x \\to +\\infty} \\dfrac{\\ln x}{x^{n}} = 0 \\quad (n \\geq 1)",
     "graph": false,
     "hasProof": false,
@@ -2888,6 +3782,16 @@
     "topics": [
       "logarithm",
       "functions"
+    ],
+    "tags": [
+      "logarithm",
+      "functions"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "n",
+      "x"
     ],
     "latex": "\\ln(ab) = \\ln a + \\ln b",
     "originYear": 1614,
@@ -2923,6 +3827,17 @@
       "logarithm",
       "exponential"
     ],
+    "tags": [
+      "logarithm",
+      "exponential"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "x",
+      "y"
+    ],
     "latex": "a^{\\log_{a} x} = x \\qquad \\log_{a}(a^{x}) = x",
     "graph": false,
     "hasProof": false,
@@ -2957,6 +3872,17 @@
       "binomial-distribution",
       "random-variables"
     ],
+    "tags": [
+      "binomial-distribution",
+      "random-variables"
+    ],
+    "symbolNames": [
+      "X",
+      "n",
+      "k",
+      "p",
+      "\\sigma"
+    ],
     "latex": "P(X = k) = \\binom{n}{k}\\,p^{k}\\,(1 - p)^{n-k}",
     "originYear": 1713,
     "graph": false,
@@ -2990,6 +3916,16 @@
       "triangles",
       "law-of-cosines"
     ],
+    "tags": [
+      "triangles",
+      "law-of-cosines"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "A"
+    ],
     "latex": "a^{2} = b^{2} + c^{2} - 2bc\\cos A",
     "originYear": -300,
     "graph": false,
@@ -3022,6 +3958,19 @@
     "topics": [
       "triangles",
       "law-of-sines"
+    ],
+    "tags": [
+      "triangles",
+      "law-of-sines"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "A",
+      "B",
+      "C",
+      "R"
     ],
     "latex": "\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C}",
     "graph": false,
@@ -3058,6 +4007,18 @@
       "integral",
       "random-variables"
     ],
+    "tags": [
+      "continuous-distributions",
+      "integral",
+      "random-variables"
+    ],
+    "symbolNames": [
+      "f",
+      "X",
+      "t",
+      "a",
+      "b"
+    ],
     "latex": "\\int_{-\\infty}^{+\\infty} f(t)\\,dt = 1 \\quad (f \\geq 0) \\qquad P(a \\leq X \\leq b) = \\int_{a}^{b} f(t)\\,dt",
     "graph": false,
     "hasProof": false,
@@ -3093,6 +4054,20 @@
       "continuous-distributions",
       "exponential"
     ],
+    "tags": [
+      "continuous-distributions",
+      "exponential"
+    ],
+    "symbolNames": [
+      "X",
+      "t",
+      "\\lambda",
+      "s",
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
     "latex": "P(X \\leq t) = 1 - e^{-\\lambda t} \\quad (t \\geq 0)",
     "graph": false,
     "hasProof": false,
@@ -3127,6 +4102,19 @@
       "radians",
       "area"
     ],
+    "tags": [
+      "circle",
+      "radians",
+      "area"
+    ],
+    "symbolNames": [
+      "L",
+      "A",
+      "r",
+      "\\theta",
+      "\\alpha",
+      "\\pi"
+    ],
     "latex": "L = r\\,\\theta \\qquad A = \\dfrac{1}{2}\\,r^{2}\\,\\theta",
     "graph": false,
     "hasProof": false,
@@ -3160,6 +4148,17 @@
       "complex-numbers",
       "modulus"
     ],
+    "tags": [
+      "complex-numbers",
+      "modulus"
+    ],
+    "symbolNames": [
+      "z",
+      "a",
+      "b",
+      "\\bar{z}",
+      "z^{\\prime}"
+    ],
     "latex": "\\lvert z \\rvert^{2} = a^{2} + b^{2} = z\\,\\bar{z} \\quad (z = a + ib)",
     "graph": false,
     "hasProof": false,
@@ -3191,6 +4190,17 @@
     "topics": [
       "mean",
       "data"
+    ],
+    "tags": [
+      "mean",
+      "data"
+    ],
+    "symbolNames": [
+      "\\bar{x}",
+      "x_{i}",
+      "n",
+      "n_{i}",
+      "k"
     ],
     "latex": "\\bar{x} = \\dfrac{x_{1} + x_{2} + \\dots + x_{n}}{n}",
     "graph": false,
@@ -3227,6 +4237,16 @@
       "limits",
       "tangent"
     ],
+    "tags": [
+      "derivative",
+      "limits",
+      "tangent"
+    ],
+    "symbolNames": [
+      "f",
+      "a",
+      "h"
+    ],
     "latex": "f^{\\prime}(a) = \\lim_{h \\to 0} \\dfrac{f(a + h) - f(a)}{h}",
     "originYear": 1636,
     "graph": true,
@@ -3260,6 +4280,15 @@
     "topics": [
       "scientific-notation",
       "powers"
+    ],
+    "tags": [
+      "scientific-notation",
+      "powers"
+    ],
+    "symbolNames": [
+      "x",
+      "a",
+      "n"
     ],
     "latex": "x = a \\times 10^{n} \\quad (1 \\leq a < 10,\\ n \\in \\mathbb{Z})",
     "originYear": -250,
@@ -3295,6 +4324,14 @@
       "functions",
       "symmetry"
     ],
+    "tags": [
+      "functions",
+      "symmetry"
+    ],
+    "symbolNames": [
+      "f",
+      "x"
+    ],
     "latex": "f \\text{ paire} \\iff f(-x) = f(x) \\qquad f \\text{ impaire} \\iff f(-x) = -f(x)",
     "graph": false,
     "hasProof": false,
@@ -3327,6 +4364,17 @@
     "topics": [
       "complex-numbers",
       "modulus"
+    ],
+    "tags": [
+      "complex-numbers",
+      "modulus"
+    ],
+    "symbolNames": [
+      "z",
+      "a",
+      "b",
+      "\\rho",
+      "\\theta"
     ],
     "latex": "z = a + b\\,i = \\rho\\,(\\cos\\theta + i\\sin\\theta) \\quad \\rho = \\sqrt{a^{2} + b^{2}} \\quad \\cos\\theta = \\dfrac{a}{\\rho} \\quad \\sin\\theta = \\dfrac{b}{\\rho}",
     "graph": false,
@@ -3361,6 +4409,17 @@
       "perimeter",
       "pi"
     ],
+    "tags": [
+      "circle",
+      "perimeter",
+      "pi"
+    ],
+    "symbolNames": [
+      "P",
+      "r",
+      "d",
+      "\\pi"
+    ],
     "latex": "P = 2 \\pi r",
     "originYear": -1800,
     "graph": false,
@@ -3394,6 +4453,18 @@
       "polygons",
       "perimeter"
     ],
+    "tags": [
+      "polygons",
+      "perimeter"
+    ],
+    "symbolNames": [
+      "P",
+      "a_{1}",
+      "n",
+      "a",
+      "b",
+      "c"
+    ],
     "latex": "P = a_{1} + a_{2} + \\dots + a_{n}",
     "graph": false,
     "hasProof": false,
@@ -3424,6 +4495,16 @@
     "topics": [
       "rectangle",
       "perimeter"
+    ],
+    "tags": [
+      "rectangle",
+      "perimeter"
+    ],
+    "symbolNames": [
+      "P",
+      "L",
+      "\\ell",
+      "c"
     ],
     "latex": "P = 2 \\times (L + \\ell)",
     "graph": false,
@@ -3457,6 +4538,16 @@
       "functions",
       "trigonometry"
     ],
+    "tags": [
+      "functions",
+      "trigonometry"
+    ],
+    "symbolNames": [
+      "f",
+      "x",
+      "p",
+      "\\omega"
+    ],
     "latex": "f(x + p) = f(x) \\quad \\text{pour tout } x \\text{ du domaine}",
     "graph": false,
     "hasProof": false,
@@ -3488,6 +4579,15 @@
       "gcd",
       "lcm",
       "division"
+    ],
+    "tags": [
+      "gcd",
+      "lcm",
+      "division"
+    ],
+    "symbolNames": [
+      "a",
+      "b"
     ],
     "latex": "\\\\operatorname{ppcm}(a,\\\\,b) = \\\\dfrac{a \\\\times b}{\\\\gcd(a,\\\\,b)}",
     "originYear": -300,
@@ -3525,6 +4625,16 @@
       "integral",
       "trigonometry"
     ],
+    "tags": [
+      "antiderivative",
+      "integral",
+      "trigonometry"
+    ],
+    "symbolNames": [
+      "a",
+      "x",
+      "C"
+    ],
     "latex": "\\int a^{x}\\,dx = \\dfrac{a^{x}}{\\ln a} + C \\quad (a > 0,\\ a \\neq 1)",
     "graph": false,
     "hasProof": false,
@@ -3558,6 +4668,17 @@
       "antiderivative",
       "integral"
     ],
+    "tags": [
+      "antiderivative",
+      "integral"
+    ],
+    "symbolNames": [
+      "x",
+      "C",
+      "n",
+      "a",
+      "b"
+    ],
     "latex": "\\int e^{x}\\,dx = e^{x} + C",
     "graph": false,
     "hasProof": false,
@@ -3590,6 +4711,14 @@
       "conditional-probability",
       "events"
     ],
+    "tags": [
+      "conditional-probability",
+      "events"
+    ],
+    "symbolNames": [
+      "A",
+      "B"
+    ],
     "latex": "P_{A}(B) = \\dfrac{P(A \\cap B)}{P(A)}",
     "graph": false,
     "hasProof": false,
@@ -3620,6 +4749,14 @@
     "topics": [
       "probability",
       "events"
+    ],
+    "tags": [
+      "probability",
+      "events"
+    ],
+    "symbolNames": [
+      "A",
+      "B"
     ],
     "latex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)",
     "graph": false,
@@ -3655,6 +4792,15 @@
       "probability",
       "counting"
     ],
+    "tags": [
+      "probability",
+      "counting"
+    ],
+    "symbolNames": [
+      "P(A)",
+      "A",
+      "\\overline{A}"
+    ],
     "latex": "P(A) = \\dfrac{\\text{nombre de cas favorables}}{\\text{nombre de cas possibles}}",
     "originYear": 1654,
     "graph": false,
@@ -3687,6 +4833,17 @@
     "topics": [
       "proportionality",
       "fractions"
+    ],
+    "tags": [
+      "proportionality",
+      "fractions"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "x"
     ],
     "latex": "\\dfrac{a}{b} = \\dfrac{c}{d} \\iff a \\times d = b \\times c \\quad (b \\neq 0,\\ d \\neq 0)",
     "graph": false,
@@ -3722,6 +4879,18 @@
       "complex-numbers",
       "trigonometry"
     ],
+    "tags": [
+      "complex-numbers",
+      "trigonometry"
+    ],
+    "symbolNames": [
+      "z_{1}",
+      "z_{2}",
+      "\\rho_{1}",
+      "\\rho_{2}",
+      "\\theta_{1}",
+      "\\theta_{2}"
+    ],
     "latex": "z_{1}z_{2} = \\rho_{1}\\rho_{2}\\,\\operatorname{cis}(\\theta_{1} + \\theta_{2}) \\qquad \\dfrac{z_{1}}{z_{2}} = \\dfrac{\\rho_{1}}{\\rho_{2}}\\,\\operatorname{cis}(\\theta_{1} - \\theta_{2})",
     "graph": false,
     "hasProof": false,
@@ -3753,6 +4922,20 @@
     "topics": [
       "matrices",
       "matrix-product"
+    ],
+    "tags": [
+      "matrices",
+      "matrix-product"
+    ],
+    "symbolNames": [
+      "A",
+      "B",
+      "a_{ik}",
+      "b_{kj}",
+      "i",
+      "j",
+      "k",
+      "n"
     ],
     "latex": "(AB)_{ij} = \\sum_{k=1}^{n} a_{ik}\\,b_{kj}",
     "originYear": 1858,
@@ -3788,6 +4971,19 @@
       "vectors",
       "dot-product"
     ],
+    "tags": [
+      "vectors",
+      "dot-product"
+    ],
+    "symbolNames": [
+      "\\vec{u}",
+      "\\vec{v}",
+      "\\theta",
+      "x",
+      "y",
+      "x^{\\prime}",
+      "y^{\\prime}"
+    ],
     "latex": "\\vec{u} \\cdot \\vec{v} = \\lVert\\vec{u}\\rVert \\times \\lVert\\vec{v}\\rVert \\times \\cos\\theta = x\\,x^{\\prime} + y\\,y^{\\prime}",
     "graph": false,
     "hasProof": false,
@@ -3822,6 +5018,16 @@
       "dot-product",
       "coordinates"
     ],
+    "tags": [
+      "vectors",
+      "dot-product",
+      "coordinates"
+    ],
+    "symbolNames": [
+      "\\vec{u}",
+      "\\vec{v}",
+      "\\theta"
+    ],
     "latex": "\\vec{u} \\cdot \\vec{v} = x_{u}x_{v} + y_{u}y_{v} + z_{u}z_{v} = \\lVert\\vec{u}\\rVert\\,\\lVert\\vec{v}\\rVert\\cos\\theta",
     "graph": false,
     "hasProof": false,
@@ -3855,6 +5061,15 @@
       "vectors",
       "cross-product"
     ],
+    "tags": [
+      "vectors",
+      "cross-product"
+    ],
+    "symbolNames": [
+      "\\vec{u}",
+      "\\vec{v}",
+      "\\theta"
+    ],
     "latex": "\\vec{u} \\wedge \\vec{v} = \\begin{pmatrix} y_{u}z_{v} - z_{u}y_{v} \\\\ z_{u}x_{v} - x_{u}z_{v} \\\\ x_{u}y_{v} - y_{u}x_{v} \\end{pmatrix}",
     "graph": false,
     "hasProof": false,
@@ -3887,6 +5102,15 @@
       "powers",
       "square-roots"
     ],
+    "tags": [
+      "powers",
+      "square-roots"
+    ],
+    "symbolNames": [
+      "a",
+      "n",
+      "p"
+    ],
     "latex": "a^{n/p} = \\sqrt[p]{a^{n}} \\quad (a > 0)",
     "graph": false,
     "hasProof": false,
@@ -3918,6 +5142,16 @@
     "topics": [
       "complex-numbers",
       "roots"
+    ],
+    "tags": [
+      "complex-numbers",
+      "roots"
+    ],
+    "symbolNames": [
+      "z_{k}",
+      "z",
+      "n",
+      "k"
     ],
     "latex": "z_{k} = e^{\\,2ik\\pi / n} \\quad (k = 0,\\,1,\\,\\dots,\\,n - 1)",
     "graph": false,
@@ -3954,6 +5188,15 @@
       "angles",
       "unit-circle"
     ],
+    "tags": [
+      "radians",
+      "angles",
+      "unit-circle"
+    ],
+    "symbolNames": [
+      "\\alpha_{\\text{rad}}",
+      "\\alpha_{\\text{deg}}"
+    ],
     "latex": "\\alpha_{\\text{rad}} = \\alpha_{\\text{deg}} \\times \\dfrac{\\pi}{180}",
     "graph": true,
     "hasProof": false,
@@ -3987,6 +5230,16 @@
       "determinant",
       "equations"
     ],
+    "tags": [
+      "matrices",
+      "determinant",
+      "equations"
+    ],
+    "symbolNames": [
+      "x_{i}",
+      "A",
+      "A_{i}"
+    ],
     "latex": "x_{i} = \\dfrac{\\det A_{i}}{\\det A} \\quad (\\det A \\neq 0)",
     "graph": false,
     "hasProof": false,
@@ -4018,6 +5271,15 @@
     "topics": [
       "limits",
       "derivative"
+    ],
+    "tags": [
+      "limits",
+      "derivative"
+    ],
+    "symbolNames": [
+      "f",
+      "g",
+      "a"
     ],
     "latex": "\\lim_{x \\to a}\\dfrac{f(x)}{g(x)} = \\lim_{x \\to a}\\dfrac{f^{\\prime}(x)}{g^{\\prime}(x)} \\quad \\text{si } \\dfrac{0}{0} \\text{ ou } \\dfrac{\\infty}{\\infty},\\;g'(x)\\neq0\\text{ près de }a,\\text{ et }\\lim_{x\\to a}\\dfrac{f^{\\prime}(x)}{g^{\\prime}(x)}\\text{ existe}",
     "originYear": 1696,
@@ -4055,6 +5317,16 @@
       "standard-deviation",
       "probability"
     ],
+    "tags": [
+      "gaussian",
+      "standard-deviation",
+      "probability"
+    ],
+    "symbolNames": [
+      "X",
+      "\\mu",
+      "\\sigma"
+    ],
     "latex": "P(\\mu - \\sigma < X < \\mu + \\sigma) \\approx 68\\,\\% \\quad P(\\mu - 2\\sigma < X < \\mu + 2\\sigma) \\approx 95\\,\\% \\quad P(\\mu - 3\\sigma < X < \\mu + 3\\sigma) \\approx 99{,}7\\,\\%",
     "graph": false,
     "hasProof": false,
@@ -4087,6 +5359,16 @@
     "topics": [
       "powers",
       "exponents"
+    ],
+    "tags": [
+      "powers",
+      "exponents"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "m",
+      "n"
     ],
     "latex": "a^{m} \\times a^{n} = a^{m+n}",
     "originYear": -250,
@@ -4121,6 +5403,14 @@
       "square-roots",
       "powers"
     ],
+    "tags": [
+      "square-roots",
+      "powers"
+    ],
+    "symbolNames": [
+      "a",
+      "b"
+    ],
     "latex": "\\sqrt{a \\times b} = \\sqrt{a} \\times \\sqrt{b} \\quad (a \\geq 0,\\ b \\geq 0)",
     "originYear": -1800,
     "graph": false,
@@ -4153,6 +5443,14 @@
       "sine",
       "cosine"
     ],
+    "tags": [
+      "unit-circle",
+      "sine",
+      "cosine"
+    ],
+    "symbolNames": [
+      "\\theta"
+    ],
     "latex": "\\cos^{2}\\theta + \\sin^{2}\\theta = 1",
     "graph": true,
     "hasProof": true,
@@ -4184,6 +5482,16 @@
     "topics": [
       "equations",
       "linear-functions"
+    ],
+    "tags": [
+      "equations",
+      "linear-functions"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "x"
     ],
     "latex": "ax + b = 0 \\iff x = -\\dfrac{b}{a} \\quad (a \\neq 0)",
     "originYear": -1650,
@@ -4220,6 +5528,17 @@
       "geometric-sequence",
       "convergence"
     ],
+    "tags": [
+      "series",
+      "geometric-sequence",
+      "convergence"
+    ],
+    "symbolNames": [
+      "q",
+      "k",
+      "n",
+      "p"
+    ],
     "latex": "\\sum_{k=0}^{\\infty} q^{k} = \\dfrac{1}{1 - q} \\quad (|q| < 1)",
     "originYear": -250,
     "graph": false,
@@ -4254,6 +5573,17 @@
       "inequalities",
       "quadratic-equations",
       "linear-functions"
+    ],
+    "tags": [
+      "inequalities",
+      "quadratic-equations",
+      "linear-functions"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "x"
     ],
     "latex": "a x + b > 0 \\iff x > -\\dfrac{b}{a} \\quad (a > 0)",
     "graph": false,
@@ -4292,6 +5622,15 @@
       "cosine",
       "tangent"
     ],
+    "tags": [
+      "right-triangle",
+      "sine",
+      "cosine",
+      "tangent"
+    ],
+    "symbolNames": [
+      "\\alpha"
+    ],
     "latex": "\\sin\\alpha = \\dfrac{\\text{opposé}}{\\text{hypoténuse}} \\qquad \\cos\\alpha = \\dfrac{\\text{adjacent}}{\\text{hypoténuse}} \\qquad \\tan\\alpha = \\dfrac{\\text{opposé}}{\\text{adjacent}}",
     "originYear": -150,
     "graph": true,
@@ -4325,6 +5664,15 @@
       "polygons",
       "angles"
     ],
+    "tags": [
+      "polygons",
+      "angles"
+    ],
+    "symbolNames": [
+      "S",
+      "n",
+      "\\alpha"
+    ],
     "latex": "S = (n - 2) \\times 180^{\\circ}",
     "graph": false,
     "hasProof": false,
@@ -4355,6 +5703,15 @@
     "topics": [
       "triangles",
       "angles"
+    ],
+    "tags": [
+      "triangles",
+      "angles"
+    ],
+    "symbolNames": [
+      "\\widehat{A}",
+      "\\widehat{B}",
+      "\\widehat{C}"
     ],
     "latex": "\\widehat{A} + \\widehat{B} + \\widehat{C} = 180^{\\circ}",
     "originYear": -300,
@@ -4388,6 +5745,14 @@
     "topics": [
       "sums",
       "induction"
+    ],
+    "tags": [
+      "sums",
+      "induction"
+    ],
+    "symbolNames": [
+      "n",
+      "k"
     ],
     "latex": "1^{2} + 2^{2} + \\dots + n^{2} = \\dfrac{n(n + 1)(2n + 1)}{6}",
     "originYear": -225,
@@ -4423,6 +5788,14 @@
       "sequences",
       "induction"
     ],
+    "tags": [
+      "sums",
+      "sequences",
+      "induction"
+    ],
+    "symbolNames": [
+      "n"
+    ],
     "latex": "1 + 2 + 3 + \\dots + n = \\dfrac{n(n+1)}{2}",
     "originYear": -500,
     "graph": false,
@@ -4455,6 +5828,17 @@
     "topics": [
       "quadratic-equations",
       "roots"
+    ],
+    "tags": [
+      "quadratic-equations",
+      "roots"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c",
+      "x_{1}",
+      "x_{2}"
     ],
     "latex": "x_{1} + x_{2} = -\\dfrac{b}{a} \\qquad x_{1}\\,x_{2} = \\dfrac{c}{a}",
     "originYear": 1600,
@@ -4490,6 +5874,21 @@
       "sequences",
       "arithmetic-sequence"
     ],
+    "tags": [
+      "sequences",
+      "arithmetic-sequence"
+    ],
+    "symbolNames": [
+      "u_{n}",
+      "u_{0}",
+      "u_{p}",
+      "r",
+      "n",
+      "S",
+      "N",
+      "u_{\\text{premier}}",
+      "u_{\\text{dernier}}"
+    ],
     "latex": "u_{n} = u_{0} + n \\times r",
     "originYear": -1650,
     "graph": false,
@@ -4524,6 +5923,21 @@
     "topics": [
       "sequences",
       "geometric-sequence"
+    ],
+    "tags": [
+      "sequences",
+      "geometric-sequence"
+    ],
+    "symbolNames": [
+      "u_{n}",
+      "u_{0}",
+      "q",
+      "n",
+      "S",
+      "u_{m}",
+      "u_{p}",
+      "u_{1}",
+      "S_{n}"
     ],
     "latex": "u_{n} = u_{0} \\times q^{n}",
     "originYear": -300,
@@ -4562,6 +5976,15 @@
       "sine",
       "cosine"
     ],
+    "tags": [
+      "trigonometry",
+      "tangent",
+      "sine",
+      "cosine"
+    ],
+    "symbolNames": [
+      "x"
+    ],
     "latex": "\\tan x = \\dfrac{\\sin x}{\\cos x} \\qquad \\cot x = \\dfrac{\\cos x}{\\sin x} = \\dfrac{1}{\\tan x}",
     "graph": false,
     "hasProof": false,
@@ -4595,6 +6018,14 @@
       "conditional-probability",
       "bayes"
     ],
+    "tags": [
+      "conditional-probability",
+      "bayes"
+    ],
+    "symbolNames": [
+      "A",
+      "B"
+    ],
     "latex": "P_{B}(A) = \\dfrac{P_{A}(B)\\,P(A)}{P(B)}",
     "originYear": 1763,
     "graph": false,
@@ -4627,6 +6058,16 @@
       "triangles",
       "right-triangle",
       "distances"
+    ],
+    "tags": [
+      "triangles",
+      "right-triangle",
+      "distances"
+    ],
+    "symbolNames": [
+      "a",
+      "b",
+      "c"
     ],
     "latex": "a^{2} + b^{2} = c^{2}",
     "originYear": -1800,
@@ -4663,6 +6104,19 @@
       "proportionality",
       "similar-triangles"
     ],
+    "tags": [
+      "triangles",
+      "proportionality",
+      "similar-triangles"
+    ],
+    "symbolNames": [
+      "AB",
+      "AC",
+      "BC",
+      "AM",
+      "AN",
+      "MN"
+    ],
     "latex": "\\dfrac{AM}{AB} = \\dfrac{AN}{AC} = \\dfrac{MN}{BC}",
     "originYear": -300,
     "graph": false,
@@ -4697,6 +6151,20 @@
       "integral",
       "antiderivative"
     ],
+    "tags": [
+      "integral",
+      "antiderivative"
+    ],
+    "symbolNames": [
+      "f",
+      "F",
+      "a",
+      "b",
+      "x",
+      "t",
+      "n",
+      "C"
+    ],
     "latex": "\\int_{a}^{b} f(x)\\,dx = F(b) - F(a)",
     "originYear": 1670,
     "graph": false,
@@ -4729,6 +6197,14 @@
       "absolute-value",
       "square-roots"
     ],
+    "tags": [
+      "absolute-value",
+      "square-roots"
+    ],
+    "symbolNames": [
+      "a",
+      "b"
+    ],
     "latex": "\\sqrt{a^{2}} = \\lvert a \\rvert = \\begin{cases} a & \\text{si } a \\geq 0 \\\\ -a & \\text{si } a < 0 \\end{cases}",
     "graph": false,
     "hasProof": false,
@@ -4760,6 +6236,16 @@
     "topics": [
       "integral",
       "mean"
+    ],
+    "tags": [
+      "integral",
+      "mean"
+    ],
+    "symbolNames": [
+      "\\mu",
+      "a",
+      "b",
+      "f"
     ],
     "latex": "\\mu = \\dfrac{1}{b - a}\\int_{a}^{b} f(x)\\,dx",
     "graph": false,
@@ -4797,6 +6283,15 @@
       "cosine",
       "tangent"
     ],
+    "tags": [
+      "unit-circle",
+      "sine",
+      "cosine",
+      "tangent"
+    ],
+    "symbolNames": [
+      "\\theta"
+    ],
     "latex": "\\sin\\dfrac{\\pi}{6} = \\dfrac{1}{2} \\quad \\sin\\dfrac{\\pi}{4} = \\dfrac{\\sqrt{2}}{2} \\quad \\sin\\dfrac{\\pi}{3} = \\dfrac{\\sqrt{3}}{2}",
     "graph": true,
     "hasProof": true,
@@ -4832,6 +6327,18 @@
       "standard-deviation",
       "dispersion"
     ],
+    "tags": [
+      "variance",
+      "standard-deviation",
+      "dispersion"
+    ],
+    "symbolNames": [
+      "V",
+      "\\sigma",
+      "x_{i}",
+      "\\bar{x}",
+      "n"
+    ],
     "latex": "V = \\dfrac{1}{n}\\sum_{i=1}^{n}\\left(x_{i} - \\bar{x}\\right)^{2} \\qquad \\sigma = \\sqrt{V}",
     "graph": false,
     "hasProof": true,
@@ -4865,6 +6372,15 @@
     "topics": [
       "speed",
       "proportionality"
+    ],
+    "tags": [
+      "speed",
+      "proportionality"
+    ],
+    "symbolNames": [
+      "v",
+      "d",
+      "t"
     ],
     "latex": "v = \\dfrac{d}{t}",
     "graph": false,
@@ -4900,6 +6416,19 @@
       "volume",
       "solids"
     ],
+    "tags": [
+      "cone",
+      "pyramid",
+      "volume",
+      "solids"
+    ],
+    "symbolNames": [
+      "V",
+      "B",
+      "h",
+      "r",
+      "\\pi"
+    ],
     "latex": "V = \\dfrac{1}{3} \\times B \\times h",
     "originYear": -1850,
     "graph": false,
@@ -4933,6 +6462,18 @@
       "cylinder",
       "volume",
       "solids"
+    ],
+    "tags": [
+      "cylinder",
+      "volume",
+      "solids"
+    ],
+    "symbolNames": [
+      "V",
+      "r",
+      "h",
+      "\\pi",
+      "B"
     ],
     "latex": "V = \\pi r^{2} h",
     "originYear": -1650,
@@ -4969,6 +6510,18 @@
       "solids",
       "cube"
     ],
+    "tags": [
+      "volume",
+      "solids",
+      "cube"
+    ],
+    "symbolNames": [
+      "V",
+      "L",
+      "\\ell",
+      "h",
+      "c"
+    ],
     "latex": "V = L \\times \\ell \\times h",
     "graph": false,
     "hasProof": false,
@@ -5000,6 +6553,16 @@
       "solids",
       "vectors",
       "volume"
+    ],
+    "tags": [
+      "solids",
+      "vectors",
+      "volume"
+    ],
+    "symbolNames": [
+      "V",
+      "h",
+      "A_{\\text{base}}"
     ],
     "latex": "V = \\dfrac{1}{6}\\,\\bigl\\lVert \\overrightarrow{AB} \\wedge \\overrightarrow{AC} \\bigr\\rVert \\times h",
     "graph": false,
@@ -5033,6 +6596,19 @@
       "solids",
       "volume",
       "area"
+    ],
+    "tags": [
+      "solids",
+      "volume",
+      "area"
+    ],
+    "symbolNames": [
+      "V",
+      "A_{\\text{base}}",
+      "h",
+      "P_{\\text{base}}",
+      "A_{\\text{lat}}",
+      "A_{\\text{tot}}"
     ],
     "latex": "V = A_{\\text{base}} \\times h",
     "graph": false,
@@ -5068,6 +6644,17 @@
       "sphere",
       "volume",
       "solids"
+    ],
+    "tags": [
+      "sphere",
+      "volume",
+      "solids"
+    ],
+    "symbolNames": [
+      "V",
+      "S",
+      "r",
+      "\\pi"
     ],
     "latex": "V = \\dfrac{4}{3}\\,\\pi r^{3}",
     "originYear": -225,

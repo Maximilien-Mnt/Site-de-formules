@@ -1,0 +1,18 @@
+slug: appartient
+glyph: '∈'
+latex: '\in'
+macros:
+  - '\in'
+unicode: U+2208
+name: Appartient
+family: relations
+reading: "appartient à"
+aliases:
+  - "est élément de"
+usage: "Exprime qu'un objet est élément d'un ensemble."
+examples:
+  - 'x \in \R'
+confusions: []
+related: []
+status: draft
+reviewed: false

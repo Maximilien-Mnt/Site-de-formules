@@ -1,0 +1,169 @@
+---
+import katex from 'katex'
+import { t, localizedPath } from '@/i18n/index'
+import type { Lang, TranslationKey } from '@/i18n/index'
+import { getFormulaTitle } from '@/lib/content'
+import type { SymbolData, SymbolNeighborRef } from '@/lib/content'
+import type { FormulaLight } from '@/lib/content'
+import BaseLayout from '@/layouts/BaseLayout.astro'
+
+interface Props {
+  lang: Lang
+  symbol: SymbolData
+  neighbors: { prev: SymbolNeighborRef | undefined; next: SymbolNeighborRef | undefined }
+  formulas: FormulaLight[]
+}
+
+const { lang, symbol, neighbors, formulas } = Astro.props
+
+function renderLatex(tex: string): string {
+  try {
+    return katex.renderToString(tex, { displayMode: false, throwOnError: false })
+  } catch {
+    return `<code>${tex.replace(/</g, '&lt;')}</code>`
+  }
+}
+
+const familyLabel = t(lang, `symbol.family.${symbol.family}` as TranslationKey)
+const aliasLabel = symbol.aliases.join(', ')
+
+const confusionLinks = symbol.confusions.map((c) => ({
+  href: localizedPath(lang, 'symbol', { id: c.symbol }),
+  label: c.symbol,
+  note: c.note ?? '',
+}))
+const relatedLinks = symbol.related.map((r) => ({
+  href: localizedPath(lang, 'symbol', { id: r }),
+  label: r,
+}))
+const formulaLinks = formulas.map((f) => ({
+  href: localizedPath(lang, 'formula', { id: f.id }),
+  label: getFormulaTitle(lang, f.id) ?? f.id,
+}))
+
+const canonical = new URL(localizedPath(lang, 'symbol', { id: symbol.slug }), Astro.site ?? new URL('https://example.com')).href
+---
+
+<BaseLayout lang={lang} title={symbol.name} description={symbol.usage} canonical={canonical}>
+  <main class="mx-auto w-full max-w-[var(--w-content)] py-8 lg:py-12">
+    <header class="mt-4 flex items-start gap-5">
+      <span class="text-6xl leading-none" role="img" aria-label={symbol.reading}>{symbol.glyph}</span>
+      <div class="min-w-0">
+        <p class="text-sm font-medium uppercase tracking-wide text-subtle">
+          {familyLabel} · {symbol.unicode}
+        </p>
+        <h1 class="mt-1 font-serif text-3xl font-semibold tracking-tight text-text">{symbol.name}</h1>
+        {symbol.aliases.length > 0 && <p class="mt-1 text-sm text-muted">{t(lang, 'symbol.aliases')} : {aliasLabel}</p>}
+      </div>
+    </header>
+
+    <dl class="mt-8 grid gap-5 sm:grid-cols-2">
+      <div>
+        <dt class="rail-title">{t(lang, 'symbol.reading')}</dt>
+        <dd class="mt-1 text-text">{symbol.reading}</dd>
+      </div>
+      <div>
+        <dt class="rail-title">{t(lang, 'symbol.unicode')}</dt>
+        <dd class="mt-1 font-mono text-muted">{symbol.unicode}</dd>
+      </div>
+      <div>
+        <dt class="rail-title">{t(lang, 'symbol.latex')}</dt>
+        <dd class="mt-1 text-text" set:html={renderLatex(symbol.latex)} />
+      </div>
+      <div>
+        <dt class="rail-title">{t(lang, 'symbol.family')}</dt>
+        <dd class="mt-1 text-text">{familyLabel}</dd>
+      </div>
+    </dl>
+
+    <section class="mt-8">
+      <h2 class="rail-title">{t(lang, 'symbol.usage')}</h2>
+      <p class="mt-2 max-w-[var(--w-prose)] text-text">{symbol.usage}</p>
+    </section>
+
+    {symbol.examples.length > 0 && (
+      <section class="mt-8">
+        <h2 class="rail-title">{t(lang, 'symbol.examples')}</h2>
+        <ul class="mt-2 space-y-2">
+          {symbol.examples.map((ex) => (
+            <li set:html={renderLatex(ex)} />
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {confusionLinks.length > 0 && (
+      <section class="mt-8">
+        <h2 class="rail-title">{t(lang, 'symbol.confusedWith')}</h2>
+        <ul class="mt-2 space-y-2 text-text">
+          {confusionLinks.map((c) => (
+            <li>
+              <a class="underline decoration-underline underline-offset-2 transition-colors hover:text-primary" href={c.href}>{c.label}</a>
+              {c.note && <span class="text-muted"> — {c.note}</span>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {relatedLinks.length > 0 && (
+      <section class="mt-8">
+        <h2 class="rail-title">{t(lang, 'symbol.related')}</h2>
+        <ul class="mt-2 space-y-2">
+          {relatedLinks.map((r) => (
+            <li>
+              <a class="underline decoration-underline underline-offset-2 transition-colors hover:text-primary" href={r.href}>{r.label}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    <section class="mt-8">
+      <h2 class="rail-title">{t(lang, 'symbol.formulas')}</h2>
+      {formulaLinks.length > 0 ? (
+        <ul class="mt-2 space-y-2">
+          {formulaLinks.map((f) => (
+            <li>
+              <a class="underline decoration-underline underline-offset-2 transition-colors hover:text-primary" href={f.href}>{f.label}</a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="mt-2 text-muted">{t(lang, 'symbol.noFormulas')}</p>
+      )}
+    </section>
+
+    {(neighbors.prev || neighbors.next) && (
+      <nav class="mt-12 grid gap-4 sm:grid-cols-2" aria-label={symbol.name}>
+        {neighbors.prev ? (
+          <a class="px-4 py-3 text-start" href={localizedPath(lang, 'symbol', { id: neighbors.prev.slug })}>
+            <span class="block text-xs text-muted">{t(lang, 'symbol.previous')}</span>
+            <span class="mt-1 block text-sm font-semibold text-text">{neighbors.prev.name}</span>
+          </a>
+        ) : (
+          <span aria-hidden="true" />
+        )}
+        {neighbors.next ? (
+          <a class="px-4 py-3 text-end" href={localizedPath(lang, 'symbol', { id: neighbors.next.slug })}>
+            <span class="block text-xs text-muted">{t(lang, 'symbol.next')}</span>
+            <span class="mt-1 block text-sm font-semibold text-text">{neighbors.next.name}</span>
+          </a>
+        ) : (
+          <span aria-hidden="true" />
+        )}
+      </nav>
+    )}
+  </main>
+</BaseLayout>
+
+<style>
+  .rail-title {
+    font-family: var(--font-ui);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-subtle);
+  }
+</style>

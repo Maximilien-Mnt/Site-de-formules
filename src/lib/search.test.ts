@@ -133,3 +133,49 @@ describe('createExerciseSearchIndex / searchExercises', () => {
     expect(searchExercises(index, '')).toEqual([])
   })
 })
+// ---------------------------------------------------------------------------
+// Recherche de symboles (F2)
+// ---------------------------------------------------------------------------
+
+import { createSymbolSearchIndex, searchSymbols } from './search'
+import type { SearchSymbol } from './search'
+
+const makeSymbol = (overrides: Partial<SearchSymbol> = {}): SearchSymbol => ({
+  id: 's',
+  slug: 'somme',
+  name: 'Somme',
+  aliases: ['sigma', 'sommation'],
+  glyph: '∑',
+  reading: 'la somme des termes',
+  family: 'operateurs',
+  latex: '\\sum',
+  url: '/fr/symboles/somme/',
+  ...overrides,
+})
+
+describe('createSymbolSearchIndex / searchSymbols', () => {
+  const symbols = [makeSymbol()]
+  const index = createSymbolSearchIndex(symbols)
+
+  it('cherche par nom', () => {
+    expect(searchSymbols(index, 'somme').map((r) => r.id)).toEqual(['s'])
+  })
+
+  it('cherche par alias', () => {
+    expect(searchSymbols(index, 'sigma').map((r) => r.id)).toEqual(['s'])
+  })
+
+  it('cherche par glyphe', () => {
+    expect(searchSymbols(index, '∑').map((r) => r.id)).toEqual(['s'])
+  })
+
+  it('cherche par commande LaTeX (sum et \\sum)', () => {
+    expect(searchSymbols(index, 'sum').map((r) => r.id)).toEqual(['s'])
+    expect(searchSymbols(index, '\\sum').map((r) => r.id)).toEqual(['s'])
+  })
+
+  it('requête vide ou sans correspondance renvoie []', () => {
+    expect(searchSymbols(index, '')).toEqual([])
+    expect(searchSymbols(index, 'zzz').map((r) => r.id)).toEqual([])
+  })
+})

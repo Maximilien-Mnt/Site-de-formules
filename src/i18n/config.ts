@@ -31,6 +31,8 @@ export const ROUTE_SEGMENTS = {
     privacy: 'confidentialite',
     login: 'connexion',
     account: 'compte',
+    symbols: 'symboles',
+    symbol: 'symboles/:id',
   },
 } as const;
 

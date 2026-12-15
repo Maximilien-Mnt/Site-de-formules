@@ -130,3 +130,51 @@ export function searchExercises(index: MiniSearch<SearchExercise>, q: string): S
   }
   return out
 }
+
+// ---------------------------------------------------------------------------
+// Index de recherche du catalogue de symboles (F2) : nom, alias, glyphe, commande LaTeX.
+// ---------------------------------------------------------------------------
+
+export interface SearchSymbol {
+  id: string
+  slug: string
+  name: string
+  aliases: string[]
+  glyph: string
+  reading: string
+  family: string
+  latex: string
+  url: string
+}
+
+// Normalisation douce : minuscules + accents repliés, SANS retirer la ponctuation
+// ni les symboles (sinon « ∑ » en requête serait effacé). MiniSearch tokenise ensuite
+// « \\sum » en « sum », donc la commande LaTeX reste cherchable.
+function normalizeSymbolTerm(text: string): string {
+  return text
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+export function createSymbolSearchIndex(symbols: readonly SearchSymbol[]): MiniSearch<SearchSymbol> {
+  const index = new MiniSearch<SearchSymbol>({
+    fields: ['name', 'aliases', 'glyph', 'reading', 'latex'],
+    storeFields: ['id', 'slug', 'name', 'family', 'glyph', 'url'],
+    processTerm: (term) => normalizeSymbolTerm(term),
+    searchOptions: {
+      prefix: true,
+      fuzzy: 0,
+    },
+  })
+  index.addAll(symbols)
+  return index
+}
+
+export function searchSymbols(index: MiniSearch<SearchSymbol>, q: string): SearchSymbol[] {
+  const normalized = normalizeSymbolTerm(q)
+  if (!normalized) return []
+  return index.search(normalized, { prefix: true, fuzzy: 0 }) as unknown as SearchSymbol[]
+}

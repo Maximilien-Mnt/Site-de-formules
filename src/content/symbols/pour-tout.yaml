@@ -1,0 +1,18 @@
+slug: pour-tout
+glyph: '∀'
+latex: '\forall'
+macros:
+  - '\forall'
+unicode: U+2200
+name: Quantificateur universel
+family: logique
+reading: "pour tout"
+aliases:
+  - "quel que soit"
+usage: "Signifie que la propriété est vraie pour toutes les valeurs de la variable quantifiée."
+examples:
+  - '\forall x \in \R, \quad x^{2} \geq 0'
+confusions: []
+related: []
+status: draft
+reviewed: false

@@ -127,3 +127,30 @@ writeFileSync(join(outDir, 'exercises.json'), JSON.stringify(exercisesIndex, nul
 
 console.log(`${index.length} formules indexées dans public/search/${LANG}/index.json`)
 console.log(`${exercisesIndex.length} exercices indexés dans public/search/${LANG}/exercises.json`)
+// --- Index des symboles (catalogue de symboles, recherche cote client) ---
+const symbolsData = {}
+for (const f of list(join(ROOT, 'symbols'), '.yaml')) {
+  const id = basename(f, '.yaml')
+  symbolsData[id] = readYaml(join(ROOT, 'symbols', f))
+}
+
+const symbolsIndex = []
+for (const [id, d] of Object.entries(symbolsData)) {
+  if (d.status !== 'published') continue
+  const slug = d.slug ?? id
+  symbolsIndex.push({
+    id,
+    slug,
+    name: d.name ?? id,
+    aliases: d.aliases ?? [],
+    glyph: d.glyph ?? '',
+    reading: d.reading ?? '',
+    family: d.family ?? '',
+    latex: d.latex ?? '',
+    url: `/${LANG}/symboles/${slug}/`,
+  })
+}
+
+symbolsIndex.sort((a, b) => a.name.localeCompare(b.name, 'fr'))
+writeFileSync(join(outDir, 'symbols.json'), JSON.stringify(symbolsIndex, null, 2))
+console.log(`${symbolsIndex.length} symboles indexes dans public/search/${LANG}/symbols.json`)

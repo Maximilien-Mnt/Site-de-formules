@@ -1,0 +1,19 @@
+slug: integrale
+glyph: '∫'
+latex: '\int'
+macros:
+  - '\int'
+unicode: U+222B
+name: Intégrale
+family: analyse
+reading: "intégrale de f de a à b"
+aliases:
+  - intégration
+usage: "Calcule l'aire algébrique située sous la courbe d'une fonction sur un intervalle."
+examples:
+  - '\int_{a}^{b} f(x)\,\mathrm{d}x'
+confusions: []
+related:
+  - somme
+status: draft
+reviewed: false

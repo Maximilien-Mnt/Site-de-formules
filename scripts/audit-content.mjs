@@ -65,7 +65,7 @@ const ui = existsSync(UI) ? JSON.parse(readFileSync(UI, 'utf8')) : {};
 
 // --- Formules --------------------------------------------------------------
 const exercisesOf = new Map([...formulas.keys()].map((id) => [id, []]));
-for (const [eid, e] of exercises) for (const fid of e.formulas ?? []) exercisesOf.get(fid)?.push(eid);
+for (const [eid, e] of exercises) for (const fid of e.formulas ?? []) exercisesOf.get(typeof fid === 'string' ? fid : fid?.id)?.push(eid);
 
 const usedTopics = new Set();
 for (const [id, d] of formulas) {
@@ -78,8 +78,9 @@ for (const [id, d] of formulas) {
   }
   if (!ui[`domain.${d.domain}`]) err(`${w}: domaine « ${d.domain} » sans libellé i18n`);
   for (const p of d.prerequisites ?? []) {
-    const pd = formulas.get(p);
-    if (pd && pd.level > d.level) warn(`${w}: le prérequis « ${p} » (niveau ${pd.level}) est plus avancé que la formule (niveau ${d.level})`);
+    const rid = typeof p === 'string' ? p : p?.id;
+    const pd = formulas.get(rid);
+    if (pd && pd.level > d.level) warn(`${w}: le prérequis « ${rid} » (niveau ${pd.level}) est plus avancé que la formule (niveau ${d.level})`);
   }
   const n = exercisesOf.get(id).length;
   if (n < MIN_EXERCISES) (d.status === 'published' ? err : warn)(`${w}: ${n} exercice(s) lié(s) (minimum ${MIN_EXERCISES})`);
@@ -118,8 +119,9 @@ for (const [id, d] of formulas) {
 // --- Exercices -------------------------------------------------------------
 for (const [id, e] of exercises) {
   for (const fid of e.formulas ?? []) {
-    const fd = formulas.get(fid);
-    if (fd && e.status === 'published' && fd.status !== 'published') warn(`exercises/${id}: publié mais la formule « ${fid} » est en draft`);
+    const rid = typeof fid === 'string' ? fid : fid?.id;
+    const fd = formulas.get(rid);
+    if (fd && e.status === 'published' && fd.status !== 'published') warn(`exercises/${id}: publié mais la formule « ${rid} » est en draft`);
   }
   if (e.kind === 'numeric' && e.answer?.tolerance === undefined) warn(`exercises/${id}: tolerance absente (0 par défaut)`);
   for (const lang of LANGS) {

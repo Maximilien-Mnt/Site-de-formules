@@ -1,0 +1,60 @@
+---
+import { getSymbol, getAdjacentSymbols, getSymbols, getFormulasForSymbol } from '@/lib/content'
+import { t, localizedPath } from '@/i18n/index'
+import type { Lang } from '@/i18n/config'
+import SymbolDetail from '@/views/SymbolDetail.astro'
+
+export const prerender = true
+
+export async function getStaticPaths() {
+  const lang: Lang = 'fr'
+  const symbols = getSymbols()
+  // Pages canoniques + anciens slugs (redirections F14).
+  const seen = new Set<string>()
+  const entries: { slug: string }[] = []
+  for (const s of symbols) {
+    for (const slug of [s.slug, ...s.previousSlugs]) {
+      if (!seen.has(slug)) {
+        seen.add(slug)
+        entries.push({ slug })
+      }
+    }
+  }
+  return entries.map(({ slug }) => {
+    const symbol = getSymbol(slug)!
+    const redirectTo = symbol.slug === slug ? undefined : symbol.slug
+    return {
+      params: { slug },
+      props: {
+        lang,
+        symbol,
+        neighbors: getAdjacentSymbols(slug),
+        formulas: getFormulasForSymbol(symbol.slug),
+        redirectTo,
+      },
+    }
+  })
+}
+
+const { lang, symbol, neighbors, formulas, redirectTo } = Astro.props
+---
+
+{redirectTo ? (
+  <html lang="fr">
+    <head>
+      <meta charset="utf-8" />
+      <meta http-equiv="refresh" content={`0; url=${localizedPath(lang, 'symbol', { id: redirectTo })}`} />
+      <meta name="robots" content="noindex" />
+      <link rel="canonical" href={localizedPath(lang, 'symbol', { id: redirectTo })} />
+      <title>{t(lang, 'common.redirecting')} — Formulo</title>
+    </head>
+    <body style="margin: 2rem; font-family: sans-serif">
+      <p>{t(lang, 'common.redirectingTo', { target: symbol.name })}</p>
+      <p>
+        <a href={localizedPath(lang, 'symbol', { id: redirectTo })}>{t(lang, 'common.home')}</a>
+      </p>
+    </body>
+  </html>
+) : (
+  <SymbolDetail lang={lang} symbol={symbol} neighbors={neighbors} formulas={formulas} />
+)}
