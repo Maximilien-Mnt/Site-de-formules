@@ -19,8 +19,10 @@ variables:
   - symbol: c
 prerequisites: []
 related:
-  - identite-trigonometrique
-  - thales
+  - id: identite-trigonometrique
+    relation: see-also
+  - id: thales
+    relation: special-case-of
 confusedWith:
   - thales
 graph:

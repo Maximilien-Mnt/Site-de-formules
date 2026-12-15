@@ -3,7 +3,8 @@ domain: geometry
 level: 3
 difficulty: 1
 formulas:
-  - somme-angles-triangle
+  - id: somme-angles-triangle
+    role: main
 kind: qcm
 estimatedMinutes: 2
 choices:

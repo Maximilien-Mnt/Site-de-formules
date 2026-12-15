@@ -3,7 +3,8 @@ domain: algebra
 level: 4
 difficulty: 2
 formulas:
-  - signe-binome-trinome
+  - id: signe-binome-trinome
+    role: main
 kind: numeric
 estimatedMinutes: 2
 answer:

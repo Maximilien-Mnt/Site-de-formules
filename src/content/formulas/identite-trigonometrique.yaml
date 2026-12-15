@@ -17,7 +17,8 @@ variables:
 prerequisites:
   - pythagore
 related:
-  - pythagore
+  - id: pythagore
+    relation: inverse-of
 confusedWith: []
 graph:
   kind: preset

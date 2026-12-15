@@ -20,8 +20,10 @@ variables:
   - symbol: MN
 prerequisites: []
 related:
-  - pythagore
-  - trigonometrie-triangle-rectangle
+  - id: pythagore
+    relation: special-case-of
+  - id: trigonometrie-triangle-rectangle
+    relation: see-also
 confusedWith:
   - pythagore
 status: published
