@@ -1,0 +1,18 @@
+slug: car
+glyph: '∵'
+latex: '\because'
+macros:
+  - '\because'
+unicode: U+2235
+name: Car
+family: logique
+reading: "car"
+aliases: []
+usage: "Marque une justification logique."
+examples:
+  - 'x^{2} = 4 \because x = 2'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

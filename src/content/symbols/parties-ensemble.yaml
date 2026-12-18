@@ -1,0 +1,18 @@
+slug: parties-ensemble
+glyph: '𝒫'
+latex: '\mathcal{P}'
+macros:
+  - '\mathcal{P}'
+unicode: U+1D4AB
+name: Parties d'un ensemble
+family: ensembles
+reading: "les parties d'un ensemble"
+aliases: []
+usage: "Désigne l'ensemble de toutes les parties d'un ensemble donné."
+examples:
+  - '\mathcal{P}(\{1\}) = \{\emptyset, \{1\}\}'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

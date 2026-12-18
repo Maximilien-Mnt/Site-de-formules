@@ -1,0 +1,19 @@
+slug: inferieur-ou-egal
+glyph: '≤'
+latex: '\leq'
+macros:
+  - '\leq'
+unicode: U+2264
+name: Inférieur ou égal
+family: relations
+reading: "inférieur ou égal à"
+aliases:
+  - "au plus"
+usage: "Signifie qu'une valeur est inférieure ou égale à une autre."
+examples:
+  - '3 \leq 5'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

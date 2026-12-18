@@ -1,0 +1,18 @@
+slug: inclus-ou-egal
+glyph: '⊆'
+latex: '\subseteq'
+macros:
+  - '\subseteq'
+unicode: U+2286
+name: Inclus ou égal
+family: ensembles
+reading: "est inclus ou égal à"
+aliases: []
+usage: "Signifie que tous les éléments d'un ensemble appartiennent à un autre ensemble, ou que les deux ensembles sont égaux."
+examples:
+  - '\{1, 2\} \subseteq \{1, 2\}'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

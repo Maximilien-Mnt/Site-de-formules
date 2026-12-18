@@ -1,0 +1,20 @@
+slug: napartient-pas
+glyph: '∉'
+latex: '\notin'
+macros:
+  - '\notin'
+unicode: U+2209
+name: N'appartient pas
+family: ensembles
+reading: "n'appartient pas à"
+aliases:
+  - "n'est pas élément de"
+usage: "Signifie qu'un objet n'est pas élément d'un ensemble."
+examples:
+  - '3 \notin \{1, 2\}'
+confusions: []
+related:
+  - appartient
+status: draft
+reviewed: false
+source: ia-a-verifier

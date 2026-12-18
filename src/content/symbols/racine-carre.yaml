@@ -1,0 +1,19 @@
+slug: racine-carre
+glyph: '√'
+latex: '\sqrt{}'
+macros:
+  - '\sqrt{}'
+unicode: U+221A
+name: Racine carrée
+family: operateurs
+reading: "la racine carrée de x"
+aliases:
+  - "racine"
+usage: "Désigne le nombre positif dont le carré est égal au nombre placé sous le radical."
+examples:
+  - '\sqrt{16} = 4'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

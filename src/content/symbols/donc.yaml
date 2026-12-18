@@ -1,0 +1,18 @@
+slug: donc
+glyph: '∴'
+latex: '\therefore'
+macros:
+  - '\therefore'
+unicode: U+2234
+name: Donc
+family: logique
+reading: "donc"
+aliases: []
+usage: "Marque une conséquence logique."
+examples:
+  - 'x = 2 \therefore x^{2} = 4'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,19 @@
+slug: sigma
+glyph: 'σ'
+latex: '\sigma'
+macros:
+  - '\sigma'
+unicode: U+03C3
+name: Sigma
+family: grec
+reading: "sigma"
+aliases: []
+usage: "Dix-huitième lettre de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\sigma'
+confusions: []
+related:
+  - sigma-majuscule
+status: draft
+reviewed: false
+source: ia-a-verifier

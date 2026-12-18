@@ -1,0 +1,22 @@
+slug: plus-ou-moins
+glyph: '±'
+latex: '\pm'
+macros:
+  - '\pm'
+unicode: U+00B1
+name: Plus ou moins
+family: operateurs
+reading: "plus ou moins"
+aliases:
+  - "incertitude"
+usage: "Indique deux valeurs possibles, l'une par addition, l'autre par soustraction."
+examples:
+  - 'x = \pm 3'
+confusions:
+  - symbol: moins-ou-plus
+    note: 'Les deux symboles sont appariés : \pm donne le signe premier, \mp le signe opposé.'
+related:
+  - moins-ou-plus
+status: draft
+reviewed: false
+source: ia-a-verifier

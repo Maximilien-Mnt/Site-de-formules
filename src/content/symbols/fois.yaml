@@ -1,0 +1,19 @@
+slug: fois
+glyph: '×'
+latex: '\times'
+macros:
+  - '\times'
+unicode: U+00D7
+name: Multiplication
+family: operateurs
+reading: "fois"
+aliases:
+  - "produit"
+usage: "Indique la multiplication de deux nombres."
+examples:
+  - '3 \times 4 = 12'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

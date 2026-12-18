@@ -1,0 +1,18 @@
+slug: parallele
+glyph: '∥'
+latex: '\parallel'
+macros:
+  - '\parallel'
+unicode: U+2225
+name: Parallèle
+family: relations
+reading: "parallèle à"
+aliases: []
+usage: "Signifie que deux droites ne se rencontrent pas."
+examples:
+  - 'd_1 \parallel d_2'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,18 @@
+slug: tau
+glyph: 'τ'
+latex: '\tau'
+macros:
+  - '\tau'
+unicode: U+03C4
+name: Tau
+family: grec
+reading: "tau"
+aliases: []
+usage: "Dix-neuvième lettre de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\tau'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

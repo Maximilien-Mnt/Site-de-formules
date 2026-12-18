@@ -1,0 +1,19 @@
+slug: inclus
+glyph: '⊂'
+latex: '\subset'
+macros:
+  - '\subset'
+unicode: U+2282
+name: Inclus
+family: ensembles
+reading: "est inclus dans"
+aliases:
+  - "est partie propre de"
+usage: "Signifie que tous les éléments d'un ensemble appartiennent à un autre ensemble."
+examples:
+  - '\{1, 2\} \subset \{1, 2, 3\}'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

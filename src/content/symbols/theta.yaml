@@ -1,0 +1,19 @@
+slug: theta
+glyph: 'θ'
+latex: '\theta'
+macros:
+  - '\theta'
+unicode: U+03B8
+name: Thêta
+family: grec
+reading: "thêta"
+aliases: []
+usage: "Huitième lettre de l'alphabet grec, souvent utilisée pour désigner un angle."
+examples:
+  - '\theta'
+confusions: []
+related:
+  - theta-majuscule
+status: draft
+reviewed: false
+source: ia-a-verifier

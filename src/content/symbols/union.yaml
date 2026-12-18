@@ -1,0 +1,19 @@
+slug: union
+glyph: '∪'
+latex: '\cup'
+macros:
+  - '\cup'
+unicode: U+222A
+name: Union
+family: ensembles
+reading: "union de"
+aliases: []
+usage: "Désigne l'ensemble des éléments qui appartiennent à l'un ou à l'autre des deux ensembles."
+examples:
+  - '\{1, 2\} \cup \{2, 3\} = \{1, 2, 3\}'
+confusions: []
+related:
+  - intersection
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,18 @@
+slug: non
+glyph: '¬'
+latex: '\neg'
+macros:
+  - '\neg'
+unicode: U+00AC
+name: Non
+family: logique
+reading: "non"
+aliases: []
+usage: "Négation d'une proposition."
+examples:
+  - '\neg (x > 0)'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

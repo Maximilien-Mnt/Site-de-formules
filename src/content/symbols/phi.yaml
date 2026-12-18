@@ -1,0 +1,19 @@
+slug: phi
+glyph: 'φ'
+latex: '\phi'
+macros:
+  - '\phi'
+unicode: U+03C6
+name: Phi
+family: grec
+reading: "phi"
+aliases: []
+usage: "Vingt et unième lettre de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\phi'
+confusions: []
+related:
+  - phi-majuscule
+status: draft
+reviewed: false
+source: ia-a-verifier

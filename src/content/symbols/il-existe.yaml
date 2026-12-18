@@ -1,0 +1,18 @@
+slug: il-existe
+glyph: '∃'
+latex: '\exists'
+macros:
+  - '\exists'
+unicode: U+2203
+name: Quantificateur existentiel
+family: logique
+reading: "il existe"
+aliases: []
+usage: "Signifie qu'il existe au moins une valeur de la variable pour laquelle la propriété est vraie."
+examples:
+  - '\exists x \in \R, x^{2} = 4'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

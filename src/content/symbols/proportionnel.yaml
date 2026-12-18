@@ -1,0 +1,18 @@
+slug: proportionnel
+glyph: '∝'
+latex: '\propto'
+macros:
+  - '\propto'
+unicode: U+221D
+name: Proportionnel
+family: relations
+reading: "proportionnel à"
+aliases: []
+usage: "Signifie que deux quantités varient dans le même rapport."
+examples:
+  - 'y \propto x'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

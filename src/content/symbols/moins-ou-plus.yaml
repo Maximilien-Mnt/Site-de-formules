@@ -1,0 +1,21 @@
+slug: moins-ou-plus
+glyph: '∓'
+latex: '\mp'
+macros:
+  - '\mp'
+unicode: U+2213
+name: Moins ou plus
+family: operateurs
+reading: "moins ou plus"
+aliases: []
+usage: 'Désigne le signe opposé à celui de \pm dans une expression contenant les deux.'
+examples:
+  - 'x = \pm 3 \mp 2'
+confusions:
+  - symbol: plus-ou-moins
+    note: 'Les deux symboles sont appariés : \pm donne le signe premier, \mp le signe opposé.'
+related:
+  - plus-ou-moins
+status: draft
+reviewed: false
+source: ia-a-verifier

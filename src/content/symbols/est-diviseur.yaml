@@ -1,0 +1,19 @@
+slug: est-diviseur
+glyph: '∣'
+latex: '\mid'
+macros:
+  - '\mid'
+unicode: U+2223
+name: Divise
+family: relations
+reading: "divise"
+aliases:
+  - "est diviseur de"
+usage: "Signifie qu'un entier est divisible par un autre sans reste."
+examples:
+  - '3 \mid 9'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

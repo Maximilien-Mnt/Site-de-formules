@@ -1,0 +1,19 @@
+slug: superieur-ou-egal
+glyph: '≥'
+latex: '\geq'
+macros:
+  - '\geq'
+unicode: U+2265
+name: Supérieur ou égal
+family: relations
+reading: "supérieur ou égal à"
+aliases:
+  - "au moins"
+usage: "Signifie qu'une valeur est supérieure ou égale à une autre."
+examples:
+  - '5 \geq 3'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

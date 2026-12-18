@@ -1,0 +1,18 @@
+slug: plafond
+glyph: '⌈'
+latex: '\lceil'
+macros:
+  - '\lceil'
+unicode: U+2308
+name: Plafond
+family: operateurs
+reading: "le plafond de x"
+aliases: []
+usage: "Donne le plus petit entier supérieur ou égal au nombre."
+examples:
+  - '\lceil 3{,}14 \rceil = 4'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

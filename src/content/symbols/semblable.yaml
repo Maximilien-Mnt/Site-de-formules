@@ -1,0 +1,18 @@
+slug: semblable
+glyph: '∼'
+latex: '\sim'
+macros:
+  - '\sim'
+unicode: U+223C
+name: Semblable
+family: relations
+reading: "semblable à"
+aliases: []
+usage: "Signifie que deux figures ont la même forme."
+examples:
+  - 'a \sim b'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,18 @@
+slug: epsilon
+glyph: 'ε'
+latex: '\varepsilon'
+macros:
+  - '\varepsilon'
+unicode: U+03B5
+name: Epsilon
+family: analyse
+reading: "epsilon"
+aliases: []
+usage: "Désigne souvent une quantité strictement positive arbitrairement petite."
+examples:
+  - '\varepsilon > 0'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

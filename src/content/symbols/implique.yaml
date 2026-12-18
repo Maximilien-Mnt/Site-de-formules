@@ -1,0 +1,19 @@
+slug: implique
+glyph: '⇒'
+latex: '\Rightarrow'
+macros:
+  - '\Rightarrow'
+unicode: U+21D2
+name: Implique
+family: logique
+reading: "implique"
+aliases:
+  - "alors"
+usage: "Implication logique : si la première proposition est vraie, alors la seconde l'est aussi."
+examples:
+  - 'x > 2 \Rightarrow x > 0'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

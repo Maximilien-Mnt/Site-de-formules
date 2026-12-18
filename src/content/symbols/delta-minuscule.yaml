@@ -1,0 +1,20 @@
+slug: delta-minuscule
+glyph: 'δ'
+latex: '\delta'
+macros:
+  - '\delta'
+unicode: U+03B4
+name: Delta minuscule
+family: analyse
+reading: "delta minuscule"
+aliases: []
+usage: "Désigne souvent une variation ou une différence finie."
+examples:
+  - '\delta x'
+confusions:
+  - symbol: delta
+    note: "Même glyphe δ, mais le delta de l'analyse et le delta grec sont des symboles distincts."
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

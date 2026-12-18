@@ -1,0 +1,18 @@
+slug: il-nexiste-pas
+glyph: '∄'
+latex: '\nexists'
+macros:
+  - '\nexists'
+unicode: U+2204
+name: Il n'existe pas
+family: logique
+reading: "il n'existe pas"
+aliases: []
+usage: "Signifie qu'il n'existe aucune valeur de la variable pour laquelle la propriété est vraie."
+examples:
+  - '\nexists x \in \R, x^{2} = -1'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

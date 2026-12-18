@@ -1,0 +1,19 @@
+slug: complexes
+glyph: 'ℂ'
+latex: '\mathbb{C}'
+macros:
+  - '\mathbb{C}'
+unicode: U+2102
+name: Complexes
+family: ensembles
+reading: "l'ensemble des complexes"
+aliases:
+  - "C"
+usage: "Désigne l'ensemble des nombres de la forme a + ib avec a et b réels."
+examples:
+  - 'i \in \C'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

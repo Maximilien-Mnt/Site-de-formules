@@ -1,0 +1,19 @@
+slug: equivaut
+glyph: '⇔'
+latex: '\Leftrightarrow'
+macros:
+  - '\Leftrightarrow'
+unicode: U+21D4
+name: Équivaut
+family: logique
+reading: "équivaut à"
+aliases:
+  - "si et seulement si"
+usage: "Équivalence logique : les deux propositions ont la même valeur de vérité."
+examples:
+  - 'x > 0 \Leftrightarrow -x < 0'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,19 @@
+slug: moyenne
+glyph: 'x'
+latex: '\bar{x}'
+macros:
+  - '\bar{x}'
+unicode: U+0078
+name: Moyenne
+family: probabilites
+reading: "moyenne de x"
+aliases:
+  - "x barre"
+usage: "Désigne la moyenne arithmétique d'une série de données."
+examples:
+  - '\bar{x}'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

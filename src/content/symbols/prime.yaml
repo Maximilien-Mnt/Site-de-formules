@@ -1,0 +1,19 @@
+slug: prime
+glyph: '′'
+latex: '\prime'
+macros:
+  - '\prime'
+unicode: U+2032
+name: Prime
+family: analyse
+reading: "prime"
+aliases:
+  - "apostrophe"
+usage: "Dérivée d'une fonction ou notation de variante d'une variable."
+examples:
+  - 'f\prime(x)'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

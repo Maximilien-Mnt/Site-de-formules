@@ -1,0 +1,17 @@
+slug: factorielle
+glyph: '!'
+latex: '!'
+macros: []
+unicode: U+0021
+name: Factorielle
+family: operateurs
+reading: "n factorielle"
+aliases: []
+usage: "Produit des entiers positifs de 1 à n."
+examples:
+  - '5! = 120'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,20 @@
+slug: tend-vers
+glyph: '→'
+latex: '\to'
+macros:
+  - '\to'
+unicode: U+2192
+name: Tend vers
+family: analyse
+reading: "tend vers"
+aliases: []
+usage: "Indique qu'une variable ou une fonction se rapproche d'une valeur."
+examples:
+  - 'x \to 0'
+confusions:
+  - symbol: vecteur-ab
+    note: 'Même glyphe →, mais \to et \overrightarrow sont des commandes LaTeX distinctes.'
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

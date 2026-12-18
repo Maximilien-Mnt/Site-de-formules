@@ -1,0 +1,19 @@
+slug: application
+glyph: '↦'
+latex: '\mapsto'
+macros:
+  - '\mapsto'
+unicode: U+21A6
+name: Application
+family: analyse
+reading: "maps to"
+aliases:
+  - "se traduit par"
+usage: "Définit l'image d'un élément par une fonction."
+examples:
+  - 'x \mapsto x^{2}'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

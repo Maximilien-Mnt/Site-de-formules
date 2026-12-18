@@ -1,0 +1,18 @@
+slug: et
+glyph: '∧'
+latex: '\land'
+macros:
+  - '\land'
+unicode: U+2227
+name: Et
+family: logique
+reading: "et"
+aliases: []
+usage: "Conjonction logique : la proposition est vraie si les deux parties sont vraies."
+examples:
+  - '(x > 0) \land (x < 1)'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

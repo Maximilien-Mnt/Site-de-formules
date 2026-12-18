@@ -1,0 +1,20 @@
+slug: norme
+glyph: '‖'
+latex: '\lVert'
+macros:
+  - '\lVert'
+unicode: U+2016
+name: Norme
+family: operateurs
+reading: "la norme de x"
+aliases:
+  - "module"
+usage: "Mesure la taille d'un vecteur ou d'un nombre complexe."
+examples:
+  - '\lVert 3 \rVert = 3'
+confusions: []
+related:
+  - valeur-absolue
+status: draft
+reviewed: false
+source: ia-a-verifier

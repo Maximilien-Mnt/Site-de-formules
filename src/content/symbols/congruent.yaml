@@ -1,0 +1,18 @@
+slug: congruent
+glyph: '≅'
+latex: '\cong'
+macros:
+  - '\cong'
+unicode: U+2245
+name: Congruent
+family: geometrie
+reading: "congruent à"
+aliases: []
+usage: "Signifie que deux figures géométriques ont la même forme et les mêmes dimensions."
+examples:
+  - '\triangle ABC \cong \triangle DEF'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

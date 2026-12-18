@@ -1,0 +1,18 @@
+slug: beta
+glyph: 'β'
+latex: '\beta'
+macros:
+  - '\beta'
+unicode: U+03B2
+name: Bêta
+family: grec
+reading: "bêta"
+aliases: []
+usage: "Deuxième lettre de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\beta'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

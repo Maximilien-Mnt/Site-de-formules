@@ -1,0 +1,20 @@
+slug: entiers-naturels
+glyph: 'ℕ'
+latex: '\mathbb{N}'
+macros:
+  - '\mathbb{N}'
+unicode: U+2115
+name: Entiers naturels
+family: ensembles
+reading: "l'ensemble des entiers naturels"
+aliases:
+  - "N"
+usage: "Désigne l'ensemble des nombres entiers positifs ou nuls."
+examples:
+  - '5 \in \N'
+confusions: []
+related:
+  - entiers-relatifs
+status: draft
+reviewed: false
+source: ia-a-verifier

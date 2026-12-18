@@ -1,0 +1,19 @@
+slug: probabilite
+glyph: 'P'
+latex: '\mathbb{P}'
+macros:
+  - '\mathbb{P}'
+unicode: U+0050
+name: Probabilité
+family: probabilites
+reading: "probabilité"
+aliases:
+  - "P"
+usage: "Désigne la probabilité d'un événement."
+examples:
+  - '\P(A) = 1/2'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

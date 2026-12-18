@@ -1,0 +1,18 @@
+slug: pi
+glyph: 'π'
+latex: '\pi'
+macros:
+  - '\pi'
+unicode: U+03C0
+name: Pi
+family: grec
+reading: "pi"
+aliases: []
+usage: "Seizième lettre de l'alphabet grec, représentant le rapport entre la circonférence d'un cercle et son diamètre."
+examples:
+  - '\pi'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

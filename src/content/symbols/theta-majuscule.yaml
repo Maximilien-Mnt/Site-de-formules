@@ -1,0 +1,19 @@
+slug: theta-majuscule
+glyph: 'Θ'
+latex: '\Theta'
+macros:
+  - '\Theta'
+unicode: U+0398
+name: Theta majuscule
+family: grec
+reading: "Theta majuscule"
+aliases: []
+usage: "Huitième lettre majuscule de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\Theta'
+confusions: []
+related:
+  - theta
+status: draft
+reviewed: false
+source: ia-a-verifier

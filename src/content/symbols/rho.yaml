@@ -1,0 +1,18 @@
+slug: rho
+glyph: 'ρ'
+latex: '\rho'
+macros:
+  - '\rho'
+unicode: U+03C1
+name: Rho
+family: grec
+reading: "rho"
+aliases: []
+usage: "Dix-septième lettre de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\rho'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

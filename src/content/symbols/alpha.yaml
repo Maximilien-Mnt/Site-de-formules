@@ -1,0 +1,18 @@
+slug: alpha
+glyph: 'α'
+latex: '\alpha'
+macros:
+  - '\alpha'
+unicode: U+03B1
+name: Alpha
+family: grec
+reading: "alpha"
+aliases: []
+usage: "Première lettre de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\alpha'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

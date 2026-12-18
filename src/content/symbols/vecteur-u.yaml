@@ -1,0 +1,18 @@
+slug: vecteur-u
+glyph: 'u'
+latex: '\vec{u}'
+macros:
+  - '\vec{u}'
+unicode: U+0075
+name: Vecteur u
+family: geometrie
+reading: "vecteur u"
+aliases: []
+usage: "Désigne un vecteur, généralement noté avec une flèche au-dessus de la lettre."
+examples:
+  - '\vec{u}'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

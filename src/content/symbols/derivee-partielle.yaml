@@ -1,0 +1,19 @@
+slug: derivee-partielle
+glyph: '∂'
+latex: '\partial'
+macros:
+  - '\partial'
+unicode: U+2202
+name: Dérivée partielle
+family: operateurs
+reading: "dérivée partielle"
+aliases:
+  - "dérivée partielle par rapport à x"
+usage: "Désigne la dérivée d'une fonction de plusieurs variables par rapport à une seule variable, les autres étant tenues fixes."
+examples:
+  - '\frac{\partial f}{\partial x}'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

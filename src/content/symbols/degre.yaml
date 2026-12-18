@@ -1,0 +1,18 @@
+slug: degre
+glyph: '°'
+latex: '^\circ'
+macros:
+  - '^\circ'
+unicode: U+00B0
+name: Degré
+family: geometrie
+reading: "degré"
+aliases: []
+usage: "Unité de mesure d'un angle."
+examples:
+  - '90^\circ'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

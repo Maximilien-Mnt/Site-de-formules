@@ -1,0 +1,18 @@
+slug: triangle
+glyph: '△'
+latex: '\triangle'
+macros:
+  - '\triangle'
+unicode: U+25B3
+name: Triangle
+family: geometrie
+reading: "triangle"
+aliases: []
+usage: "Désigne un polygone à trois côtés."
+examples:
+  - '\triangle ABC'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,19 @@
+slug: point
+glyph: '⋅'
+latex: '\cdot'
+macros:
+  - '\cdot'
+unicode: U+22C5
+name: Point
+family: operateurs
+reading: "point"
+aliases:
+  - "produit scalaire"
+usage: "Notation de multiplication ou de produit scalaire entre deux vecteurs."
+examples:
+  - '3 \cdot 5 = 15'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

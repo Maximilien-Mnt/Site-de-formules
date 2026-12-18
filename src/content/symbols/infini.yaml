@@ -1,0 +1,18 @@
+slug: infini
+glyph: '∞'
+latex: '\infty'
+macros:
+  - '\infty'
+unicode: U+221E
+name: Infini
+family: analyse
+reading: "infini"
+aliases: []
+usage: "Représente une grandeur sans borne."
+examples:
+  - '\infty'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

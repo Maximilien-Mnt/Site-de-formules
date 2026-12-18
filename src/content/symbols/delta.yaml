@@ -1,0 +1,21 @@
+slug: delta
+glyph: 'δ'
+latex: '\delta'
+macros:
+  - '\delta'
+unicode: U+03B4
+name: Delta minuscule
+family: grec
+reading: "delta"
+aliases: []
+usage: "Quatrième lettre de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\delta'
+confusions:
+  - symbol: delta-minuscule
+    note: "Même glyphe δ, mais le delta de l'analyse et le delta grec sont des symboles distincts."
+related:
+  - delta-majuscule
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,18 @@
+slug: delta-majuscule
+glyph: 'Δ'
+latex: '\Delta'
+macros:
+  - '\Delta'
+unicode: U+0394
+name: Delta majuscule
+family: analyse
+reading: "delta majuscule"
+aliases: []
+usage: "Désigne souvent une variation ou une différence finie."
+examples:
+  - '\Delta x'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

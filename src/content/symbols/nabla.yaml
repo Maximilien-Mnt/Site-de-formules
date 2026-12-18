@@ -1,0 +1,19 @@
+slug: nabla
+glyph: '∇'
+latex: '\nabla'
+macros:
+  - '\nabla'
+unicode: U+2207
+name: Nabla
+family: operateurs
+reading: "nabla"
+aliases:
+  - "del"
+usage: "Opérateur différentiel vectoriel utilisé pour le gradient, la divergence et le rotationnel."
+examples:
+  - '\nabla f'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

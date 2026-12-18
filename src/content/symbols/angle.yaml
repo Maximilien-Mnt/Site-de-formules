@@ -1,0 +1,18 @@
+slug: angle
+glyph: '∠'
+latex: '\angle'
+macros:
+  - '\angle'
+unicode: U+2220
+name: Angle
+family: geometrie
+reading: "angle"
+aliases: []
+usage: "Désigne une figure formée par deux droites partant d'un même point."
+examples:
+  - '\angle ABC'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

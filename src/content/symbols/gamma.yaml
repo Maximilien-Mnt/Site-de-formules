@@ -1,0 +1,19 @@
+slug: gamma
+glyph: 'γ'
+latex: '\gamma'
+macros:
+  - '\gamma'
+unicode: U+03B3
+name: Gamma minuscule
+family: grec
+reading: "gamma"
+aliases: []
+usage: "Troisième lettre de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\gamma'
+confusions: []
+related:
+  - gamma-majuscule
+status: draft
+reviewed: false
+source: ia-a-verifier

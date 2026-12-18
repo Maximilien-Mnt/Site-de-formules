@@ -1,0 +1,18 @@
+slug: divise
+glyph: '÷'
+latex: '\div'
+macros:
+  - '\div'
+unicode: U+00F7
+name: Division
+family: operateurs
+reading: "divisé par"
+aliases: []
+usage: "Indique la division d'un nombre par un autre."
+examples:
+  - '12 \div 3 = 4'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

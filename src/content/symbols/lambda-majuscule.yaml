@@ -1,0 +1,19 @@
+slug: lambda-majuscule
+glyph: 'Λ'
+latex: '\Lambda'
+macros:
+  - '\Lambda'
+unicode: U+039B
+name: Lambda majuscule
+family: grec
+reading: "Lambda majuscule"
+aliases: []
+usage: "Onzième lettre majuscule de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\Lambda'
+confusions: []
+related:
+  - lambda
+status: draft
+reviewed: false
+source: ia-a-verifier

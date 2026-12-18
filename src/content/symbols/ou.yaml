@@ -1,0 +1,18 @@
+slug: ou
+glyph: '∨'
+latex: '\lor'
+macros:
+  - '\lor'
+unicode: U+2228
+name: Ou
+family: logique
+reading: "ou"
+aliases: []
+usage: "Disjonction logique : la proposition est vraie si au moins une des deux parties est vraie."
+examples:
+  - '(x < 0) \lor (x > 0)'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

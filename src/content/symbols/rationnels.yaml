@@ -1,0 +1,19 @@
+slug: rationnels
+glyph: 'ℚ'
+latex: '\mathbb{Q}'
+macros:
+  - '\mathbb{Q}'
+unicode: U+211A
+name: Rationnels
+family: ensembles
+reading: "l'ensemble des rationnels"
+aliases:
+  - "Q"
+usage: "Désigne l'ensemble des nombres qui s'écrivent comme le quotient de deux entiers."
+examples:
+  - '1/2 \in \Q'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

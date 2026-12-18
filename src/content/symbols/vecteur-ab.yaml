@@ -1,0 +1,20 @@
+slug: vecteur-ab
+glyph: '→'
+latex: '\overrightarrow{AB}'
+macros:
+  - '\overrightarrow{AB}'
+unicode: U+2192
+name: Vecteur AB
+family: geometrie
+reading: "vecteur AB"
+aliases: []
+usage: "Désigne le vecteur allant du point A au point B."
+examples:
+  - '\overrightarrow{AB}'
+confusions:
+  - symbol: tend-vers
+    note: 'Même glyphe →, mais \to et \overrightarrow sont des commandes LaTeX distinctes.'
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

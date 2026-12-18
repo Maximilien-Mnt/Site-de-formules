@@ -1,0 +1,19 @@
+slug: different
+glyph: '≠'
+latex: '\neq'
+macros:
+  - '\neq'
+unicode: U+2260
+name: Différent
+family: relations
+reading: "différent de"
+aliases:
+  - "non égal à"
+usage: "Signifie que deux valeurs ne sont pas égales."
+examples:
+  - '1 \neq 2'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

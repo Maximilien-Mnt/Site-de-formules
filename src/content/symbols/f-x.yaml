@@ -1,0 +1,17 @@
+slug: f-x
+glyph: 'f'
+latex: 'f(x)'
+macros: []
+unicode: U+0066
+name: Fonction f de x
+family: fonctions
+reading: "f de x"
+aliases: []
+usage: "Désigne la valeur de la fonction f en x."
+examples:
+  - 'f(x) = x^{2}'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

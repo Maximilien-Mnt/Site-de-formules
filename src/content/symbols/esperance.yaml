@@ -1,0 +1,19 @@
+slug: esperance
+glyph: 'E'
+latex: '\mathbb{E}'
+macros:
+  - '\mathbb{E}'
+unicode: U+0045
+name: Espérance
+family: probabilites
+reading: "espérance"
+aliases:
+  - "E"
+usage: "Désigne l'espérance mathématique d'une variable aléatoire."
+examples:
+  - '\E(X)'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

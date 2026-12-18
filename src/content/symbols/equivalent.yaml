@@ -1,0 +1,18 @@
+slug: equivalent
+glyph: '≡'
+latex: '\equiv'
+macros:
+  - '\equiv'
+unicode: U+2261
+name: Équivalent
+family: relations
+reading: "équivalent à"
+aliases: []
+usage: "Signifie que deux expressions sont équivalentes dans un contexte donné."
+examples:
+  - 'x \equiv x'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

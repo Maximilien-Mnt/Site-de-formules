@@ -1,0 +1,19 @@
+slug: intersection
+glyph: '∩'
+latex: '\cap'
+macros:
+  - '\cap'
+unicode: U+2229
+name: Intersection
+family: ensembles
+reading: "intersection de"
+aliases: []
+usage: "Désigne l'ensemble des éléments qui appartiennent à la fois aux deux ensembles."
+examples:
+  - '\{1, 2\} \cap \{2, 3\} = \{2\}'
+confusions: []
+related:
+  - union
+status: draft
+reviewed: false
+source: ia-a-verifier

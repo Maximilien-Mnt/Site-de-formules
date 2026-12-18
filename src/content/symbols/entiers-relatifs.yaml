@@ -1,0 +1,20 @@
+slug: entiers-relatifs
+glyph: 'ℤ'
+latex: '\mathbb{Z}'
+macros:
+  - '\mathbb{Z}'
+unicode: U+2124
+name: Entiers relatifs
+family: ensembles
+reading: "l'ensemble des entiers relatifs"
+aliases:
+  - "Z"
+usage: "Désigne l'ensemble des nombres entiers positifs, nuls ou négatifs."
+examples:
+  - '-3 \in \Z'
+confusions: []
+related:
+  - entiers-naturels
+status: draft
+reviewed: false
+source: ia-a-verifier

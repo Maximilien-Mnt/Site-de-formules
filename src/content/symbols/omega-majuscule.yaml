@@ -1,0 +1,19 @@
+slug: omega-majuscule
+glyph: 'Ω'
+latex: '\Omega'
+macros:
+  - '\Omega'
+unicode: U+03A9
+name: Oméga majuscule
+family: grec
+reading: "Oméga majuscule"
+aliases: []
+usage: "Vingt-quatrième et dernière lettre majuscule de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\Omega'
+confusions: []
+related:
+  - omega
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,19 @@
+slug: contient
+glyph: '⊃'
+latex: '\supset'
+macros:
+  - '\supset'
+unicode: U+2283
+name: Contient
+family: ensembles
+reading: "contient"
+aliases:
+  - "est un sur-ensemble de"
+usage: "Signifie qu'un ensemble contient tous les éléments d'un autre ensemble."
+examples:
+  - '\{1, 2, 3\} \supset \{1, 2\}'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

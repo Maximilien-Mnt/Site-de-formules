@@ -1,0 +1,19 @@
+slug: composition
+glyph: '∘'
+latex: '\circ'
+macros:
+  - '\circ'
+unicode: U+2218
+name: Composition
+family: operateurs
+reading: "f cercle g"
+aliases:
+  - "composition de fonctions"
+usage: "Désigne la fonction obtenue en appliquant l'une après l'autre deux fonctions."
+examples:
+  - '(f \circ g)(x) = f(g(x))'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

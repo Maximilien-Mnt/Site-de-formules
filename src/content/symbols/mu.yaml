@@ -1,0 +1,18 @@
+slug: mu
+glyph: 'μ'
+latex: '\mu'
+macros:
+  - '\mu'
+unicode: U+03BC
+name: Mu
+family: grec
+reading: "mu"
+aliases: []
+usage: "Douzième lettre de l'alphabet grec, utilisée comme variable ou constante."
+examples:
+  - '\mu'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

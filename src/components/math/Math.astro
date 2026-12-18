@@ -1,0 +1,72 @@
+---
+import katex from 'katex';
+import { t } from '@/i18n/index';
+import type { Lang } from '@/i18n/config';
+import CopyButton from '@/components/islands/CopyButton.tsx';
+import { latexToSpokenFr } from '@/lib/math/spoken';
+
+interface Props {
+  latex: string;
+  display?: boolean;
+  spoken?: boolean;
+}
+
+const { latex, display = true, spoken, lang = import.meta.env.DEFAULT_LANG ?? 'fr' } = Astro.props;
+
+const katexOptions = {
+  output: 'htmlAndMathml',
+  throwOnError: import.meta.env.PROD,
+  trust: false,
+  strict: 'error',
+  macros: {
+    '\\R': '\\mathbb{R}',
+    '\\N': '\\mathbb{N}',
+    '\\Z': '\\mathbb{Z}',
+    '\\Q': '\\mathbb{Q}',
+    '\\C': '\\mathbb{C}',
+    '\\abs': '\\left|{#1}\\right|',
+    '\\norm': '\\left\\|{#1}\\right\\|',
+    '\\vect': '\\overrightarrow{#1}',
+    '\\dd': '\\mathrm{d}',
+    '\\deg': '^{\\circ}',
+  },
+} as const;
+
+function renderKatex(src: string): { html: string; hasError: boolean; spoken: string | null } {
+  try {
+    const html = katex.renderToString(src, katexOptions);
+    const errorMatch = html.match(/katex-error/);
+    const hasError = errorMatch ? true : false;
+    const spokenResult = spoken !== undefined ? (spoken ? latexToSpokenFr(src) : null) : latexToSpokenFr(src);
+    return { html, hasError, spoken: spokenResult };
+  } catch {
+    const escaped = latex.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    return { html: '<code class="text-muted font-mono text-sm">' + escaped + '</code>', hasError: true, spoken: null };
+  }
+}
+
+const main = renderKatex(latex);
+
+---
+
+<div class="rounded-lg border border-border bg-surface-2 p-8">
+  <div class="mb-4 flex flex-col items-end justify-between gap-4 md:flex-row">
+    <h3 class="font-sans text-sm font-semibold uppercase tracking-widest text-muted">
+      {t(lang, 'math.displayLabel')}
+    </h3>
+    <CopyButton client:idle latex={latex} lang={lang} />
+  </div>
+  <div class="overflow-x-auto">
+    <div set:html={main.html} />
+  </div>
+  {main.hasError && <p class="mt-2 text-xs text-danger">{t('math.error')}</p>}
+  {main.spoken !== null && <p class="mt-2 text-xs text-muted" aria-label={main.spoken}}>
+    {main.spoken}
+  </p>}
+</div>
+
+<style>
+  .katex-error {
+    color: var(--danger);
+  }
+</style>

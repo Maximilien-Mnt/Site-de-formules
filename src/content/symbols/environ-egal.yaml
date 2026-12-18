@@ -1,0 +1,19 @@
+slug: environ-egal
+glyph: '≈'
+latex: '\approx'
+macros:
+  - '\approx'
+unicode: U+2248
+name: Environ égal
+family: relations
+reading: "environ égal à"
+aliases:
+  - "approximativement égal à"
+usage: "Signifie que deux valeurs sont proches, sans être exactement égales."
+examples:
+  - '\pi \approx 3{,}14'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

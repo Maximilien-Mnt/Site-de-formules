@@ -1,0 +1,19 @@
+slug: partie-entiere
+glyph: '⌊'
+latex: '\lfloor'
+macros:
+  - '\lfloor'
+unicode: U+230A
+name: Partie entière
+family: operateurs
+reading: "la partie entière de x"
+aliases:
+  - "et"
+usage: "Donne le plus grand entier inférieur ou égal au nombre."
+examples:
+  - '\lfloor 3{,}14 \rfloor = 3'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

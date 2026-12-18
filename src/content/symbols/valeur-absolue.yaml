@@ -1,0 +1,19 @@
+slug: valeur-absolue
+glyph: '|'
+latex: '\lvert'
+macros:
+  - '\lvert'
+unicode: U+007C
+name: Valeur absolue
+family: operateurs
+reading: "la valeur absolue de x"
+aliases:
+  - "module"
+usage: "Désigne la distance d'un nombre à zéro sur la droite numérique, toujours positive ou nulle."
+examples:
+  - '\lvert -3 \rvert = 3'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

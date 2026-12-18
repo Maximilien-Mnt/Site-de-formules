@@ -1,0 +1,18 @@
+slug: tres-superieur
+glyph: '≫'
+latex: '\gg'
+macros:
+  - '\gg'
+unicode: U+226B
+name: Très supérieur
+family: relations
+reading: "très supérieur à"
+aliases: []
+usage: "Signifie qu'une valeur est très grande devant une autre."
+examples:
+  - '1000 \gg 1'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,18 @@
+slug: tres-inferieur
+glyph: '≪'
+latex: '\ll'
+macros:
+  - '\ll'
+unicode: U+226A
+name: Très inférieur
+family: relations
+reading: "très inférieur à"
+aliases: []
+usage: "Signifie qu'une valeur est très petite devant une autre."
+examples:
+  - '1 \ll 1000'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

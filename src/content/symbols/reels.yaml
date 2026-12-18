@@ -1,0 +1,19 @@
+slug: reels
+glyph: 'ℝ'
+latex: '\mathbb{R}'
+macros:
+  - '\mathbb{R}'
+unicode: U+211D
+name: Réels
+family: ensembles
+reading: "l'ensemble des réels"
+aliases:
+  - "R"
+usage: "Désigne l'ensemble des nombres pouvant être représentés par une décimale."
+examples:
+  - '\pi \in \R'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier

@@ -1,0 +1,21 @@
+slug: produit
+glyph: '∏'
+latex: '\prod'
+macros:
+  - '\prod'
+unicode: U+220F
+name: Produit
+family: operateurs
+reading: "le produit des termes"
+aliases:
+  - "produit de la suite"
+  - "produit capital"
+usage: "Indique qu'on multiplie les termes d'une suite ou d'une série."
+examples:
+  - '\prod_{i=1}^{n} i = n!'
+confusions: []
+related:
+  - somme
+status: draft
+reviewed: false
+source: ia-a-verifier

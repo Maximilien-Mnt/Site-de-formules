@@ -1,0 +1,18 @@
+slug: perpendiculaire
+glyph: '⊥'
+latex: '\perp'
+macros:
+  - '\perp'
+unicode: U+22A5
+name: Perpendiculaire
+family: relations
+reading: "perpendiculaire à"
+aliases: []
+usage: "Signifie que deux droites forment un angle droit."
+examples:
+  - 'd_1 \perp d_2'
+confusions: []
+related: []
+status: draft
+reviewed: false
+source: ia-a-verifier
